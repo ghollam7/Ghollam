@@ -1,13 +1,77 @@
 {
   "match": {
     "next": null,
-    "message": "Verified fixture data is not available yet. Open the official Real Madrid fixture list for confirmed details."
+    "message": "Verified match data is temporarily unavailable. Check the official fixture list."
   },
   "results": [],
-  "news": [],
-  "updatedAt": null,
-  "matchStatus": "unconfigured",
-  "newsStatus": "unavailable",
+  "matchStatus": "unavailable",
+  "news": [
+    {
+      "title": "Denis Suárez desafía el reinado de Arda Güler en el Bernabéu",
+      "url": "https://www.marca.com/futbol/alaves/2026/11/28/denis-suarez-desafia-reinado-arda-gueler-bernabeu.html",
+      "publishedAt": "2026-11-28T14:52:17Z",
+      "source": "MARCA",
+      "image": ""
+    },
+    {
+      "title": "Real Madrid - Alavés: horario, dónde ver hoy en TV y canal del partido de LaLiga EA Sports",
+      "url": "https://www.marca.com/futbol/primera-division/2026/11/28/real-madrid-alaves-horario-ver-hoy-tv-canal-partido-laliga-ea-sports.html",
+      "publishedAt": "2026-11-28T11:56:41Z",
+      "source": "MARCA",
+      "image": ""
+    },
+    {
+      "title": "El primer gol del madridista Samitier",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/11/28/primer-gol-madridista-samitier.html",
+      "publishedAt": "2026-11-28T07:32:17Z",
+      "source": "MARCA",
+      "image": ""
+    },
+    {
+      "title": "Güler lanza al Madrid",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/11/28/gueler-lanza-madrid.html",
+      "publishedAt": "2026-11-28T07:31:41Z",
+      "source": "MARCA",
+      "image": ""
+    },
+    {
+      "title": "El Bernabéu expande sus dominios",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/11/28/bernabeu-expande-dominios.html",
+      "publishedAt": "2026-11-28T06:18:20Z",
+      "source": "MARCA",
+      "image": ""
+    },
+    {
+      "title": "Más filtros, menos lesiones",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/11/27/filtros-lesiones.html",
+      "publishedAt": "2026-11-27T20:10:12Z",
+      "source": "MARCA",
+      "image": ""
+    },
+    {
+      "title": "Real Madrid - Alavés: alineaciones probables",
+      "url": "https://www.marca.com/futbol/primera-division/2026/11/27/real-madrid-alaves-alineaciones-probables.html",
+      "publishedAt": "2026-11-27T19:03:07Z",
+      "source": "MARCA",
+      "image": ""
+    },
+    {
+      "title": "El problema del Madrid con Nico Paz: \"Su deseo choca con la realidad, la Premier ha preguntado por él\"",
+      "url": "https://www.marca.com/radio/2026/11/27/problema-madrid-nico-paz-deseo-choca-realidad-premier-preguntado.html",
+      "publishedAt": "2026-11-27T18:30:16Z",
+      "source": "MARCA",
+      "image": ""
+    },
+    {
+      "title": "Gonzalo no se rinde: “Jugar en el Real Madrid era y sigue siendo un sueño\"",
+      "url": "https://www.marca.com/futbol/premier-league/2026/11/27/gonzalo-rinde-jugar-real-madrid-sigue-siendo-sueno.html",
+      "publishedAt": "2026-11-27T17:56:39Z",
+      "source": "MARCA",
+      "image": ""
+    }
+  ],
+  "newsStatus": "ok",
   "matchUpdatedAt": null,
-  "newsUpdatedAt": null
+  "newsUpdatedAt": "2026-11-28T17:18:41Z",
+  "updatedAt": "2026-11-28T17:18:41Z"
 }
