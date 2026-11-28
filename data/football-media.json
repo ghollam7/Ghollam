@@ -1,22 +1,22 @@
 {
   "match": {
     "next": {
-      "id": 564762,
-      "utcDate": "2026-11-28T20:00:00Z",
+      "id": 564855,
+      "utcDate": "2026-12-02T18:00:00Z",
       "status": "TIMED",
       "competition": "Primera Division",
       "venue": "",
       "home": {
+        "id": 92,
+        "name": "Real Sociedad de Fútbol",
+        "shortName": "Real Sociedad",
+        "crest": "https://crests.football-data.org/92.png"
+      },
+      "away": {
         "id": 86,
         "name": "Real Madrid CF",
         "shortName": "Real Madrid",
         "crest": "https://crests.football-data.org/86.png"
-      },
-      "away": {
-        "id": 263,
-        "name": "Deportivo Alavés",
-        "shortName": "Alavés",
-        "crest": "https://crests.football-data.org/263.png"
       }
     },
     "message": ""
@@ -183,7 +183,7 @@
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-11-28T19:56:33Z",
-  "newsUpdatedAt": "2026-11-28T19:56:33Z",
-  "updatedAt": "2026-11-28T19:56:33Z"
+  "matchUpdatedAt": "2026-11-28T20:00:08Z",
+  "newsUpdatedAt": "2026-11-28T20:00:08Z",
+  "updatedAt": "2026-11-28T20:00:08Z"
 }
