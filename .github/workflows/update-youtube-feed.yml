@@ -1,0 +1,64 @@
+﻿name: Refresh YouTube feed
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: youtube-feed-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out default branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Refresh channel data
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          YOUTUBE_HANDLE: "@real15-madrid"
+          YOUTUBE_SHORTS_PLAYLIST_ID: ${{ vars.YOUTUBE_SHORTS_PLAYLIST_ID }}
+          YOUTUBE_SITE_DIR: ${{ vars.YOUTUBE_SITE_DIR }}
+        run: |
+          if [ -n "$YOUTUBE_SITE_DIR" ]; then
+            case "$YOUTUBE_SITE_DIR" in
+              outputs|docs|.) ;;
+              *) echo "Set YOUTUBE_SITE_DIR to outputs, docs, or ." >&2; exit 1 ;;
+            esac
+          elif [ -f outputs/index.html ]; then
+            YOUTUBE_SITE_DIR=outputs
+          elif [ -f docs/index.html ]; then
+            YOUTUBE_SITE_DIR=docs
+          else
+            YOUTUBE_SITE_DIR=.
+          fi
+          if [ "$YOUTUBE_SITE_DIR" = "." ]; then
+            export YOUTUBE_FEED_OUTPUT=data/youtube-feed.json
+          else
+            export YOUTUBE_FEED_OUTPUT="$YOUTUBE_SITE_DIR/data/youtube-feed.json"
+          fi
+          python tools/update_youtube_feed.py
+          echo "YOUTUBE_FEED_OUTPUT=$YOUTUBE_FEED_OUTPUT" >> "$GITHUB_ENV"
+      - name: Commit updated public feed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$YOUTUBE_FEED_OUTPUT"
+          if git diff --cached --quiet; then
+            echo "Feed unchanged."
+          else
+            git commit -m "chore: refresh YouTube feed"
+            git push origin "HEAD:${{ github.event.repository.default_branch }}"
+          fi
+
