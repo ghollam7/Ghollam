@@ -346,7 +346,13 @@ def parse_news(previous: dict) -> tuple[list[dict], str]:
         for article in articles:
             previous_article = previous_by_url.get(article["url"], {})
             article["titleEn"] = previous_article.get("titleEn", "") if previous_article.get("title") == article["title"] else ""
-            if not article["titleEn"]:
+            article["translationAttemptedAt"] = previous_article.get("translationAttemptedAt") if previous_article.get("title") == article["title"] else None
+            try:
+                attempted_at = datetime.fromisoformat(article["translationAttemptedAt"].replace("Z", "+00:00")) if article["translationAttemptedAt"] else None
+                retry_due = attempted_at is None or now - attempted_at >= timedelta(hours=24)
+            except (TypeError, ValueError):
+                retry_due = True
+            if not article["titleEn"] and retry_due:
                 pending.append(article)
             rss_image = trusted_image_url(article.get("image", ""))
             previous_image = trusted_image_url(previous_article.get("image", ""))
@@ -374,12 +380,13 @@ def parse_news(previous: dict) -> tuple[list[dict], str]:
             article["image"] = image
             article["imageSource"] = image_source
             article["imageCheckedAt"] = now.isoformat(timespec="seconds").replace("+00:00", "Z") if checked_now else previous_article.get("imageCheckedAt")
-        translations, translation_ok = translate_texts_with_status(
+        translations, _translation_ok = translate_texts_with_status(
             [article["title"] for article in pending], DEEPL_AUTH_KEY
         )
         for article, translated in zip(pending, translations):
-            # Keep the source language intact and expose the English title separately.
-            article["titleEn"] = translated if translation_ok else ""
+            # Keep the original title and expose only a distinct English translation.
+            article["translationAttemptedAt"] = now.isoformat(timespec="seconds").replace("+00:00", "Z")
+            article["titleEn"] = translated if translated and translated.casefold() != article["title"].casefold() else ""
         return articles, "ok"
     old = previous.get("news") if isinstance(previous.get("news"), list) else []
     if old:
