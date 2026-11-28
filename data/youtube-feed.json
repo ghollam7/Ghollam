@@ -2,11 +2,85 @@
   "channel": {
     "handle": "@real15-madrid",
     "name": "RealTalk Madrid",
-    "url": "https://www.youtube.com/@real15-madrid"
+    "url": "https://www.youtube.com/@real15-madrid",
+    "id": "UCEYjLPUFFqWagWWmBGtJZcg"
   },
-  "videos": [],
+  "videos": [
+    {
+      "id": "ilAEU3QKlaM",
+      "title": "#football #realmadrid #theothersideofmakebelieve",
+      "publishedAt": "2026-11-28T21:26:39Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/ilAEU3QKlaM/maxresdefault.jpg"
+    },
+    {
+      "id": "oNC3voZQWSo",
+      "title": "#realmadrid #mbappe #matchday #laliga #football #soccer #fyp #youtubeshorts #like #ronaldo",
+      "publishedAt": "2026-11-28T20:15:08Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/oNC3voZQWSo/maxresdefault.jpg"
+    },
+    {
+      "id": "kjiSdqgqdYg",
+      "title": "#realmadrid #football #halamadrid #reel #laliga",
+      "publishedAt": "2026-11-28T18:36:55Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/kjiSdqgqdYg/maxresdefault.jpg"
+    },
+    {
+      "id": "7xm6APvQ2iI",
+      "title": "LaLiga Match Day  #football",
+      "publishedAt": "2026-11-28T14:30:29Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/7xm6APvQ2iI/maxresdefault.jpg"
+    },
+    {
+      "id": "SuAx5AfJZ0M",
+      "title": "#RealMadrid #Training #HalaMadrid #RealMadridCF #Football #Mbappe #LaLiga",
+      "publishedAt": "2026-11-27T12:26:17Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/SuAx5AfJZ0M/maxresdefault.jpg"
+    },
+    {
+      "id": "iu6vWyzbHtU",
+      "title": "#RealMadrid #Training #HalaMadrid #RealMadridCF #Football #Mbappe #LaLiga",
+      "publishedAt": "2026-11-27T12:26:02Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/iu6vWyzbHtU/maxresdefault.jpg"
+    },
+    {
+      "id": "Nr30dJkYcOU",
+      "title": "#RealMadrid #Training #HalaMadrid #RealMadridCF #Football #Mbappe #LaLiga",
+      "publishedAt": "2026-11-27T12:25:31Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Nr30dJkYcOU/maxresdefault.jpg"
+    },
+    {
+      "id": "B46GoLv_Rm0",
+      "title": "#RealMadrid #Training #HalaMadrid #RealMadridCF #Football #Mbappe #LaLiga",
+      "publishedAt": "2026-11-27T12:25:16Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/B46GoLv_Rm0/maxresdefault.jpg"
+    },
+    {
+      "id": "qiuPydTjqXc",
+      "title": "REAL MADRID TRAINING | Preparing For The Next Win! 👑 | 27.11.2026",
+      "publishedAt": "2026-11-27T12:25:08Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/qiuPydTjqXc/maxresdefault.jpg"
+    },
+    {
+      "id": "AtXr_osgkpQ",
+      "title": "#RealMadrid #Training #HalaMadrid #RealMadridCF #Football #Mbappe #LaLiga",
+      "publishedAt": "2026-11-27T12:23:51Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/AtXr_osgkpQ/maxresdefault.jpg"
+    },
+    {
+      "id": "zsZi9No5WD4",
+      "title": "#football #realmadrid #ucl #championsleague #mbappe #viniciusjr #soccer #fyp #viral",
+      "publishedAt": "2026-11-24T22:33:49Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/zsZi9No5WD4/maxresdefault.jpg"
+    },
+    {
+      "id": "i-w0zFclYIw",
+      "title": "#realmadrid #football #halamadrid #reel #viral #ucl #championsleague",
+      "publishedAt": "2026-11-24T19:50:53Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/i-w0zFclYIw/maxresdefault.jpg"
+    }
+  ],
   "shorts": [],
-  "updatedAt": null,
+  "updatedAt": "2026-11-28T23:44:50Z",
   "shortsUpdatedAt": null,
   "shortsStatus": "unconfigured"
 }
