@@ -5,7 +5,8 @@ on:
     branches:
       - main
   schedule:
-    - cron: "43 */6 * * *"
+    # Frequent enough to reflect kickoff/live/full-time status on the static site.
+    - cron: "*/15 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -30,6 +31,7 @@ jobs:
       - name: Refresh match and news data
         env:
           FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
+          DEEPL_AUTH_KEY: ${{ secrets.DEEPL_AUTH_KEY }}
         run: python tools/update_football_media.py
       - name: Commit updated public data
         run: |
@@ -42,3 +44,4 @@ jobs:
             git commit -m "chore: refresh football media feeds"
             git push origin "HEAD:${{ github.event.repository.default_branch }}"
           fi
+

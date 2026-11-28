@@ -16,6 +16,7 @@ from urllib.request import Request, urlopen
 
 OUTPUT = Path(os.environ.get("MEDIA_FEED_OUTPUT", "data/football-media.json"))
 FOOTBALL_TOKEN = os.environ.get("FOOTBALL_DATA_API_KEY", "").strip()
+DEEPL_AUTH_KEY = os.environ.get("DEEPL_AUTH_KEY", "").strip()
 FOOTBALL_API = "https://api.football-data.org/v4"
 NEWS_FEEDS = (("MARCA", "https://e00-marca.uecdn.es/rss/futbol/real-madrid.xml"),)
 REAL_MADRID_ID = 86
@@ -27,6 +28,49 @@ def fetch(url: str, headers: dict[str, str] | None = None) -> bytes:
     request_headers.update(headers or {})
     with urlopen(Request(url, headers=request_headers), timeout=25) as response:
         return response.read()
+
+
+def translate_titles(titles: list[str]) -> list[str]:
+    """Translate a batch with DeepL when configured; preserve originals on any failure."""
+    originals = list(titles)
+    if not DEEPL_AUTH_KEY or not titles:
+        return originals
+    body = urlencode([*(('text', title) for title in titles), ("target_lang", "EN")]).encode("utf-8")
+    host = "https://api-free.deepl.com/v2/translate" if DEEPL_AUTH_KEY.endswith(":fx") else "https://api.deepl.com/v2/translate"
+    request = Request(host, data=body, headers={
+        "Authorization": f"DeepL-Auth-Key {DEEPL_AUTH_KEY}",
+        "Content-Type": "application/x-www-form-urlencoded",
+        "Accept": "application/json",
+        "User-Agent": USER_AGENT,
+    }, method="POST")
+    try:
+        with urlopen(request, timeout=25) as response:
+            payload = json.loads(response.read().decode("utf-8"))
+        translated = [item.get("text", "").strip() for item in payload.get("translations", [])]
+        if len(translated) != len(titles):
+            raise ValueError("translation response count mismatch")
+        return [value or original for value, original in zip(translated, originals)]
+    except (HTTPError, URLError, TimeoutError, ValueError, json.JSONDecodeError) as error:
+        print(f"News title translation unavailable ({type(error).__name__}); keeping original titles.")
+        return originals
+
+
+def safe_http_error(error: HTTPError) -> str:
+    """Return provider diagnostics while ensuring credentials cannot enter logs."""
+    try:
+        body = error.read().decode("utf-8", errors="replace").strip()
+    except (OSError, AttributeError):
+        body = ""
+    if body:
+        try:
+            payload = json.loads(body)
+            body = str(payload.get("message") or payload.get("error") or body) if isinstance(payload, dict) else body
+        except json.JSONDecodeError:
+            pass
+    if FOOTBALL_TOKEN:
+        body = body.replace(FOOTBALL_TOKEN, "[REDACTED]")
+    body = re.sub(r"[\r\n\t\x00-\x1f]+", " ", body).strip()
+    return f"HTTP {error.code}" + (f": {body[:400]}" if body else " (empty response body)")
 
 
 def previous_data() -> dict:
@@ -72,7 +116,7 @@ def usable_next(snapshot: dict, now: datetime) -> bool:
     if kickoff.tzinfo is None:
         kickoff = kickoff.replace(tzinfo=timezone.utc)
     status = item.get("status")
-    if status in {"IN_PLAY", "PAUSED"}:
+    if status in {"LIVE", "IN_PLAY", "PAUSED", "EXTRA_TIME", "PENALTIES"}:
         return now - timedelta(hours=6) <= kickoff <= now + timedelta(hours=1)
     return status in {"SCHEDULED", "TIMED"} and kickoff >= now
 
@@ -127,7 +171,8 @@ def get_matches(previous: dict, now: datetime) -> tuple[dict, list[dict], str]:
                 break
         return ({"next": next_match, "message": ""}, recent, "ok")
     except (HTTPError, URLError, TimeoutError, ValueError, json.JSONDecodeError, KeyError) as error:
-        print(f"Match feed unavailable ({type(error).__name__}); preserving last successful match snapshot.")
+        detail = safe_http_error(error) if isinstance(error, HTTPError) else type(error).__name__
+        print(f"Match feed unavailable ({detail}); preserving last successful match snapshot.")
         old_match = previous.get("match") or {}
         if usable_next(old_match, now):
             return old_match, previous.get("results", []), "stale"
@@ -197,7 +242,22 @@ def parse_news(previous: dict) -> tuple[list[dict], str]:
             print(f"News feed {source} unavailable ({type(error).__name__}).")
     if collected:
         unique = {article["url"]: article for article in collected}
-        return sorted(unique.values(), key=lambda article: article["publishedAt"], reverse=True)[:9], "ok"
+        articles = sorted(unique.values(), key=lambda article: article["publishedAt"], reverse=True)[:9]
+        previous_by_url = {
+            item.get("url"): item for item in previous.get("news", [])
+            if isinstance(item, dict) and item.get("url")
+        }
+        pending = []
+        for article in articles:
+            previous_article = previous_by_url.get(article["url"], {})
+            article["titleEn"] = previous_article.get("titleEn", "") if previous_article.get("title") == article["title"] else ""
+            if not article["titleEn"]:
+                pending.append(article)
+        translations = translate_titles([article["title"] for article in pending])
+        for article, translated in zip(pending, translations):
+            # Keep the source language intact and expose the English title separately.
+            article["titleEn"] = translated if translated != article["title"] else ""
+        return articles, "ok"
     old = previous.get("news") if isinstance(previous.get("news"), list) else []
     if old:
         return old, "stale"
@@ -221,3 +281,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
