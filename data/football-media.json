@@ -1,11 +1,31 @@
 {
   "match": {
     "next": {
-      "id": 564762,
-      "utcDate": "2026-11-28T20:00:00Z",
-      "status": "IN_PLAY",
+      "id": 564855,
+      "utcDate": "2026-12-02T18:00:00Z",
+      "status": "TIMED",
       "competition": "Primera Division",
       "venue": "",
+      "home": {
+        "id": 92,
+        "name": "Real Sociedad de Fútbol",
+        "shortName": "Real Sociedad",
+        "crest": "https://crests.football-data.org/92.png"
+      },
+      "away": {
+        "id": 86,
+        "name": "Real Madrid CF",
+        "shortName": "Real Madrid",
+        "crest": "https://crests.football-data.org/86.png"
+      }
+    },
+    "message": ""
+  },
+  "results": [
+    {
+      "id": 564762,
+      "utcDate": "2026-11-28T20:00:00Z",
+      "competition": "Primera Division",
       "home": {
         "id": 86,
         "name": "Real Madrid CF",
@@ -17,11 +37,13 @@
         "name": "Deportivo Alavés",
         "shortName": "Alavés",
         "crest": "https://crests.football-data.org/263.png"
-      }
+      },
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "status": "FINISHED"
     },
-    "message": ""
-  },
-  "results": [
     {
       "id": 575397,
       "utcDate": "2026-11-24T20:00:00Z",
@@ -65,32 +87,87 @@
         "away": 1
       },
       "status": "FINISHED"
-    },
-    {
-      "id": 564741,
-      "utcDate": "2026-11-07T20:00:00Z",
-      "competition": "Primera Division",
-      "home": {
-        "id": 95,
-        "name": "Valencia CF",
-        "shortName": "Valencia",
-        "crest": "https://crests.football-data.org/95.png"
-      },
-      "away": {
-        "id": 86,
-        "name": "Real Madrid CF",
-        "shortName": "Real Madrid",
-        "crest": "https://crests.football-data.org/86.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 3
-      },
-      "status": "FINISHED"
     }
   ],
   "matchStatus": "ok",
   "news": [
+    {
+      "title": "Tenaglia, tras asaltar el Bernabéu: «Si no compites como competimos hoy, es muy difícil ganar aquí»",
+      "url": "https://www.marca.com/radio/2026/11/29/tenaglia-asaltar-bernabeu-compites-competimos-hoy-dificil-ganar-aqui.html",
+      "publishedAt": "2026-11-28T23:22:04Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/09/15/17895045519211.jpg",
+      "titleEn": "Tenaglia, after taking on the Bernabéu: \"If you don't compete like we did today, it's very difficult to win here\"",
+      "translationAttemptedAt": "2026-11-28T23:26:05Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "¿Por qué Mou sustituyó a Arda Güler?",
+      "url": "https://www.marca.com/futbol/real-madrid/opinion/2026/11/29/mou-sustituyo-arda-gueler.html",
+      "publishedAt": "2026-11-28T23:17:43Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/29/17959078559822.jpg",
+      "titleEn": "Why did Mou substitute Arda Güler?",
+      "translationAttemptedAt": "2026-11-28T23:26:05Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Mourinho: \"A este árbitro le gusta demostrar su poder, que es un fenómeno\"",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/11/28/mourinho-arbitro-le-gusta-demostrar-fenomeno.html",
+      "publishedAt": "2026-11-28T22:44:27Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/28/17958997160361.jpg",
+      "titleEn": "Mourinho: \"This referee likes to show off his power, which is a phenomenon.\"",
+      "translationAttemptedAt": "2026-11-28T23:26:05Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "El Alavés pone una pica en el Bernabéu",
+      "url": "https://www.marca.com/futbol/primera-division/opinion/2026/11/28/alaves-pone-pica-bernabeu.html",
+      "publishedAt": "2026-11-28T22:37:42Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/28/17959054595579.jpg",
+      "titleEn": "Alavés makes its mark at the Bernabéu",
+      "translationAttemptedAt": "2026-11-28T23:26:05Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "El Bernabéu no le pita por capricho",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/11/28/bernabeu-le-pita-capricho.html",
+      "publishedAt": "2026-11-28T22:02:02Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/28/17959033111763.jpg",
+      "titleEn": "The Bernabéu doesn't boo him on a whim",
+      "translationAttemptedAt": "2026-11-28T23:26:05Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Raúl Varela estalla contra el Real Madrid: \"¡Qué pena da este equipo haciendo esto!\"",
+      "url": "https://www.marca.com/radio/2026/11/28/raul-varela-estalla-real-madrid-pena-da-equipo-haciendo-esto.html",
+      "publishedAt": "2026-11-28T21:20:30Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/28/17958997160361.jpg",
+      "titleEn": "Raúl Varela lashes out at Real Madrid: \"It's a shame to see this team doing this!\"",
+      "translationAttemptedAt": "2026-11-28T23:26:05Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Militao y Rüdiger tuvieron que sujetar a Mourinho tras ver la amarilla",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/11/28/militao-ruediger-tuvieron-sujetar-mourinho-ver-amarilla.html",
+      "publishedAt": "2026-11-28T21:02:01Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/28/17958997160361.jpg",
+      "titleEn": "Militao and Rüdiger had to restrain Mourinho after he received a yellow card",
+      "translationAttemptedAt": "2026-11-28T23:26:05Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
     {
       "title": "El césped del Bernabéu vuelve a las andadas",
       "url": "https://www.marca.com/futbol/real-madrid/2026/11/28/cesped-bernabeu-vuelve-andadas.html",
@@ -112,87 +189,10 @@
       "translationAttemptedAt": null,
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Nuevo quebradero de cabeza en el Bernabéu: el césped vuelve a estar en el punto de mira",
-      "url": "https://www.marca.com/radio/2026/11/28/nuevo-quebradero-cabeza-bernabeu-cesped-vuelve-punto-mira.html",
-      "publishedAt": "2026-11-28T19:08:29Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/28/17958928954766.jpg",
-      "titleEn": "Another headache at the Bernabéu: the pitch is back under scrutiny",
-      "translationAttemptedAt": null,
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Denis Suárez desafía el reinado de Arda Güler en el Bernabéu",
-      "url": "https://www.marca.com/futbol/alaves/2026/11/28/denis-suarez-desafia-reinado-arda-gueler-bernabeu.html",
-      "publishedAt": "2026-11-28T14:52:17Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/28/17958775373422.jpg",
-      "titleEn": "Denis Suárez challenges Arda Güler's reign at the Bernabéu",
-      "translationAttemptedAt": null,
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Real Madrid - Alavés: horario, dónde ver hoy en TV y canal del partido de LaLiga EA Sports",
-      "url": "https://www.marca.com/futbol/primera-division/2026/11/28/real-madrid-alaves-horario-ver-hoy-tv-canal-partido-laliga-ea-sports.html",
-      "publishedAt": "2026-11-28T11:56:41Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/26/17957224889070.jpg",
-      "titleEn": "Real Madrid vs Alavés: kick-off time, how to watch, and LaLiga EA Sports TV channel",
-      "translationAttemptedAt": null,
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "El primer gol del madridista Samitier",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/11/28/primer-gol-madridista-samitier.html",
-      "publishedAt": "2026-11-28T07:32:17Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/28/17958511225514.jpg",
-      "titleEn": "The first goal by Real Madrid player Samitier",
-      "translationAttemptedAt": null,
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Güler lanza al Madrid",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/11/28/gueler-lanza-madrid.html",
-      "publishedAt": "2026-11-28T07:31:41Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/28/17958510956625.jpg",
-      "titleEn": "Güler propels Madrid",
-      "translationAttemptedAt": null,
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "El Bernabéu expande sus dominios",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/11/28/bernabeu-expande-dominios.html",
-      "publishedAt": "2026-11-28T06:18:20Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/28/17958466950431.jpg",
-      "titleEn": "The Bernabéu expands its reach",
-      "translationAttemptedAt": null,
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Más filtros, menos lesiones",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/11/27/filtros-lesiones.html",
-      "publishedAt": "2026-11-27T20:10:12Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/09/17942195434704.jpg",
-      "titleEn": "More screening, fewer injuries",
-      "translationAttemptedAt": null,
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-11-28T20:33:23Z",
-  "newsUpdatedAt": "2026-11-28T20:33:23Z",
-  "updatedAt": "2026-11-28T20:33:23Z"
+  "matchUpdatedAt": "2026-11-28T23:26:04Z",
+  "newsUpdatedAt": "2026-11-28T23:26:04Z",
+  "updatedAt": "2026-11-28T23:26:04Z"
 }
