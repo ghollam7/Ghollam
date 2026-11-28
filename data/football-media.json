@@ -1,0 +1,13 @@
+{
+  "match": {
+    "next": null,
+    "message": "Verified fixture data is not available yet. Open the official Real Madrid fixture list for confirmed details."
+  },
+  "results": [],
+  "news": [],
+  "updatedAt": null,
+  "matchStatus": "unconfigured",
+  "newsStatus": "unavailable",
+  "matchUpdatedAt": null,
+  "newsUpdatedAt": null
+}

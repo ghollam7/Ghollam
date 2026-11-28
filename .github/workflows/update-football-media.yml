@@ -1,0 +1,44 @@
+name: Refresh football media feeds
+
+on:
+  push:
+    branches:
+      - main
+  schedule:
+    - cron: "43 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: shared-static-feed-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out default branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Refresh match and news data
+        env:
+          FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
+        run: python tools/update_football_media.py
+      - name: Commit updated public data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- data/football-media.json
+          if git diff --cached --quiet; then
+            echo "Editorial feed unchanged."
+          else
+            git commit -m "chore: refresh football media feeds"
+            git push origin "HEAD:${{ github.event.repository.default_branch }}"
+          fi

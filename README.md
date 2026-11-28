@@ -1,4 +1,4 @@
-﻿# RealTalk Madrid
+# RealTalk Madrid
 
 A static fan-led football media website for the YouTube channel [@real15-madrid](https://www.youtube.com/@real15-madrid).
 
@@ -21,3 +21,12 @@ The latest videos use the channel uploads playlist. To populate the separate Sho
 Enable GitHub Pages for the `main` branch and its root folder. The workflow defaults to the repository root; set the Actions variable `YOUTUBE_SITE_DIR` to `docs` or `outputs` only if the site is served from one of those folders.
 
 If YouTube is temporarily unavailable, the updater keeps the last successful feed, and the website can use its browser cache.
+
+
+## Match and news feeds
+
+`data/football-media.json` is refreshed by `.github/workflows/update-football-media.yml` every six hours. News is read from the Real Madrid RSS feed published by MARCA and each card links to its publisher article. No articles are authored by the workflow.
+
+Match data comes from the football-data.org API for Real Madrid (team ID 86). Add a repository Actions secret named `FOOTBALL_DATA_API_KEY` for confirmed fixtures, kickoff times, venues, club crests, competition labels and completed results. The API token is only used in GitHub Actions and never shipped to the browser. Without it, the site displays an honest setup notice and the official Real Madrid fixtures link. If a provider is temporarily unavailable, the updater preserves its last successful snapshot.
+
+The official Real Madrid profiles linked on the site are Instagram, X, Facebook and TikTok.

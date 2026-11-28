@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: youtube-feed-refresh
+  group: shared-static-feed-refresh
   cancel-in-progress: false
 
 jobs:
