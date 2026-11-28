@@ -1,22 +1,22 @@
 {
   "match": {
     "next": {
-      "id": 564855,
-      "utcDate": "2026-12-02T18:00:00Z",
-      "status": "TIMED",
+      "id": 564762,
+      "utcDate": "2026-11-28T20:00:00Z",
+      "status": "IN_PLAY",
       "competition": "Primera Division",
       "venue": "",
       "home": {
-        "id": 92,
-        "name": "Real Sociedad de Fútbol",
-        "shortName": "Real Sociedad",
-        "crest": "https://crests.football-data.org/92.png"
-      },
-      "away": {
         "id": 86,
         "name": "Real Madrid CF",
         "shortName": "Real Madrid",
         "crest": "https://crests.football-data.org/86.png"
+      },
+      "away": {
+        "id": 263,
+        "name": "Deportivo Alavés",
+        "shortName": "Alavés",
+        "crest": "https://crests.football-data.org/263.png"
       }
     },
     "message": ""
@@ -92,12 +92,24 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "El césped del Bernabéu vuelve a las andadas",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/11/28/cesped-bernabeu-vuelve-andadas.html",
+      "publishedAt": "2026-11-28T20:19:24Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/28/17958971557971.jpg",
+      "titleEn": "The Bernabéu pitch is back to its old self",
+      "translationAttemptedAt": "2026-11-28T20:33:24Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Uno a uno del Real Madrid frente al Alavés: comentarios y valoraciones",
       "url": "https://www.marca.com/futbol/real-madrid/2026/11/28/real-madrid-frente-alaves-comentarios-valoraciones.html",
       "publishedAt": "2026-11-28T19:50:01Z",
       "source": "MARCA",
       "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/28/17958953849420.jpg",
       "titleEn": "Real Madrid player ratings against Alavés: comments and assessments",
+      "translationAttemptedAt": null,
       "imageSource": "rss",
       "imageCheckedAt": null
     },
@@ -108,6 +120,7 @@
       "source": "MARCA",
       "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/28/17958928954766.jpg",
       "titleEn": "Another headache at the Bernabéu: the pitch is back under scrutiny",
+      "translationAttemptedAt": null,
       "imageSource": "rss",
       "imageCheckedAt": null
     },
@@ -118,6 +131,7 @@
       "source": "MARCA",
       "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/28/17958775373422.jpg",
       "titleEn": "Denis Suárez challenges Arda Güler's reign at the Bernabéu",
+      "translationAttemptedAt": null,
       "imageSource": "rss",
       "imageCheckedAt": null
     },
@@ -128,6 +142,7 @@
       "source": "MARCA",
       "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/26/17957224889070.jpg",
       "titleEn": "Real Madrid vs Alavés: kick-off time, how to watch, and LaLiga EA Sports TV channel",
+      "translationAttemptedAt": null,
       "imageSource": "rss",
       "imageCheckedAt": null
     },
@@ -138,6 +153,7 @@
       "source": "MARCA",
       "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/28/17958511225514.jpg",
       "titleEn": "The first goal by Real Madrid player Samitier",
+      "translationAttemptedAt": null,
       "imageSource": "rss",
       "imageCheckedAt": null
     },
@@ -148,6 +164,7 @@
       "source": "MARCA",
       "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/28/17958510956625.jpg",
       "titleEn": "Güler propels Madrid",
+      "translationAttemptedAt": null,
       "imageSource": "rss",
       "imageCheckedAt": null
     },
@@ -158,6 +175,7 @@
       "source": "MARCA",
       "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/28/17958466950431.jpg",
       "titleEn": "The Bernabéu expands its reach",
+      "translationAttemptedAt": null,
       "imageSource": "rss",
       "imageCheckedAt": null
     },
@@ -168,22 +186,13 @@
       "source": "MARCA",
       "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/09/17942195434704.jpg",
       "titleEn": "More screening, fewer injuries",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Real Madrid - Alavés: alineaciones probables",
-      "url": "https://www.marca.com/futbol/primera-division/2026/11/27/real-madrid-alaves-alineaciones-probables.html",
-      "publishedAt": "2026-11-27T19:03:07Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/27/17958061765776.jpg",
-      "titleEn": "Real Madrid vs Alavés: probable line-ups",
+      "translationAttemptedAt": null,
       "imageSource": "rss",
       "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-11-28T20:00:08Z",
-  "newsUpdatedAt": "2026-11-28T20:00:08Z",
-  "updatedAt": "2026-11-28T20:00:08Z"
+  "matchUpdatedAt": "2026-11-28T20:33:23Z",
+  "newsUpdatedAt": "2026-11-28T20:33:23Z",
+  "updatedAt": "2026-11-28T20:33:23Z"
 }
