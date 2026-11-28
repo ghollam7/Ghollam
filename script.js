@@ -31,13 +31,14 @@ function formatDate(value) {
   if (!value) return '';
   const date = new Date(value);
   if (Number.isNaN(date.getTime())) return '';
-  return new Intl.DateTimeFormat('de-DE', {
+  return new Intl.DateTimeFormat('en-GB', {
     day: '2-digit', month: 'short', year: 'numeric', timeZone: 'UTC'
   }).format(date);
 }
 
 function videoCard(item, isShort = false) {
   if (!item || !/^[\w-]{11}$/.test(item.id || '') || !item.title) return null;
+  const englishTitle = item.titleEn || 'English title temporarily unavailable';
   const card = document.createElement('a');
   card.className = 'video-card reveal visible' + (isShort ? ' shorts-video-card' : '');
   card.href = isShort
@@ -52,7 +53,7 @@ function videoCard(item, isShort = false) {
   image.src = /^https:\/\//.test(item.thumbnailUrl || '')
     ? item.thumbnailUrl
     : 'https://i.ytimg.com/vi/' + encodeURIComponent(item.id) + '/hqdefault.jpg';
-  image.alt = 'YouTube thumbnail: ' + item.title;
+  image.alt = 'YouTube thumbnail';
   image.loading = 'lazy';
   image.decoding = 'async';
   const play = document.createElement('span');
@@ -70,7 +71,7 @@ function videoCard(item, isShort = false) {
   meta.append(kind, published);
 
   const title = document.createElement('h3');
-  title.textContent = item.title;
+  title.textContent = englishTitle;
   card.append(thumb, meta, title);
   return card;
 }
@@ -96,7 +97,7 @@ async function renderYoutubeFeed() {
   const updated = document.getElementById('feed-updated');
   if (updated && feed.updatedAt) {
     updated.hidden = false;
-    updated.textContent = (cached ? 'GESPEICHERTES UPDATE' : 'LETZTES UPDATE')
+    updated.textContent = (cached ? 'CACHED FEED' : 'LATEST UPDATE')
       + ' · ' + formatDate(feed.updatedAt);
   }
 }
@@ -106,13 +107,13 @@ const nav = document.querySelector('.nav');
 toggle?.addEventListener('click', () => {
   const open = toggle.getAttribute('aria-expanded') === 'true';
   toggle.setAttribute('aria-expanded', String(!open));
-  toggle.setAttribute('aria-label', open ? 'Menü öffnen' : 'Menü schließen');
+  toggle.setAttribute('aria-label', open ? 'Open menu' : 'Close menu');
   nav?.classList.toggle('open', !open);
 });
 nav?.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
   nav.classList.remove('open');
   toggle?.setAttribute('aria-expanded', 'false');
-  toggle?.setAttribute('aria-label', 'Menü öffnen');
+  toggle?.setAttribute('aria-label', 'Open menu');
 }));
 if ('IntersectionObserver' in window) {
   const observer = new IntersectionObserver(entries => entries.forEach(entry => {
@@ -168,7 +169,7 @@ function renderMatch(feed){
     target.append(card);
   }else{
     const empty=document.createElement('div');empty.className='match-unavailable';
-    const text=document.createElement('p');text.textContent=match.message||'Verified fixture data is not available right now. Check the official fixture list for confirmed details.';empty.append(text);
+    const text=document.createElement('p');text.textContent=feed.matchStatus==='unconfigured'?'Verified match information is temporarily unavailable.':'No confirmed upcoming fixture is available right now.';empty.append(text);
     const link=document.createElement('a');link.href='https://www.realmadrid.com/en-US/football/first-team/fixtures';link.target='_blank';link.rel='noopener noreferrer';link.textContent='Open Real Madrid official fixtures';empty.append(link);target.append(empty);
   }
   const results=Array.isArray(feed.results)?feed.results.slice(0,3):[];
@@ -194,10 +195,11 @@ function renderMatch(feed){
   const matchStamp=feed.matchUpdatedAt||((feed.matchStatus==='ok'||feed.matchStatus==='empty')?feed.updatedAt:null);
   if(updated&&matchStamp){updated.hidden=false;updated.textContent=(feed.matchStatus==='ok'?'MATCH DATA UPDATED':'LAST VERIFIED MATCH DATA')+' '+String.fromCharCode(0x00b7)+' '+dateText(matchStamp,{day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'})}
 }
-function renderNews(feed,cached){const grid=document.getElementById('news-grid');const empty=document.getElementById('news-empty');if(!grid||!empty)return;const articles=(feed.news||[]).filter(item=>safeUrl(item.url)&&item.title&&item.publishedAt).slice(0,6);grid.replaceChildren(...articles.map(item=>{const card=document.createElement('a');card.className='news-card';card.href=safeUrl(item.url);card.target='_blank';card.rel='noopener noreferrer';const art=document.createElement('div');art.className='news-art';const img=document.createElement('img');img.className='news-image';img.alt='';img.loading='lazy';img.decoding='async';const localFallback=new URL('assets/realtalk-madrid-hero.png',document.baseURI).href;const articleImage=safeUrl(item.image);img.src=articleImage||localFallback;if(!articleImage)art.classList.add('uses-fallback-art');img.onerror=()=>{if(img.src!==localFallback){img.src=localFallback;art.classList.add('uses-fallback-art')}else{img.remove();art.classList.add('news-art-failed')}};art.append(img);if(!articleImage){const mark=document.createElement('span');mark.className='news-art-label';mark.textContent='REAL MADRID · NEWSROOM';art.append(mark)}card.append(art);const copy=document.createElement('div');copy.className='news-card-copy';const source=document.createElement('div');source.className='news-source';const publisher=document.createElement('span');publisher.textContent=item.source||'Sports news';const arrow=document.createElement('span');arrow.textContent=String.fromCharCode(0x2197);source.append(publisher,arrow);const title=document.createElement('h3');title.textContent=item.titleEn||item.title;const date=document.createElement('time');date.className='news-date';date.dateTime=item.publishedAt;date.textContent=dateText(item.publishedAt);copy.append(source,title,date);card.append(copy);return card}));empty.hidden=articles.length>0;const status=document.getElementById('news-status');if(status&&!articles.length)status.textContent=feed.newsStatus==='unavailable'?'The news feed is temporarily unavailable. No unverified stories are shown.':'Verified articles will appear here when the publisher feed is available.';const updated=document.getElementById('news-updated');const newsStamp=feed.newsUpdatedAt||((feed.newsStatus==='ok'||feed.newsStatus==='empty')?feed.updatedAt:null);if(updated&&newsStamp){updated.hidden=false;updated.textContent=(feed.newsStatus==='stale'?'LAST SUCCESSFUL NEWS FEED':cached?'CACHED UPDATE':'NEWS UPDATED')+' '+String.fromCharCode(0x00b7)+' '+dateText(newsStamp,{day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'})}}
+function newsFallbackTheme(item,index){const key=((item.url||'')+' '+(item.title||'')).toLowerCase();if(/samitier|archivo|archive/.test(key))return'archive';if(/alaves|alavés|fixture|match/.test(key))return'match';if(/guler|güler|suarez|suárez|player/.test(key))return'player';return['editorial-a','editorial-b','editorial-c'][index%3]}
+function setNewsFallback(art,item,index){const theme=newsFallbackTheme(item,index);art.classList.add('news-art-fallback');art.dataset.theme=theme;const tag=document.createElement('span');tag.className='news-art-label';tag.textContent=theme==='archive'?'CLUB ARCHIVE':theme==='match'?'MATCH COVERAGE':theme==='player'?'PLAYER FOCUS':'EDITORIAL STORY';art.replaceChildren(tag)}
+function renderNews(feed,cached){const grid=document.getElementById('news-grid');const empty=document.getElementById('news-empty');if(!grid||!empty)return;const articles=(feed.news||[]).filter(item=>safeUrl(item.url)&&item.title&&item.publishedAt).slice(0,6);grid.replaceChildren(...articles.map((item,index)=>{const card=document.createElement('a');card.className='news-card';card.href=safeUrl(item.url);card.target='_blank';card.rel='noopener noreferrer';const art=document.createElement('div');art.className='news-art';const articleImage=safeUrl(item.image);if(articleImage){const img=document.createElement('img');img.className='news-image';img.src=articleImage;img.alt='';img.loading='lazy';img.decoding='async';img.onerror=()=>setNewsFallback(art,item,index);art.append(img)}else setNewsFallback(art,item,index);card.append(art);const copy=document.createElement('div');copy.className='news-card-copy';const source=document.createElement('div');source.className='news-source';const publisher=document.createElement('span');publisher.textContent=item.source||'Sports news';const arrow=document.createElement('span');arrow.textContent=String.fromCharCode(0x2197);source.append(publisher,arrow);const title=document.createElement('h3');title.textContent=item.titleEn||'English headline temporarily unavailable';const date=document.createElement('time');date.className='news-date';date.dateTime=item.publishedAt;date.textContent=dateText(item.publishedAt);copy.append(source,title,date);card.append(copy);return card}));empty.hidden=articles.length>0;const status=document.getElementById('news-status');if(status&&!articles.length)status.textContent=feed.newsStatus==='unavailable'?'The news feed is temporarily unavailable. No unverified stories are shown.':'Verified articles will appear here when the publisher feed is available.';const updated=document.getElementById('news-updated');const newsStamp=feed.newsUpdatedAt||((feed.newsStatus==='ok'||feed.newsStatus==='empty')?feed.updatedAt:null);if(updated&&newsStamp){updated.hidden=false;updated.textContent=(feed.newsStatus==='stale'?'LAST SUCCESSFUL NEWS FEED':cached?'CACHED UPDATE':'NEWS UPDATED')+' '+String.fromCharCode(0x00b7)+' '+dateText(newsStamp,{day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'})}}
 async function renderEditorialFeed(){const{feed,cached}=await loadEditorialFeed();renderMatch(feed);renderNews(feed,cached)}
 renderEditorialFeed();
-
 
 // Defer the official X embed until the social area is close to the viewport.
 const socialLive=document.getElementById('social-live');

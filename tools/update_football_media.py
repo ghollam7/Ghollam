@@ -9,10 +9,13 @@ import tempfile
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
+from html.parser import HTMLParser
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode, urlparse
 from urllib.request import Request, urlopen
+
+from deepl_translate import translate_texts, translate_texts_with_status
 
 OUTPUT = Path(os.environ.get("MEDIA_FEED_OUTPUT", "data/football-media.json"))
 FOOTBALL_TOKEN = os.environ.get("FOOTBALL_DATA_API_KEY", "").strip()
@@ -31,28 +34,7 @@ def fetch(url: str, headers: dict[str, str] | None = None) -> bytes:
 
 
 def translate_titles(titles: list[str]) -> list[str]:
-    """Translate a batch with DeepL when configured; preserve originals on any failure."""
-    originals = list(titles)
-    if not DEEPL_AUTH_KEY or not titles:
-        return originals
-    body = urlencode([*(('text', title) for title in titles), ("target_lang", "EN")]).encode("utf-8")
-    host = "https://api-free.deepl.com/v2/translate" if DEEPL_AUTH_KEY.endswith(":fx") else "https://api.deepl.com/v2/translate"
-    request = Request(host, data=body, headers={
-        "Authorization": f"DeepL-Auth-Key {DEEPL_AUTH_KEY}",
-        "Content-Type": "application/x-www-form-urlencoded",
-        "Accept": "application/json",
-        "User-Agent": USER_AGENT,
-    }, method="POST")
-    try:
-        with urlopen(request, timeout=25) as response:
-            payload = json.loads(response.read().decode("utf-8"))
-        translated = [item.get("text", "").strip() for item in payload.get("translations", [])]
-        if len(translated) != len(titles):
-            raise ValueError("translation response count mismatch")
-        return [value or original for value, original in zip(translated, originals)]
-    except (HTTPError, URLError, TimeoutError, ValueError, json.JSONDecodeError) as error:
-        print(f"News title translation unavailable ({type(error).__name__}); keeping original titles.")
-        return originals
+    return translate_texts(titles, DEEPL_AUTH_KEY)
 
 
 def safe_http_error(error: HTTPError) -> str:
@@ -126,7 +108,7 @@ def get_matches(previous: dict, now: datetime) -> tuple[dict, list[dict], str]:
         old_match = previous.get("match") or {}
         if usable_next(old_match, now):
             return old_match, previous.get("results", []), "stale"
-        return ({"next": None, "message": "Matchdaten warten auf das Repository-Secret FOOTBALL_DATA_API_KEY. Der offizielle Spielplan bleibt verlinkt."}, previous.get("results", []), "unconfigured")
+        return ({"next": None, "message": "Match data is not configured yet. Confirmed fixtures will appear when the feed is available."}, previous.get("results", []), "unconfigured")
     query = urlencode({"dateFrom": (now - timedelta(days=90)).date().isoformat(), "dateTo": (now + timedelta(days=180)).date().isoformat(), "limit": 100})
     try:
         payload = json.loads(fetch(f"{FOOTBALL_API}/teams/{REAL_MADRID_ID}/matches?{query}", {"X-Auth-Token": FOOTBALL_TOKEN, "Accept": "application/json"}).decode("utf-8"))
@@ -190,23 +172,135 @@ def child_text(node: ET.Element, name: str) -> str:
     return ""
 
 
-def article_image(node: ET.Element) -> str:
+def trusted_image_url(value: str) -> str:
+    candidate = html.unescape((value or "").strip())
+    if candidate.startswith("//"):
+        candidate = "https:" + candidate
+    parsed = urlparse(candidate)
+    host = (parsed.hostname or "").lower()
+    trusted = (
+        host == "marca.com" or host.endswith(".marca.com")
+        or host == "uecdn.es" or host.endswith(".uecdn.es")
+        or host == "uecdn.com" or host.endswith(".uecdn.com")
+        or host == "estaticos-marca.com" or host.endswith(".estaticos-marca.com")
+        or host == "phantom-marca.unidadeditorial.es"
+    )
+    return candidate if parsed.scheme == "https" and trusted else ""
+
+
+def rss_article_image(node: ET.Element) -> str:
     for child in node.iter():
         if local_name(child.tag) in {"content", "thumbnail", "enclosure"}:
-            candidate = child.attrib.get("url", "")
-            host = urlparse(candidate).hostname or ""
-            trusted = host == "marca.com" or host.endswith(".marca.com") or host == "uecdn.es" or host.endswith(".uecdn.es") or host == "uecdn.com" or host.endswith(".uecdn.com")
-            if candidate.startswith("https://") and trusted:
+            candidate = trusted_image_url(child.attrib.get("url", ""))
+            if candidate:
                 return candidate
     description = html.unescape(child_text(node, "description"))
     match = re.search(r"<img[^>]+src=[\"'](https://[^\"']+)[\"']", description, re.I)
     if match:
-        url = match.group(1)
-        host = urlparse(url).hostname or ""
-        trusted = host == "marca.com" or host.endswith(".marca.com") or host == "uecdn.es" or host.endswith(".uecdn.es") or host == "uecdn.com" or host.endswith(".uecdn.com")
-        if trusted:
-            return url
+        return trusted_image_url(match.group(1))
     return ""
+
+
+class ArticleImageMetadata(HTMLParser):
+    """Read only publisher-provided image metadata from an individual MARCA article."""
+
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.images: list[str] = []
+        self._json_ld = False
+        self._json_ld_text: list[str] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        attributes = {key.lower(): value or "" for key, value in attrs}
+        if tag.lower() == "meta":
+            name = (attributes.get("property") or attributes.get("name") or "").lower()
+            if name in {"og:image", "og:image:secure_url", "twitter:image", "twitter:image:src"}:
+                self.images.append(attributes.get("content", ""))
+        elif tag.lower() == "link" and "image_src" in attributes.get("rel", "").lower():
+            self.images.append(attributes.get("href", ""))
+        elif tag.lower() == "script" and "ld+json" in attributes.get("type", "").lower():
+            self._json_ld = True
+            self._json_ld_text = []
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag.lower() == "script" and self._json_ld:
+            try:
+                payload = json.loads("".join(self._json_ld_text))
+                self.images.extend(jsonld_images(payload))
+            except (json.JSONDecodeError, TypeError):
+                pass
+            self._json_ld = False
+            self._json_ld_text = []
+
+    def handle_data(self, data: str) -> None:
+        if self._json_ld:
+            self._json_ld_text.append(data)
+
+
+def jsonld_images(value: object) -> list[str]:
+    images: list[str] = []
+    if isinstance(value, dict):
+        image = value.get("image")
+        if isinstance(image, str):
+            images.append(image)
+        elif isinstance(image, dict) and isinstance(image.get("url"), str):
+            images.append(image["url"])
+        elif isinstance(image, list):
+            for item in image:
+                if isinstance(item, str):
+                    images.append(item)
+                elif isinstance(item, dict) and isinstance(item.get("url"), str):
+                    images.append(item["url"])
+        for item in value.values():
+            if isinstance(item, (dict, list)):
+                images.extend(jsonld_images(item))
+    elif isinstance(value, list):
+        for item in value:
+            images.extend(jsonld_images(item))
+    return images
+
+
+def article_page_image(url: str) -> str:
+    """Resolve the article's own Open Graph/Twitter/NewsArticle image metadata."""
+    try:
+        request = Request(url, headers={
+            "User-Agent": USER_AGENT,
+            "Accept": "text/html,application/xhtml+xml",
+        })
+        with urlopen(request, timeout=18) as response:
+            charset = response.headers.get_content_charset() or "utf-8"
+            document = response.read(1_500_000).decode(charset, errors="replace")
+        metadata = ArticleImageMetadata()
+        metadata.feed(document)
+        for candidate in metadata.images:
+            image = trusted_image_url(candidate)
+            if image:
+                return image
+    except (HTTPError, URLError, TimeoutError, OSError, ValueError):
+        pass
+    return ""
+
+
+def image_url_loads(url: str) -> bool:
+    """Confirm a trusted article image URL responds with image bytes before publishing it."""
+    if not trusted_image_url(url):
+        return False
+    try:
+        request = Request(url, headers={
+            "User-Agent": USER_AGENT,
+            "Accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+            "Range": "bytes=0-31",
+        })
+        with urlopen(request, timeout=12) as response:
+            if not trusted_image_url(response.geturl()):
+                return False
+            content_type = response.headers.get_content_type().lower()
+            prefix = response.read(32)
+        if content_type.startswith("image/"):
+            return bool(prefix)
+        return prefix.startswith((b"\xff\xd8\xff", b"\x89PNG\r\n\x1a\n", b"GIF87a", b"GIF89a", b"RIFF"))
+    except (HTTPError, URLError, TimeoutError, OSError, ValueError):
+        return False
 
 
 def parse_news(previous: dict) -> tuple[list[dict], str]:
@@ -236,7 +330,7 @@ def parse_news(previous: dict) -> tuple[list[dict], str]:
                         published = published.replace(tzinfo=timezone.utc)
                 except (TypeError, ValueError, OverflowError):
                     continue
-                collected.append({"title": re.sub(r"\s+", " ", html.unescape(title)), "url": link, "publishedAt": published.astimezone(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"), "source": source, "image": article_image(item)})
+                collected.append({"title": re.sub(r"\s+", " ", html.unescape(title)), "url": link, "publishedAt": published.astimezone(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"), "source": source, "image": rss_article_image(item)})
         except (HTTPError, URLError, TimeoutError, ET.ParseError, ValueError) as error:
             errors += 1
             print(f"News feed {source} unavailable ({type(error).__name__}).")
@@ -248,15 +342,44 @@ def parse_news(previous: dict) -> tuple[list[dict], str]:
             if isinstance(item, dict) and item.get("url")
         }
         pending = []
+        now = datetime.now(timezone.utc)
         for article in articles:
             previous_article = previous_by_url.get(article["url"], {})
             article["titleEn"] = previous_article.get("titleEn", "") if previous_article.get("title") == article["title"] else ""
             if not article["titleEn"]:
                 pending.append(article)
-        translations = translate_titles([article["title"] for article in pending])
+            rss_image = trusted_image_url(article.get("image", ""))
+            previous_image = trusted_image_url(previous_article.get("image", ""))
+            checked_at = previous_article.get("imageCheckedAt")
+            try:
+                recently_checked = bool(checked_at) and now - datetime.fromisoformat(checked_at.replace("Z", "+00:00")) < timedelta(hours=24)
+            except (TypeError, ValueError):
+                recently_checked = False
+            checked_now = False
+            image = ""
+            image_source = ""
+            if rss_image:
+                if rss_image == previous_image or image_url_loads(rss_image):
+                    image, image_source = rss_image, "rss"
+                else:
+                    checked_now = True
+            elif previous_image:
+                image = previous_image
+                image_source = previous_article.get("imageSource") or "article"
+            if not image and (not recently_checked or checked_now):
+                checked_now = True
+                page_image = article_page_image(article["url"])
+                if page_image and image_url_loads(page_image):
+                    image, image_source = page_image, "article"
+            article["image"] = image
+            article["imageSource"] = image_source
+            article["imageCheckedAt"] = now.isoformat(timespec="seconds").replace("+00:00", "Z") if checked_now else previous_article.get("imageCheckedAt")
+        translations, translation_ok = translate_texts_with_status(
+            [article["title"] for article in pending], DEEPL_AUTH_KEY
+        )
         for article, translated in zip(pending, translations):
             # Keep the source language intact and expose the English title separately.
-            article["titleEn"] = translated if translated != article["title"] else ""
+            article["titleEn"] = translated if translation_ok else ""
         return articles, "ok"
     old = previous.get("news") if isinstance(previous.get("news"), list) else []
     if old:
