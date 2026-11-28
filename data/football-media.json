@@ -1,10 +1,95 @@
 {
   "match": {
-    "next": null,
-    "message": "Verified match data is temporarily unavailable. Check the official fixture list."
+    "next": {
+      "id": 564762,
+      "utcDate": "2026-11-28T20:00:00Z",
+      "status": "TIMED",
+      "competition": "Primera Division",
+      "venue": "",
+      "home": {
+        "id": 86,
+        "name": "Real Madrid CF",
+        "shortName": "Real Madrid",
+        "crest": "https://crests.football-data.org/86.png"
+      },
+      "away": {
+        "id": 263,
+        "name": "Deportivo Alavés",
+        "shortName": "Alavés",
+        "crest": "https://crests.football-data.org/263.png"
+      }
+    },
+    "message": ""
   },
-  "results": [],
-  "matchStatus": "unavailable",
+  "results": [
+    {
+      "id": 575397,
+      "utcDate": "2026-11-24T20:00:00Z",
+      "competition": "UEFA Champions League",
+      "home": {
+        "id": 86,
+        "name": "Real Madrid CF",
+        "shortName": "Real Madrid",
+        "crest": "https://crests.football-data.org/86.png"
+      },
+      "away": {
+        "id": 674,
+        "name": "PSV",
+        "shortName": "PSV",
+        "crest": "https://crests.football-data.org/674.png"
+      },
+      "score": {
+        "home": 5,
+        "away": 1
+      },
+      "status": "FINISHED"
+    },
+    {
+      "id": 564754,
+      "utcDate": "2026-11-21T20:00:00Z",
+      "competition": "Primera Division",
+      "home": {
+        "id": 86,
+        "name": "Real Madrid CF",
+        "shortName": "Real Madrid",
+        "crest": "https://crests.football-data.org/86.png"
+      },
+      "away": {
+        "id": 558,
+        "name": "RC Celta de Vigo",
+        "shortName": "Celta",
+        "crest": "https://crests.football-data.org/558.png"
+      },
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "status": "FINISHED"
+    },
+    {
+      "id": 564741,
+      "utcDate": "2026-11-07T20:00:00Z",
+      "competition": "Primera Division",
+      "home": {
+        "id": 95,
+        "name": "Valencia CF",
+        "shortName": "Valencia",
+        "crest": "https://crests.football-data.org/95.png"
+      },
+      "away": {
+        "id": 86,
+        "name": "Real Madrid CF",
+        "shortName": "Real Madrid",
+        "crest": "https://crests.football-data.org/86.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 3
+      },
+      "status": "FINISHED"
+    }
+  ],
+  "matchStatus": "ok",
   "news": [
     {
       "title": "Denis Suárez desafía el reinado de Arda Güler en el Bernabéu",
@@ -80,7 +165,7 @@
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": null,
-  "newsUpdatedAt": "2026-11-28T18:04:46Z",
-  "updatedAt": "2026-11-28T18:04:46Z"
+  "matchUpdatedAt": "2026-11-28T18:21:23Z",
+  "newsUpdatedAt": "2026-11-28T18:21:23Z",
+  "updatedAt": "2026-11-28T18:21:23Z"
 }
