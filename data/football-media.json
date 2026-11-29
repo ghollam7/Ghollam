@@ -92,6 +92,28 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Estallido tras el arbitraje de Soto Grado en el Real Madrid - Alavés y la roja a Bellingham: \"Es una vergüenza...\"",
+      "url": "https://www.marca.com/radio/2026/11/29/estallido-arbitraje-soto-grado-real-madrid-alaves-roja-bellingham-vergueenza.html",
+      "publishedAt": "2026-11-29T16:02:20Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/29/17959681348691.jpg",
+      "titleEn": "Outcry after Soto Grado's officiating in Real Madrid - Alavés and the red card for Bellingham: \"It's a disgrace...\"",
+      "translationAttemptedAt": "2026-11-29T21:15:27Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Bellingham: \"Estoy 100% seguro de que hubo contacto, no sé por qué ese ángulo no se mostró al árbitro\"",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/11/29/bellingham-100-seguro-hubo-contacto-ese-angulo-mostro-arbitro.html",
+      "publishedAt": "2026-11-29T13:53:19Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/29/17959603874884.jpg",
+      "titleEn": "Bellingham: \"I'm 100% sure there was contact. I don't know why that angle wasn't shown to the referee.\"",
+      "translationAttemptedAt": "2026-11-29T21:15:27Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Y al final, se quemó",
       "url": "https://www.marca.com/futbol/real-madrid/2026/11/29/final-quemo.html",
       "publishedAt": "2026-11-29T09:51:27Z",
@@ -167,32 +189,10 @@
       "translationAttemptedAt": "2026-11-28T23:26:05Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "El Bernabéu no le pita por capricho",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/11/28/bernabeu-le-pita-capricho.html",
-      "publishedAt": "2026-11-28T22:02:02Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/28/17959033111763.jpg",
-      "titleEn": "The Bernabéu doesn't boo him on a whim",
-      "translationAttemptedAt": "2026-11-28T23:26:05Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Raúl Varela estalla contra el Real Madrid: \"¡Qué pena da este equipo haciendo esto!\"",
-      "url": "https://www.marca.com/radio/2026/11/28/raul-varela-estalla-real-madrid-pena-da-equipo-haciendo-esto.html",
-      "publishedAt": "2026-11-28T21:20:30Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/28/17958997160361.jpg",
-      "titleEn": "Raúl Varela lashes out at Real Madrid: \"It's a shame to see this team doing this!\"",
-      "translationAttemptedAt": "2026-11-28T23:26:05Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-11-29T12:59:15Z",
-  "newsUpdatedAt": "2026-11-29T12:59:15Z",
-  "updatedAt": "2026-11-29T12:59:15Z"
+  "matchUpdatedAt": "2026-11-29T21:15:25Z",
+  "newsUpdatedAt": "2026-11-29T21:15:25Z",
+  "updatedAt": "2026-11-29T21:15:25Z"
 }
