@@ -92,6 +92,17 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "La regla por la que Mourinho pidió la roja para Quique y el desmentido de Denis: \"Estaba de espaldas, no lo vio\"",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/11/29/regla-mourinho-pidio-roja-quique-desmentido-denis-espaldas-vio.html",
+      "publishedAt": "2026-11-28T23:40:37Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/29/17959092328183.jpg",
+      "titleEn": "The rule Mourinho invoked to ask for Quique to be sent off and Denis' denial: \"I had my back turned. I didn't see it.\"",
+      "translationAttemptedAt": "2026-11-29T03:54:14Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Tenaglia, tras asaltar el Bernabéu: «Si no compites como competimos hoy, es muy difícil ganar aquí»",
       "url": "https://www.marca.com/radio/2026/11/29/tenaglia-asaltar-bernabeu-compites-competimos-hoy-dificil-ganar-aqui.html",
       "publishedAt": "2026-11-28T23:22:04Z",
@@ -178,21 +189,10 @@
       "translationAttemptedAt": "2026-11-28T20:33:24Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Uno a uno del Real Madrid frente al Alavés: comentarios y valoraciones",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/11/28/real-madrid-frente-alaves-comentarios-valoraciones.html",
-      "publishedAt": "2026-11-28T19:50:01Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/28/17958953849420.jpg",
-      "titleEn": "Real Madrid player ratings against Alavés: comments and assessments",
-      "translationAttemptedAt": null,
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-11-28T23:26:04Z",
-  "newsUpdatedAt": "2026-11-28T23:26:04Z",
-  "updatedAt": "2026-11-28T23:26:04Z"
+  "matchUpdatedAt": "2026-11-29T03:54:13Z",
+  "newsUpdatedAt": "2026-11-29T03:54:13Z",
+  "updatedAt": "2026-11-29T03:54:13Z"
 }
