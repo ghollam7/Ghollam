@@ -92,6 +92,83 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "La República Independiente de Mbappé",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/11/30/republica-independiente-mbappe.html",
+      "publishedAt": "2026-11-30T22:17:32Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/30/17960770410716.jpg",
+      "titleEn": "The Independent Republic of Mbappé",
+      "translationAttemptedAt": "2026-12-01T03:52:20Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "La 'propuesta' de David Sánchez: \"Hay que poner una pancarta de Negreira también en el Camp Nou\"",
+      "url": "https://www.marca.com/radio/2026/11/30/propuesta-david-sanchez-hay-poner-pancarta-negreira-tambien-camp-nou.html",
+      "publishedAt": "2026-11-30T21:50:08Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/10/21/17926140595458.jpg",
+      "titleEn": "David Sánchez's 'proposal': \"We should also put up a Negreira banner at Camp Nou\"",
+      "translationAttemptedAt": "2026-12-01T03:52:20Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Javier Casquero no duda: “No le quitaría jamás del partido, es el jugador más importante del Madrid”",
+      "url": "https://www.marca.com/radio/2026/11/30/javier-casquero-duda-le-quitaria-jamas-partido-jugador-importante-madrid.html",
+      "publishedAt": "2026-11-30T20:36:09Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/17/17948705153511.jpg",
+      "titleEn": "Javier Casquero has no doubts: “I would never take him off the pitch. He's Madrid's most important player.”",
+      "translationAttemptedAt": "2026-12-01T03:52:20Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "La sombra de Vinicius enciende la mecha: \"Ancelotti está fracasando y Xabi Alonso es la vergüenza del Chelsea\"",
+      "url": "https://www.marca.com/radio/2026/11/30/sombra-vinicius-enciende-mecha-ancelotti-fracasando-xabi-alonso-vergueenza-chelsea.html",
+      "publishedAt": "2026-11-30T19:19:04Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/30/17960663314732.jpg",
+      "titleEn": "Vinícius' shadow lights the fuse: \"Ancelotti is failing, and Xabi Alonso is Chelsea's embarrassment\"",
+      "translationAttemptedAt": "2026-12-01T03:52:20Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Matías Prats carga contra Mourinho: “Sus excusas son lamentables, de mal deportista”",
+      "url": "https://www.marca.com/radio/2026/11/30/matias-prats-carga-mourinho-excusas-son-lamentables-mal-deportista.html",
+      "publishedAt": "2026-11-30T18:37:51Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/30/17960638679458.jpg",
+      "titleEn": "Matías Prats criticizes Mourinho: \"His excuses are pathetic, typical of a bad sport\"",
+      "translationAttemptedAt": "2026-12-01T03:52:20Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "La culpa de no ganar nada es de Mbappé por meter tantos goles",
+      "url": "https://www.marca.com/futbol/premios-marca/opinion/2026/11/30/culpa-ganar-mbappe-meter-tantos-goles.html",
+      "publishedAt": "2026-11-30T16:10:25Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/30/17960550145882.jpg",
+      "titleEn": "It's Mbappé's fault for scoring so many goals that we didn't win anything.",
+      "translationAttemptedAt": "2026-12-01T03:52:20Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Zubeldia sigue de baja a dos días de que la Real reciba al Real Madrid",
+      "url": "https://www.marca.com/futbol/real-sociedad/2026/11/30/zubeldia-sigue-baja-dos-dias-real-reciba-real-madrid.html",
+      "publishedAt": "2026-11-30T15:12:18Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/30/17960515235806.jpg",
+      "titleEn": "Zubeldia remains sidelined two days before Real Sociedad hosts Real Madrid",
+      "translationAttemptedAt": "2026-12-01T03:52:20Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "LaLiga pone horario al regreso del Real Madrid a Riazor y al Barça-Real Sociedad",
       "url": "https://www.marca.com/futbol/primera-division/2026/11/30/laliga-pone-horario-regreso-real-madrid-riazor-barca-real-sociedad.html",
       "publishedAt": "2026-11-30T12:16:40Z",
@@ -112,87 +189,10 @@
       "translationAttemptedAt": "2026-11-30T13:02:12Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Mario Cortegana señala el gran problema del Real Madrid: \"Hasta que no vendan a uno de los dos...\"",
-      "url": "https://www.marca.com/radio/2026/11/30/mario-cortegana-senala-gran-problema-real-madrid-vendan-dos.html",
-      "publishedAt": "2026-11-30T10:54:50Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/30/17960360811810.jpg",
-      "titleEn": "Mario Cortegana points out Real Madrid's big problem: \"Until they sell one of the two...\"",
-      "translationAttemptedAt": "2026-11-30T13:02:12Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Alberto Núñez Feijóo se desata a lo Jude Bellingham en su primera reacción tras ganar las elecciones del 29N: “Una noche para la historia”",
-      "url": "https://www.marca.com/tiramillas/politica/elecciones-generales/2026/11/30/alberto-nunez-feijoo-desata-jude-bellingham-primera-reaccion-ganar-elecciones-29n-noche-historia.html",
-      "publishedAt": "2026-11-30T09:00:15Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/30/17960292094613.jpg",
-      "titleEn": "Alberto Núñez Feijóo channels his inner Jude Bellingham in his first reaction after winning the November 29 elections: \"A night for the history books.\"",
-      "translationAttemptedAt": "2026-11-30T13:02:12Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Aramburu, sancionado ante el Real Madrid",
-      "url": "https://www.marca.com/futbol/real-sociedad/2026/11/30/aramburu-sancionado-real-madrid.html",
-      "publishedAt": "2026-11-30T08:49:52Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/30/17960285882114.jpg",
-      "titleEn": "Aramburu, sanctioned against Real Madrid",
-      "translationAttemptedAt": "2026-11-30T13:02:12Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Roberto Gómez carga contra Mourinho tras la derrota del Madrid: \"Se equivocó en todo contra el Alavés\"",
-      "url": "https://www.marca.com/radio/2026/11/30/roberto-gomez-carga-mourinho-derrota-madrid-equivoco-alaves.html",
-      "publishedAt": "2026-11-30T08:00:39Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/30/17960256370911.jpg",
-      "titleEn": "Roberto Gómez lashes out at Mourinho after Madrid's defeat: \"He got everything wrong against Alavés\"",
-      "translationAttemptedAt": "2026-11-30T13:02:12Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "La gala del Pichichi se celebra hoy 30 de noviembre en Barcelona",
-      "url": "https://www.marca.com/futbol/premios-marca/2026/11/30/gala-pichichi-celebra-hoy-30-noviembre-barcelona.html",
-      "publishedAt": "2026-11-30T06:49:38Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/30/17960213757425.jpg",
-      "titleEn": "The Pichichi Gala is being held today, November 30, in Barcelona",
-      "translationAttemptedAt": "2026-11-30T13:02:12Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "El zasca de Luis Figo a Gabriel Rufián tras las eleciones: ¿Mala noche predicador? Tómate un Lorazepam\"",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/11/30/zasca-luis-figo-gabriel-rufian-eleciones-mala-noche-predicador-tomate-lorazepam.html",
-      "publishedAt": "2026-11-30T06:42:50Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/30/17960209670702.jpg",
-      "titleEn": "Luis Figo's dig at Gabriel Rufián after the elections: \"Bad night, preacher? Take a Lorazepam.\"",
-      "translationAttemptedAt": "2026-11-30T13:02:12Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Vinicius, patata caliente",
-      "url": "https://www.marca.com/futbol/real-madrid/opinion/2026/11/30/vinicius-patata-caliente.html",
-      "publishedAt": "2026-11-30T05:52:03Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/30/17960179140027.jpg",
-      "titleEn": "Vinicius, hot potato",
-      "translationAttemptedAt": "2026-11-30T13:02:12Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-11-30T13:02:11Z",
-  "newsUpdatedAt": "2026-11-30T13:02:11Z",
-  "updatedAt": "2026-11-30T13:02:11Z"
+  "matchUpdatedAt": "2026-12-01T03:52:20Z",
+  "newsUpdatedAt": "2026-12-01T03:52:20Z",
+  "updatedAt": "2026-12-01T03:52:20Z"
 }
