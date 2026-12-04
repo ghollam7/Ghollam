@@ -92,6 +92,83 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Deco: \"¿Los gatos de Mourinho? Yo no sé dónde están...\"",
+      "url": "https://www.marca.com/futbol/barcelona/2026/12/04/deco-gatos-mourinho-estan.html",
+      "publishedAt": "2026-12-04T18:39:22Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/09/19/17898275651055.jpg",
+      "titleEn": "Deco: \"Mourinho's cats? I don't know where they are...\"",
+      "translationAttemptedAt": "2026-12-04T18:50:13Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Ver un partido siguiendo sólo a Mbappé o Lamine Yamal: así será el fútbol del futuro",
+      "url": "https://www.marca.com/futbol/2026/12/04/ver-partido-siguiendo-mbappe-lamine-yamal-asi-sera-futbol-futuro.html",
+      "publishedAt": "2026-12-04T16:37:08Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/04/17964022121043.jpg",
+      "titleEn": "Watching a match by following only Mbappé or Lamine Yamal: this is what soccer will be like in the future",
+      "translationAttemptedAt": "2026-12-04T18:50:13Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Güler entra en el 'Big Three' junto a Mbappé y Bellingham",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/04/gueler-entra-big-three-mbappe-bellingham.html",
+      "publishedAt": "2026-12-04T15:13:19Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/04/17963971967491.jpg",
+      "titleEn": "Güler joins the 'Big Three' alongside Mbappé and Bellingham",
+      "translationAttemptedAt": "2026-12-04T18:50:13Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Tebas: \"El Real Madrid ha creado un estilo de victimismo y egocentrismo\"",
+      "url": "https://www.marca.com/futbol/primera-division/2026/12/04/tebas-real-madrid-creado-estilo-victimismo-egocentrismo.html",
+      "publishedAt": "2026-12-04T14:21:54Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/04/17963941024144.png",
+      "titleEn": "Tebas: \"Real Madrid has created a style of victimhood and egocentrism\"",
+      "translationAttemptedAt": "2026-12-04T18:50:13Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Ávila, un inédito ante el Madrid",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/04/avila-inedito-madrid.html",
+      "publishedAt": "2026-12-04T13:36:20Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/04/17963962043713.jpg",
+      "titleEn": "Ávila, an unprecedented opponent for Madrid",
+      "translationAttemptedAt": "2026-12-04T18:50:13Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Ávila-Real Madrid y Zaragoza- Barça",
+      "url": "https://www.marca.com/futbol/copa-rey/2026/12/04/avila-real-madrid-zaragoza-barca.html",
+      "publishedAt": "2026-12-04T12:24:54Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/04/17963870899412.png",
+      "titleEn": "Ávila-Real Madrid and Zaragoza-Barça",
+      "translationAttemptedAt": "2026-12-04T18:50:13Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Valverde 2031: el Real Madrid renueva a su capitán para el próximo lustro",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/04/valverde-2031-real-madrid-renueva-capitan-proximo-lustro.html",
+      "publishedAt": "2026-12-04T11:06:37Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/04/17963823862043.jpg",
+      "titleEn": "Valverde 2031: Real Madrid extends its captain's contract for the next five years",
+      "translationAttemptedAt": "2026-12-04T18:50:13Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "La dieta Jude: comer cuatro veces, picar tres... y algún pecadillo",
       "url": "https://www.marca.com/futbol/real-madrid/2026/12/04/dieta-jude-comer-cuatro-veces-picar-tres-algun-pecadillo.html",
       "publishedAt": "2026-12-04T08:44:36Z",
@@ -112,87 +189,10 @@
       "translationAttemptedAt": "2026-12-04T09:55:57Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Los gatos de Mourinho en la barriga",
-      "url": "https://www.marca.com/futbol/real-madrid/opinion/2026/12/04/gatos-mourinho-barriga.html",
-      "publishedAt": "2026-12-04T08:35:23Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/04/17963733151851.jpg",
-      "titleEn": "Mourinho's cats on his belly",
-      "translationAttemptedAt": "2026-12-04T09:55:57Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "El poder de Mbappé: les pide a Güler y Vinicius que se levanten y le obedecen al instante",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/04/mbappe-les-pide-gueler-vinicius-levanten-le-obedecen-instante.html",
-      "publishedAt": "2026-12-04T08:19:40Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/04/17963723741543.jpg",
-      "titleEn": "The power of Mbappé: He asks Güler and Vinícius to stand up, and they obey him instantly",
-      "translationAttemptedAt": "2026-12-04T09:55:57Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Rayan, el 'Menino de Ouro' del Bournemouth: \"Queremos ganar la Europa League y pelear con el 'Big Six\"",
-      "url": "https://www.marca.com/futbol/premier-league/2026/12/04/rayan-menino-ouro-bournemouth-queremos-ganar-europa-league-pelear-big-six.html",
-      "publishedAt": "2026-12-04T06:28:37Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/04/17963657019830.jpg",
-      "titleEn": "Rayan, Bournemouth's 'Menino de Ouro': \"We want to win the Europa League and take on the 'Big Six'\"",
-      "translationAttemptedAt": "2026-12-04T09:55:57Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Aranda vuelve a ser el 'rey del regate': \"Todo el mundo conoce sus cualidades\"",
-      "url": "https://www.marca.com/futbol/liga-portuguesa/2026/12/04/aranda-vuelve-rey-regate-mundo-conoce-cualidades.html",
-      "publishedAt": "2026-12-04T05:20:07Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/04/17963615914479.jpg",
-      "titleEn": "Aranda is once again the 'king of dribbling': \"Everyone knows his qualities\"",
-      "translationAttemptedAt": "2026-12-04T09:55:57Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "El Corrillo: \"Mourinho utiliza el VAR para alimentar un relato de conspiración y Simeone manda un mensaje al club\"",
-      "url": "https://www.marca.com/radio/2026/12/03/corrillo-mourinho-utiliza-var-alimentar-relato-conspiracion-simeone-manda-mensaje-club.html",
-      "publishedAt": "2026-12-03T15:04:38Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/09/19/17898018069099.jpg",
-      "titleEn": "El Corrillo: \"Mourinho uses VAR to fuel a conspiracy narrative, and Simeone sends a message to the club\"",
-      "translationAttemptedAt": "2026-12-03T19:05:37Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Endrick se planta",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/03/endrick-planta.html",
-      "publishedAt": "2026-12-03T14:48:59Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/03/17963093341287.jpg",
-      "titleEn": "Endrick stands his ground",
-      "translationAttemptedAt": "2026-12-03T19:05:37Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Las chicas del Real Madrid reciben sus coches: cuál ha escogido cada jugadora",
-      "url": "https://www.marca.com/coches-y-motos/coches/2026/12/03/chicas-real-madrid-reciben-coches-escogido-jugadora.html",
-      "publishedAt": "2026-12-03T14:14:41Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/03/17963072783867.jpg",
-      "titleEn": "The Real Madrid women's team get their cars: which one did each player choose?",
-      "translationAttemptedAt": "2026-12-03T19:05:37Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-04T09:55:56Z",
-  "newsUpdatedAt": "2026-12-04T09:55:56Z",
-  "updatedAt": "2026-12-04T09:55:56Z"
+  "matchUpdatedAt": "2026-12-04T18:50:11Z",
+  "newsUpdatedAt": "2026-12-04T18:50:11Z",
+  "updatedAt": "2026-12-04T18:50:11Z"
 }
