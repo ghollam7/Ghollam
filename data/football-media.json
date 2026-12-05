@@ -92,6 +92,28 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Real Madrid TV replica a Deco por el caso Negreira con un “lo saben de sobra”",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/05/real-madrid-tv-replica-deco-caso-negreira-sobra.html",
+      "publishedAt": "2026-12-05T07:40:27Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/09/19/17898275651055.jpg",
+      "titleEn": "Real Madrid TV responds to Deco regarding the Negreira case with a \"they know it all too well\"",
+      "translationAttemptedAt": "2026-12-05T09:48:25Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "A vueltas con el realizador de TV: ¿Tiene alguna influencia en lo que se muestra en el VAR?",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/05/vueltas-realizador-tv-influencia-muestra-var.html",
+      "publishedAt": "2026-12-05T06:39:35Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/05/17964527619877.jpg",
+      "titleEn": "Back to the TV director: Do you have any influence on what is shown in the VAR?",
+      "translationAttemptedAt": "2026-12-05T09:48:25Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Bellingham, la última pieza del blindaje",
       "url": "https://www.marca.com/futbol/real-madrid/2026/12/04/bellingham-ultima-pieza-blindaje.html",
       "publishedAt": "2026-12-04T22:48:55Z",
@@ -167,32 +189,10 @@
       "translationAttemptedAt": "2026-12-04T18:50:13Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Valverde 2031: el Real Madrid renueva a su capitán para el próximo lustro",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/04/valverde-2031-real-madrid-renueva-capitan-proximo-lustro.html",
-      "publishedAt": "2026-12-04T11:06:37Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/04/17963823862043.jpg",
-      "titleEn": "Valverde 2031: Real Madrid extends its captain's contract for the next five years",
-      "translationAttemptedAt": "2026-12-04T18:50:13Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "La dieta Jude: comer cuatro veces, picar tres... y algún pecadillo",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/04/dieta-jude-comer-cuatro-veces-picar-tres-algun-pecadillo.html",
-      "publishedAt": "2026-12-04T08:44:36Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/04/17963738657676.jpg",
-      "titleEn": "The Jude Diet: Eat four times, snack three times… and a little indulgence",
-      "translationAttemptedAt": "2026-12-04T09:55:57Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-05T01:35:54Z",
-  "newsUpdatedAt": "2026-12-05T01:35:54Z",
-  "updatedAt": "2026-12-05T01:35:54Z"
+  "matchUpdatedAt": "2026-12-05T09:48:23Z",
+  "newsUpdatedAt": "2026-12-05T09:48:23Z",
+  "updatedAt": "2026-12-05T09:48:23Z"
 }
