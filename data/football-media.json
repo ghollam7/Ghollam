@@ -92,6 +92,17 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Bellingham, la última pieza del blindaje",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/04/bellingham-ultima-pieza-blindaje.html",
+      "publishedAt": "2026-12-04T22:48:55Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/04/17964245262043.jpg",
+      "titleEn": "",
+      "translationAttemptedAt": "2026-12-05T01:35:55Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Deco: \"¿Los gatos de Mourinho? Yo no sé dónde están...\"",
       "url": "https://www.marca.com/futbol/barcelona/2026/12/04/deco-gatos-mourinho-estan.html",
       "publishedAt": "2026-12-04T18:39:22Z",
@@ -178,21 +189,10 @@
       "translationAttemptedAt": "2026-12-04T09:55:57Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Güler eclipsa el recuerdo de Toni Kroos",
-      "url": "https://www.marca.com/futbol/real-madrid/opinion/2026/12/04/gueler-eclipsa-recuerdo-toni-kroos.html",
-      "publishedAt": "2026-12-04T08:35:42Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/04/17963733366420.jpg",
-      "titleEn": "Güler overshadows the memory of Toni Kroos",
-      "translationAttemptedAt": "2026-12-04T09:55:57Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-04T18:50:11Z",
-  "newsUpdatedAt": "2026-12-04T18:50:11Z",
-  "updatedAt": "2026-12-04T18:50:11Z"
+  "matchUpdatedAt": "2026-12-05T01:35:54Z",
+  "newsUpdatedAt": "2026-12-05T01:35:54Z",
+  "updatedAt": "2026-12-05T01:35:54Z"
 }
