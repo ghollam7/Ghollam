@@ -92,6 +92,17 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Athletic - Real Madrid: Alineaciones probables",
+      "url": "https://www.marca.com/futbol/primera-division/2026/12/05/athletic-real-madrid-alineaciones-probables.html",
+      "publishedAt": "2026-12-05T19:31:17Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/05/17964990642576.jpg",
+      "titleEn": "Athletic - Real Madrid: Likely lineups",
+      "translationAttemptedAt": "2026-12-06T00:35:04Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Mourinho explica qué son los 'gatos escondidos': \"Hay cosas que se intentan esconder, pero son demasiado obvias...\"",
       "url": "https://www.marca.com/radio/2026/12/05/mourinho-explica-son-gatos-escondidos-hay-cosas-intentan-esconder-son-demasiado-obvias.html",
       "publishedAt": "2026-12-05T17:13:22Z",
@@ -178,21 +189,10 @@
       "translationAttemptedAt": "2026-12-05T09:48:25Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Bellingham, la última pieza del blindaje",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/04/bellingham-ultima-pieza-blindaje.html",
-      "publishedAt": "2026-12-04T22:48:55Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/04/17964245262043.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-05T01:35:55Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-05T18:39:23Z",
-  "newsUpdatedAt": "2026-12-05T18:39:23Z",
-  "updatedAt": "2026-12-05T18:39:23Z"
+  "matchUpdatedAt": "2026-12-06T00:35:03Z",
+  "newsUpdatedAt": "2026-12-06T00:35:03Z",
+  "updatedAt": "2026-12-06T00:35:03Z"
 }
