@@ -1,16 +1,16 @@
 {
   "match": {
     "next": {
-      "id": 564775,
-      "utcDate": "2026-12-06T15:15:00Z",
+      "id": 575280,
+      "utcDate": "2026-12-09T20:00:00Z",
       "status": "TIMED",
-      "competition": "Primera Division",
+      "competition": "UEFA Champions League",
       "venue": "",
       "home": {
-        "id": 77,
-        "name": "Athletic Club",
-        "shortName": "Athletic",
-        "crest": "https://crests.football-data.org/77.png"
+        "id": 57,
+        "name": "Arsenal FC",
+        "shortName": "Arsenal",
+        "crest": "https://crests.football-data.org/57.png"
       },
       "away": {
         "id": 86,
@@ -22,6 +22,28 @@
     "message": ""
   },
   "results": [
+    {
+      "id": 564775,
+      "utcDate": "2026-12-06T15:15:00Z",
+      "competition": "Primera Division",
+      "home": {
+        "id": 77,
+        "name": "Athletic Club",
+        "shortName": "Athletic",
+        "crest": "https://crests.football-data.org/77.png"
+      },
+      "away": {
+        "id": 86,
+        "name": "Real Madrid CF",
+        "shortName": "Real Madrid",
+        "crest": "https://crests.football-data.org/86.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "status": "FINISHED"
+    },
     {
       "id": 564855,
       "utcDate": "2026-12-02T18:00:00Z",
@@ -65,134 +87,112 @@
         "away": 2
       },
       "status": "FINISHED"
-    },
-    {
-      "id": 575397,
-      "utcDate": "2026-11-24T20:00:00Z",
-      "competition": "UEFA Champions League",
-      "home": {
-        "id": 86,
-        "name": "Real Madrid CF",
-        "shortName": "Real Madrid",
-        "crest": "https://crests.football-data.org/86.png"
-      },
-      "away": {
-        "id": 674,
-        "name": "PSV",
-        "shortName": "PSV",
-        "crest": "https://crests.football-data.org/674.png"
-      },
-      "score": {
-        "home": 5,
-        "away": 1
-      },
-      "status": "FINISHED"
     }
   ],
   "matchStatus": "ok",
   "news": [
     {
-      "title": "La primera derrota de un campeón de Europa",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/06/primera-derrota-campeon-europa.html",
-      "publishedAt": "2026-12-06T08:09:17Z",
+      "title": "Nuevo cabreo de Vinicius tras ser sustituido",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/06/nuevo-cabreo-vinicius-sustituido.html",
+      "publishedAt": "2026-12-06T17:03:24Z",
       "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/06/17965445558516.jpg",
-      "titleEn": "The first defeat of a European champion",
-      "translationAttemptedAt": "2026-12-06T08:13:53Z",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/06/17965765932275.jpg",
+      "titleEn": "Vinícius gets angry again after being subbed off",
+      "translationAttemptedAt": "2026-12-06T17:14:20Z",
       "imageSource": "rss",
       "imageCheckedAt": null
     },
     {
-      "title": "300 millones de diferencia entre el tercero de LaLiga y el siguiente",
-      "url": "https://www.marca.com/futbol/primera-division/opinion/2026/12/06/300-millones-diferencia-tercero-laliga-siguiente.html",
-      "publishedAt": "2026-12-06T06:48:28Z",
+      "title": "San Mamés alcanza un nuevo récord de asistencia en un partido de Liga",
+      "url": "https://www.marca.com/futbol/athletic/2026/12/06/san-mames-alcanza-nuevo-record-asistencia-partido-liga.html",
+      "publishedAt": "2026-12-06T17:01:33Z",
       "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/06/17965396945926.jpg",
-      "titleEn": "A €300 million difference between the third-placed team in LaLiga and the next one",
-      "translationAttemptedAt": "2026-12-06T08:13:53Z",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/06/17965764830523.jpg",
+      "titleEn": "San Mamés sets a new attendance record for a LaLiga match",
+      "translationAttemptedAt": "2026-12-06T17:14:20Z",
       "imageSource": "rss",
       "imageCheckedAt": null
     },
     {
-      "title": "Francia presume de un gigante madridista: \"Me fijo en Militao, lo primero es defender\"",
-      "url": "https://www.marca.com/futbol/mundial-sub-17/2026/12/06/francia-presume-gigante-madridista-me-fijo-militao-primero-defender.html",
-      "publishedAt": "2026-12-06T06:19:37Z",
+      "title": "La expulsión de Tchouameni previene a Terzic y corta el vuelo a Gere",
+      "url": "https://www.marca.com/futbol/athletic/2026/12/06/expulsion-tchouameni-previene-terzic-corta-vuelo-gere.html",
+      "publishedAt": "2026-12-06T16:35:07Z",
       "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/06/17965379694016.jpg",
-      "titleEn": "France boasts a Real Madrid giant: \"I look at Militao. The first thing is to defend\"",
-      "translationAttemptedAt": "2026-12-06T08:13:53Z",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/06/17965748973702.jpg",
+      "titleEn": "Tchouameni's sending-off warns Terzic and clips Gere's wings",
+      "translationAttemptedAt": "2026-12-06T17:14:20Z",
       "imageSource": "rss",
       "imageCheckedAt": null
     },
     {
-      "title": "Athletic - Real Madrid: Alineaciones probables",
-      "url": "https://www.marca.com/futbol/primera-division/2026/12/05/athletic-real-madrid-alineaciones-probables.html",
-      "publishedAt": "2026-12-05T19:31:17Z",
+      "title": "Tensión entre Iñaki y Rüdiger, Mourinho impasible… y otra roja: lo que no se vio de la expulsión de Tchouaméni",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/06/tension-inaki-ruediger-mourinho-impasible-roja-vio-expulsion-tchouameni.html",
+      "publishedAt": "2026-12-06T16:09:21Z",
       "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/05/17964990642576.jpg",
-      "titleEn": "Athletic - Real Madrid: Likely lineups",
-      "translationAttemptedAt": "2026-12-06T00:35:04Z",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/06/17965733558164.jpg",
+      "titleEn": "Tension between Iñaki and Rüdiger, Mourinho unmoved… and another red card: what wasn't seen of Tchouaméni's sending-off",
+      "translationAttemptedAt": "2026-12-06T17:14:20Z",
       "imageSource": "rss",
       "imageCheckedAt": null
     },
     {
-      "title": "Mourinho explica qué son los 'gatos escondidos': \"Hay cosas que se intentan esconder, pero son demasiado obvias...\"",
-      "url": "https://www.marca.com/radio/2026/12/05/mourinho-explica-son-gatos-escondidos-hay-cosas-intentan-esconder-son-demasiado-obvias.html",
-      "publishedAt": "2026-12-05T17:13:22Z",
+      "title": "Ettori disfruta en San Mamés",
+      "url": "https://www.marca.com/futbol/athletic/2026/12/06/ettori-disfruta-san-mames.html",
+      "publishedAt": "2026-12-06T15:26:03Z",
       "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/05/17964907932213.jpg",
-      "titleEn": "Mourinho explains what 'hidden cats' are: \"There are things that people try to hide, but they're too obvious...\"",
-      "translationAttemptedAt": "2026-12-05T18:39:23Z",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/06/17965707539350.jpg",
+      "titleEn": "Ettori enjoys San Mamés",
+      "translationAttemptedAt": "2026-12-06T17:14:20Z",
       "imageSource": "rss",
       "imageCheckedAt": null
     },
     {
-      "title": "Gerenabarrena, un pitbull de estreno",
-      "url": "https://www.marca.com/futbol/athletic/2026/12/05/gerenabarrena-pitbull-estreno.html",
-      "publishedAt": "2026-12-05T16:29:10Z",
+      "title": "Uno a uno del Real Madrid ante el Athletic: valoración y comentarios",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/06/real-madrid-athletic-valoracion-comentarios.html",
+      "publishedAt": "2026-12-06T15:14:09Z",
       "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/07/17940834387661.jpg",
-      "titleEn": "Gerenabarrena, a brand-new pit bull",
-      "translationAttemptedAt": "2026-12-05T18:39:23Z",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/06/17965700417822.jpg",
+      "titleEn": "Real Madrid player ratings vs. Athletic Bilbao: assessment and comments",
+      "translationAttemptedAt": "2026-12-06T17:14:20Z",
       "imageSource": "rss",
       "imageCheckedAt": null
     },
     {
-      "title": "Mourinho: \"Deco está muy feliz por el trabajo que hace muy bien y por el que no hace pero alguien hace por él\"",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/05/mourinho-deco-feliz-trabajo-bien-alguien.html",
-      "publishedAt": "2026-12-05T14:59:40Z",
+      "title": "Salta la sorpresa con Mbappé: primera suplencia por molestias... y el Madrid busca un '9'",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/06/salta-sorpresa-mbappe-primera-suplencia-molestias-madrid-busca-9.html",
+      "publishedAt": "2026-12-06T14:15:30Z",
       "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/05/17964827722868.jpg",
-      "titleEn": "Mourinho: \"Deco is very happy with the work he does very well and with the work he doesn't do but that someone else does for him.\"",
-      "translationAttemptedAt": "2026-12-05T18:39:23Z",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/06/17965665295262.jpg",
+      "titleEn": "Surprise with Mbappé: first time on the bench due to discomfort... and Madrid is looking for a '9'",
+      "translationAttemptedAt": "2026-12-06T17:14:20Z",
       "imageSource": "rss",
       "imageCheckedAt": null
     },
     {
-      "title": "Terzic: \"Mourinho ha sido fantástico conmigo, le conozco y le respeto\"",
-      "url": "https://www.marca.com/futbol/athletic/2026/12/05/terzic-mourinho-sido-fantastico-le-conozco-le-respeto.html",
-      "publishedAt": "2026-12-05T13:05:57Z",
+      "title": "A qué hora es el Athletic Club - Real Madrid: horario y dónde ver hoy en TV el partido de la jornada 15 de LaLiga EA Sports",
+      "url": "https://www.marca.com/futbol/primera-division/2026/12/06/que-hora-athletic-club-real-madrid-horario-donde-ver-hoy-tv-partido-jornada-15-laliga-ea-sports.html",
+      "publishedAt": "2026-12-06T13:32:13Z",
       "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/01/17935731337002.jpg",
-      "titleEn": "Terzic: \"Mourinho has been fantastic with me. I know him and I respect him.\"",
-      "translationAttemptedAt": "2026-12-05T18:39:23Z",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/06/17965639297471.png",
+      "titleEn": "What time is Athletic Club - Real Madrid: Kickoff time and where to watch today's LaLiga EA Sports Matchday 15 game on TV",
+      "translationAttemptedAt": "2026-12-06T17:14:20Z",
       "imageSource": "rss",
       "imageCheckedAt": null
     },
     {
-      "title": "La montaña rusa de Camavinga",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/05/montana-rusa-camavinga.html",
-      "publishedAt": "2026-12-05T11:10:26Z",
+      "title": "El Castilla suma un punto de mérito ante el Jaén",
+      "url": "https://www.marca.com/futbol/primera-rfef/2026/12/06/castilla-suma-punto-merito-jaen.html",
+      "publishedAt": "2026-12-06T13:12:02Z",
       "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/05/17964690149683.jpg",
-      "titleEn": "Camavinga's roller coaster",
-      "translationAttemptedAt": "2026-12-05T18:39:23Z",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/06/17965627187672.jpg",
+      "titleEn": "Castilla earns a point against Jaén",
+      "translationAttemptedAt": "2026-12-06T17:14:20Z",
       "imageSource": "rss",
       "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-06T08:13:51Z",
-  "newsUpdatedAt": "2026-12-06T08:13:51Z",
-  "updatedAt": "2026-12-06T08:13:51Z"
+  "matchUpdatedAt": "2026-12-06T17:14:18Z",
+  "newsUpdatedAt": "2026-12-06T17:14:18Z",
+  "updatedAt": "2026-12-06T17:14:18Z"
 }
