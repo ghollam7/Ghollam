@@ -92,6 +92,39 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "La primera derrota de un campeón de Europa",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/06/primera-derrota-campeon-europa.html",
+      "publishedAt": "2026-12-06T08:09:17Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/06/17965445558516.jpg",
+      "titleEn": "The first defeat of a European champion",
+      "translationAttemptedAt": "2026-12-06T08:13:53Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "300 millones de diferencia entre el tercero de LaLiga y el siguiente",
+      "url": "https://www.marca.com/futbol/primera-division/opinion/2026/12/06/300-millones-diferencia-tercero-laliga-siguiente.html",
+      "publishedAt": "2026-12-06T06:48:28Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/06/17965396945926.jpg",
+      "titleEn": "A €300 million difference between the third-placed team in LaLiga and the next one",
+      "translationAttemptedAt": "2026-12-06T08:13:53Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Francia presume de un gigante madridista: \"Me fijo en Militao, lo primero es defender\"",
+      "url": "https://www.marca.com/futbol/mundial-sub-17/2026/12/06/francia-presume-gigante-madridista-me-fijo-militao-primero-defender.html",
+      "publishedAt": "2026-12-06T06:19:37Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/06/17965379694016.jpg",
+      "titleEn": "France boasts a Real Madrid giant: \"I look at Militao. The first thing is to defend\"",
+      "translationAttemptedAt": "2026-12-06T08:13:53Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Athletic - Real Madrid: Alineaciones probables",
       "url": "https://www.marca.com/futbol/primera-division/2026/12/05/athletic-real-madrid-alineaciones-probables.html",
       "publishedAt": "2026-12-05T19:31:17Z",
@@ -156,43 +189,10 @@
       "translationAttemptedAt": "2026-12-05T18:39:23Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Bellingham y la batalla por 'Jude': el negocio de un nombre que no le pertenece en exclusiva",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/05/bellingham-batalla-jude-negocio-nombre-le-pertenece-exclusiva.html",
-      "publishedAt": "2026-12-05T10:02:06Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/05/17964649134727.jpg",
-      "titleEn": "Bellingham and the battle for 'Jude': The business of a name that doesn't belong to him exclusively",
-      "translationAttemptedAt": "2026-12-05T18:39:23Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Real Madrid TV replica a Deco por el caso Negreira con un “lo saben de sobra”",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/05/real-madrid-tv-replica-deco-caso-negreira-sobra.html",
-      "publishedAt": "2026-12-05T07:40:27Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/09/19/17898275651055.jpg",
-      "titleEn": "Real Madrid TV responds to Deco regarding the Negreira case with a \"they know it all too well\"",
-      "translationAttemptedAt": "2026-12-05T09:48:25Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "A vueltas con el realizador de TV: ¿Tiene alguna influencia en lo que se muestra en el VAR?",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/05/vueltas-realizador-tv-influencia-muestra-var.html",
-      "publishedAt": "2026-12-05T06:39:35Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/05/17964527619877.jpg",
-      "titleEn": "Back to the TV director: Do you have any influence on what is shown in the VAR?",
-      "translationAttemptedAt": "2026-12-05T09:48:25Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-06T00:35:03Z",
-  "newsUpdatedAt": "2026-12-06T00:35:03Z",
-  "updatedAt": "2026-12-06T00:35:03Z"
+  "matchUpdatedAt": "2026-12-06T08:13:51Z",
+  "newsUpdatedAt": "2026-12-06T08:13:51Z",
+  "updatedAt": "2026-12-06T08:13:51Z"
 }
