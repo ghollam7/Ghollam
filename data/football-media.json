@@ -92,6 +92,94 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Arsenal - Real Madrid: a qué hora es, horario y dónde ver en TV el partido de Champions League hoy",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/09/arsenal-real-madrid-hora-horario-ver-tv-partido-champions-league-hoy.html",
+      "publishedAt": "2026-12-09T12:36:23Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/06/17965665295262.jpg",
+      "titleEn": "Arsenal - Real Madrid: What time is it, what is the schedule, and where can you watch today's Champions League match on TV?",
+      "translationAttemptedAt": "2026-12-09T14:56:01Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Partidos de hoy, miércoles 9 de diciembre, de Champions League: horario y dónde ver en TV en directo",
+      "url": "https://www.marca.com/futbol/champions-league/2026/12/09/partidos-hoy-miercoles-9-diciembre-champions-league-horario-ver-tv.html",
+      "publishedAt": "2026-12-09T11:37:18Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/04/17963971967491.jpg",
+      "titleEn": "Today's Champions League matches, Wednesday, December 9: Kickoff times and where to watch live on TV",
+      "translationAttemptedAt": "2026-12-09T14:56:01Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "David Raya, la resistencia española",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/09/david-raya-resistencia-espanola.html",
+      "publishedAt": "2026-12-09T08:03:58Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/09/17968034243803.jpg",
+      "titleEn": "David Raya, the Spanish wall",
+      "translationAttemptedAt": "2026-12-09T14:56:01Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Highbury, el fuera de juego y la extraña historia de Zamora",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/09/highbury-fuera-juego-extrana-historia-zamora.html",
+      "publishedAt": "2026-12-09T08:02:40Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/09/17968033435718.jpg",
+      "titleEn": "Highbury, the offside rule, and the strange story of Zamora",
+      "translationAttemptedAt": "2026-12-09T14:56:01Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Arteta, con MARCA: \"Perder la final de la pasada Champions me dejó tocado\"",
+      "url": "https://www.marca.com/futbol/champions-league/2026/12/09/arteta-marca-perder-final-pasada-champions-me-dejo-tocado.html",
+      "publishedAt": "2026-12-09T07:51:34Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/09/17968026895988.jpg",
+      "titleEn": "Arteta, to MARCA: \"Losing last season's Champions League final really affected me\"",
+      "translationAttemptedAt": "2026-12-09T14:56:01Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Arsenal - Real Madrid: Una cuenta pendiente en el refugio europeo",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/09/arsenal-real-madrid-cuenta-pendiente-refugio-europeo.html",
+      "publishedAt": "2026-12-09T07:03:29Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/09/17967998087289.jpg",
+      "titleEn": "Arsenal - Real Madrid: Unfinished business in the European arena",
+      "translationAttemptedAt": "2026-12-09T14:56:01Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Álvaro Benito retrata lo más \"preocupante\" de Vinicius en el Real Madrid",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/09/alvaro-benito-retrata-preocupante-vinicius-real-madrid.html",
+      "publishedAt": "2026-12-09T06:07:19Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/09/17967964357947.jpg",
+      "titleEn": "Álvaro Benito describes the most \"worrying\" aspect of Vinícius at Real Madrid",
+      "translationAttemptedAt": "2026-12-09T14:56:01Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "El vaticinio de Luis Enrique que retrata la Champions y podría afectar a Barcelona y Madrid",
+      "url": "https://www.marca.com/futbol/champions-league/2026/12/09/vaticinio-luis-enrique-retrata-champions-podria-afectar-barcelona-madrid.html",
+      "publishedAt": "2026-12-09T05:28:06Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/09/17967940776289.jpg",
+      "titleEn": "Luis Enrique's prediction about the Champions League that could affect Barcelona and Madrid",
+      "translationAttemptedAt": "2026-12-09T14:56:01Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "El Madrid busca sellar una Youth 'top'",
       "url": "https://www.marca.com/futbol/real-madrid/2026/12/08/madrid-busca-sellar-youth-top.html",
       "publishedAt": "2026-12-08T20:15:17Z",
@@ -101,98 +189,10 @@
       "translationAttemptedAt": "2026-12-09T02:11:04Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Mourinho: \"¿Qué tropiezos? ¿Eres matemático?\"",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/08/mourinho-tropiezos-matematico.html",
-      "publishedAt": "2026-12-08T19:21:07Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/08/17967456175646.jpg",
-      "titleEn": "Mourinho: \"What setbacks? Are you a mathematician?\"",
-      "translationAttemptedAt": "2026-12-09T02:11:04Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Clasificación de la Champions League, en directo: el Barcelona busca empatar al Real Madrid en el liderato",
-      "url": "https://www.marca.com/futbol/champions-league/2026/12/08/clasificacion-champions-league-directo-barcelona-busca-empatar-real-madrid-liderato.html",
-      "publishedAt": "2026-12-08T19:11:27Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/10/13/17919231864387.jpg",
-      "titleEn": "Champions League standings, live: Barcelona looking to draw level with Real Madrid at the top",
-      "translationAttemptedAt": "2026-12-09T02:11:04Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Cucurella: \"Todos sabemos las cosas que pasan\"",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/08/cucurella-todos-sabemos-cosas-pasan.html",
-      "publishedAt": "2026-12-08T19:03:50Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/08/17967566264686.jpg",
-      "titleEn": "Cucurella: \"We all know what's going on\"",
-      "translationAttemptedAt": "2026-12-09T02:11:04Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Fàbregas pone el ojo en 'La Fábrica': \"Cesc quiere a Joan Martínez, pero la Bundesliga también le sigue\"",
-      "url": "https://www.marca.com/radio/2026/12/08/fabregas-pone-ojo-fabrica-cesc-quiere-joan-martinez-bundesliga-tambien-le-sigue.html",
-      "publishedAt": "2026-12-08T18:32:37Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/08/17967547445119.jpg",
-      "titleEn": "Fàbregas has his eye on 'La Fábrica': \"Cesc wants Joan Martínez, but the Bundesliga is also watching him\"",
-      "translationAttemptedAt": "2026-12-09T02:11:04Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "\"Mou es un genio desviando la atención; su problema no es el VAR, es el Barça\"",
-      "url": "https://www.marca.com/radio/2026/12/08/mou-genio-desviando-atencion-problema-var-barca.html",
-      "publishedAt": "2026-12-08T15:07:19Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/07/17966780055523.jpg",
-      "titleEn": "\"Mou is a genius at diverting attention; his problem isn't VAR, it's Barça.\"",
-      "translationAttemptedAt": "2026-12-08T16:44:31Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "La amenaza del cometa Rice",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/08/amenaza-cometa-rice.html",
-      "publishedAt": "2026-12-08T14:59:36Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/08/17967419668315.jpg",
-      "titleEn": "The Threat of Comet Rice",
-      "translationAttemptedAt": "2026-12-08T16:44:31Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Arteta: \"Mourinho es uno de los mejores de la historia, lo que está haciendo es excepcional\"",
-      "url": "https://www.marca.com/futbol/champions-league/2026/12/08/arteta-mourinho-mejores-historia-haciendo-excepcional.html",
-      "publishedAt": "2026-12-08T14:45:50Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/08/17967411422526.jpg",
-      "titleEn": "Arteta: \"Mourinho is one of the best in history. What he's doing is exceptional.\"",
-      "translationAttemptedAt": "2026-12-08T16:44:31Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Lista de convocados del Real Madrid vs Arsenal de la jornada 6 de la Champions: entran Mbappé, Rüdiger y Konaté",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/08/lista-convocados-real-madrid-vs-arsenal-jornada-6-champions-entran-mbappe-ruediger-konate.html",
-      "publishedAt": "2026-12-08T13:45:58Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/08/17967375568315.jpg",
-      "titleEn": "Squad list for Real Madrid vs. Arsenal in Champions League Matchday 6: Mbappé, Rüdiger, and Konaté are in",
-      "translationAttemptedAt": "2026-12-08T16:44:31Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-09T02:11:03Z",
-  "newsUpdatedAt": "2026-12-09T02:11:03Z",
-  "updatedAt": "2026-12-09T02:11:03Z"
+  "matchUpdatedAt": "2026-12-09T14:56:00Z",
+  "newsUpdatedAt": "2026-12-09T14:56:00Z",
+  "updatedAt": "2026-12-09T14:56:00Z"
 }
