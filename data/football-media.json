@@ -92,6 +92,61 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "El Madrid busca sellar una Youth 'top'",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/08/madrid-busca-sellar-youth-top.html",
+      "publishedAt": "2026-12-08T20:15:17Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/08/17967609045788.jpg",
+      "titleEn": "Real Madrid is looking to secure a top youth team",
+      "translationAttemptedAt": "2026-12-09T02:11:04Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Mourinho: \"¿Qué tropiezos? ¿Eres matemático?\"",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/08/mourinho-tropiezos-matematico.html",
+      "publishedAt": "2026-12-08T19:21:07Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/08/17967456175646.jpg",
+      "titleEn": "Mourinho: \"What setbacks? Are you a mathematician?\"",
+      "translationAttemptedAt": "2026-12-09T02:11:04Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Clasificación de la Champions League, en directo: el Barcelona busca empatar al Real Madrid en el liderato",
+      "url": "https://www.marca.com/futbol/champions-league/2026/12/08/clasificacion-champions-league-directo-barcelona-busca-empatar-real-madrid-liderato.html",
+      "publishedAt": "2026-12-08T19:11:27Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/10/13/17919231864387.jpg",
+      "titleEn": "Champions League standings, live: Barcelona looking to draw level with Real Madrid at the top",
+      "translationAttemptedAt": "2026-12-09T02:11:04Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Cucurella: \"Todos sabemos las cosas que pasan\"",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/08/cucurella-todos-sabemos-cosas-pasan.html",
+      "publishedAt": "2026-12-08T19:03:50Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/08/17967566264686.jpg",
+      "titleEn": "Cucurella: \"We all know what's going on\"",
+      "translationAttemptedAt": "2026-12-09T02:11:04Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Fàbregas pone el ojo en 'La Fábrica': \"Cesc quiere a Joan Martínez, pero la Bundesliga también le sigue\"",
+      "url": "https://www.marca.com/radio/2026/12/08/fabregas-pone-ojo-fabrica-cesc-quiere-joan-martinez-bundesliga-tambien-le-sigue.html",
+      "publishedAt": "2026-12-08T18:32:37Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/08/17967547445119.jpg",
+      "titleEn": "Fàbregas has his eye on 'La Fábrica': \"Cesc wants Joan Martínez, but the Bundesliga is also watching him\"",
+      "translationAttemptedAt": "2026-12-09T02:11:04Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "\"Mou es un genio desviando la atención; su problema no es el VAR, es el Barça\"",
       "url": "https://www.marca.com/radio/2026/12/08/mou-genio-desviando-atencion-problema-var-barca.html",
       "publishedAt": "2026-12-08T15:07:19Z",
@@ -134,65 +189,10 @@
       "translationAttemptedAt": "2026-12-08T16:44:31Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Florentino Pérez, operado con éxito del tendón de Aquiles",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/08/florentino-perez-operado-exito-tendon-aquiles.html",
-      "publishedAt": "2026-12-08T11:02:34Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/08/17967277481313.jpg",
-      "titleEn": "Florentino Pérez successfully undergoes Achilles tendon surgery",
-      "translationAttemptedAt": "2026-12-08T16:44:31Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Mou y el Cholo dependen de los resultados",
-      "url": "https://www.marca.com/futbol/primera-division/opinion/2026/12/08/mou-cholo-dependen-resultados.html",
-      "publishedAt": "2026-12-08T06:53:49Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/07/17966780055523.jpg",
-      "titleEn": "Mou and Cholo depend on the results",
-      "translationAttemptedAt": "2026-12-08T16:44:31Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Mourinho se fabrica un escondite",
-      "url": "https://www.marca.com/futbol/real-madrid/opinion/2026/12/08/mourinho-fabrica-escondite.html",
-      "publishedAt": "2026-12-08T06:51:23Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/08/17967126791678.jpg",
-      "titleEn": "Mourinho creates a hiding place",
-      "translationAttemptedAt": "2026-12-08T16:44:31Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "El Real Madrid, ante la remontada imposible",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/08/real-madrid-remontada-imposible.html",
-      "publishedAt": "2026-12-08T06:45:26Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/08/17967123114047.jpg",
-      "titleEn": "Real Madrid, facing an impossible comeback",
-      "translationAttemptedAt": "2026-12-08T16:44:31Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "El Madrid de los jugones que dejó escapar Mourinho",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/08/madrid-jugones-dejo-escapar-mourinho.html",
-      "publishedAt": "2026-12-08T06:27:40Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/08/17967112575646.jpg",
-      "titleEn": "The Madrid of the players that Mourinho let slip away",
-      "translationAttemptedAt": "2026-12-08T16:44:31Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-08T16:44:30Z",
-  "newsUpdatedAt": "2026-12-08T16:44:30Z",
-  "updatedAt": "2026-12-08T16:44:30Z"
+  "matchUpdatedAt": "2026-12-09T02:11:03Z",
+  "newsUpdatedAt": "2026-12-09T02:11:03Z",
+  "updatedAt": "2026-12-09T02:11:03Z"
 }
