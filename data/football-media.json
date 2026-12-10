@@ -1,11 +1,31 @@
 {
   "match": {
     "next": {
+      "id": 564780,
+      "utcDate": "2026-12-13T20:00:00Z",
+      "status": "TIMED",
+      "competition": "Primera Division",
+      "venue": "",
+      "home": {
+        "id": 86,
+        "name": "Real Madrid CF",
+        "shortName": "Real Madrid",
+        "crest": "https://crests.football-data.org/86.png"
+      },
+      "away": {
+        "id": 79,
+        "name": "CA Osasuna",
+        "shortName": "Osasuna",
+        "crest": "https://crests.football-data.org/79.png"
+      }
+    },
+    "message": ""
+  },
+  "results": [
+    {
       "id": 575280,
       "utcDate": "2026-12-09T20:00:00Z",
-      "status": "TIMED",
       "competition": "UEFA Champions League",
-      "venue": "",
       "home": {
         "id": 57,
         "name": "Arsenal FC",
@@ -17,11 +37,13 @@
         "name": "Real Madrid CF",
         "shortName": "Real Madrid",
         "crest": "https://crests.football-data.org/86.png"
-      }
+      },
+      "score": {
+        "home": 2,
+        "away": 4
+      },
+      "status": "FINISHED"
     },
-    "message": ""
-  },
-  "results": [
     {
       "id": 564775,
       "utcDate": "2026-12-06T15:15:00Z",
@@ -65,134 +87,112 @@
         "away": 4
       },
       "status": "FINISHED"
-    },
-    {
-      "id": 564762,
-      "utcDate": "2026-11-28T20:00:00Z",
-      "competition": "Primera Division",
-      "home": {
-        "id": 86,
-        "name": "Real Madrid CF",
-        "shortName": "Real Madrid",
-        "crest": "https://crests.football-data.org/86.png"
-      },
-      "away": {
-        "id": 263,
-        "name": "Deportivo Alavés",
-        "shortName": "Alavés",
-        "crest": "https://crests.football-data.org/263.png"
-      },
-      "score": {
-        "home": 1,
-        "away": 2
-      },
-      "status": "FINISHED"
     }
   ],
   "matchStatus": "ok",
   "news": [
     {
-      "title": "Arsenal - Real Madrid: a qué hora es, horario y dónde ver en TV el partido de Champions League hoy",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/09/arsenal-real-madrid-hora-horario-ver-tv-partido-champions-league-hoy.html",
-      "publishedAt": "2026-12-09T12:36:23Z",
+      "title": "Mbappé rompe un récord goleador de Messi en Champions e iguala una marca de Cristiano en el Madrid",
+      "url": "https://www.marca.com/futbol/champions-league/2026/12/10/mbappe-rompe-record-goleador-messi-champions-e-iguala-marca-cristiano-madrid.html",
+      "publishedAt": "2026-12-10T05:11:34Z",
       "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/06/17965665295262.jpg",
-      "titleEn": "Arsenal - Real Madrid: What time is it, what is the schedule, and where can you watch today's Champions League match on TV?",
-      "translationAttemptedAt": "2026-12-09T14:56:01Z",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/10/17968794879061.jpg",
+      "titleEn": "Mbappé breaks Messi's Champions League goal-scoring record and equals a record set by Cristiano at Real Madrid",
+      "translationAttemptedAt": "2026-12-10T05:34:28Z",
       "imageSource": "rss",
       "imageCheckedAt": null
     },
     {
-      "title": "Partidos de hoy, miércoles 9 de diciembre, de Champions League: horario y dónde ver en TV en directo",
-      "url": "https://www.marca.com/futbol/champions-league/2026/12/09/partidos-hoy-miercoles-9-diciembre-champions-league-horario-ver-tv.html",
-      "publishedAt": "2026-12-09T11:37:18Z",
+      "title": "\"Golpe en la mesa\" de Courtois: \"En la Champions se cumplen las normas a rajatabla, en España no pasa eso\"",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/10/golpe-mesa-courtois-champions-cumplen-normas-rajatabla-espana-pasa.html",
+      "publishedAt": "2026-12-10T04:44:24Z",
       "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/04/17963971967491.jpg",
-      "titleEn": "Today's Champions League matches, Wednesday, December 9: Kickoff times and where to watch live on TV",
-      "translationAttemptedAt": "2026-12-09T14:56:01Z",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/10/17968778521881.jpg",
+      "titleEn": "Courtois \"slams his fist on the table\": \"In the Champions League, the rules are strictly enforced. That's not the case in Spain.\"",
+      "translationAttemptedAt": "2026-12-10T05:34:28Z",
       "imageSource": "rss",
       "imageCheckedAt": null
     },
     {
-      "title": "David Raya, la resistencia española",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/09/david-raya-resistencia-espanola.html",
-      "publishedAt": "2026-12-09T08:03:58Z",
+      "title": "Mbappé y las críticas: \"Quieren ir a por ti personalmente, quieren hacerte daño\"",
+      "url": "https://www.marca.com/futbol/champions-league/2026/12/10/mbappe-criticas-quieren-ti-personalmente-quieren-hacerte-dano.html",
+      "publishedAt": "2026-12-10T00:11:24Z",
       "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/09/17968034243803.jpg",
-      "titleEn": "David Raya, the Spanish wall",
-      "translationAttemptedAt": "2026-12-09T14:56:01Z",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/10/17968614746371.jpg",
+      "titleEn": "Mbappé and the criticism: \"They want to go after you personally, they want to hurt you\"",
+      "translationAttemptedAt": "2026-12-10T05:34:28Z",
       "imageSource": "rss",
       "imageCheckedAt": null
     },
     {
-      "title": "Highbury, el fuera de juego y la extraña historia de Zamora",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/09/highbury-fuera-juego-extrana-historia-zamora.html",
-      "publishedAt": "2026-12-09T08:02:40Z",
+      "title": "La venganza de Bellingham: \"En la previa sólo vimos las faltas de Rice...\"",
+      "url": "https://www.marca.com/futbol/champions-league/2026/12/10/venganza-bellingham-previa-vimos-faltas-rice.html",
+      "publishedAt": "2026-12-09T23:18:24Z",
       "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/09/17968033435718.jpg",
-      "titleEn": "Highbury, the offside rule, and the strange story of Zamora",
-      "translationAttemptedAt": "2026-12-09T14:56:01Z",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/10/17968582979669.jpg",
+      "titleEn": "Bellingham's revenge: \"In the build-up, we only saw Rice's fouls...\"",
+      "translationAttemptedAt": "2026-12-10T05:34:28Z",
       "imageSource": "rss",
       "imageCheckedAt": null
     },
     {
-      "title": "Arteta, con MARCA: \"Perder la final de la pasada Champions me dejó tocado\"",
-      "url": "https://www.marca.com/futbol/champions-league/2026/12/09/arteta-marca-perder-final-pasada-champions-me-dejo-tocado.html",
-      "publishedAt": "2026-12-09T07:51:34Z",
+      "title": "Arteta: \"Felicito al Madrid, pero hicimos mucho para contribuir a esta derrota\"",
+      "url": "https://www.marca.com/futbol/champions-league/2026/12/10/arteta-felicito-madrid-hicimos-contribuir-derrota.html",
+      "publishedAt": "2026-12-09T23:16:05Z",
       "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/09/17968026895988.jpg",
-      "titleEn": "Arteta, to MARCA: \"Losing last season's Champions League final really affected me\"",
-      "translationAttemptedAt": "2026-12-09T14:56:01Z",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/10/17968581514630.jpg",
+      "titleEn": "Arteta: \"Congratulations to Madrid, but we did a lot to contribute to this defeat\"",
+      "translationAttemptedAt": "2026-12-10T05:34:28Z",
       "imageSource": "rss",
       "imageCheckedAt": null
     },
     {
-      "title": "Arsenal - Real Madrid: Una cuenta pendiente en el refugio europeo",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/09/arsenal-real-madrid-cuenta-pendiente-refugio-europeo.html",
-      "publishedAt": "2026-12-09T07:03:29Z",
+      "title": "El pique de Bernardo Silva con la grada del Emirates que no se vio",
+      "url": "https://www.marca.com/futbol/champions-league/2026/12/09/pique-bernardo-silva-grada-emirates-vio.html",
+      "publishedAt": "2026-12-09T22:53:12Z",
       "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/09/17967998087289.jpg",
-      "titleEn": "Arsenal - Real Madrid: Unfinished business in the European arena",
-      "translationAttemptedAt": "2026-12-09T14:56:01Z",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/09/17968567848945.jpg",
+      "titleEn": "Bernardo Silva's spat with the Emirates crowd that went unseen",
+      "translationAttemptedAt": "2026-12-10T05:34:28Z",
       "imageSource": "rss",
       "imageCheckedAt": null
     },
     {
-      "title": "Álvaro Benito retrata lo más \"preocupante\" de Vinicius en el Real Madrid",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/09/alvaro-benito-retrata-preocupante-vinicius-real-madrid.html",
-      "publishedAt": "2026-12-09T06:07:19Z",
+      "title": "Tchouaméni: \"Mbappé es el mejor del mundo y cuando juega a este nivel...\"",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/09/tchouameni-mbappe-mejor-mundo-juega-nivel.html",
+      "publishedAt": "2026-12-09T22:42:57Z",
       "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/09/17967964357947.jpg",
-      "titleEn": "Álvaro Benito describes the most \"worrying\" aspect of Vinícius at Real Madrid",
-      "translationAttemptedAt": "2026-12-09T14:56:01Z",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/09/17968561752198.jpg",
+      "titleEn": "Tchouaméni: \"Mbappé is the best in the world, and when he plays at this level...\"",
+      "translationAttemptedAt": "2026-12-10T05:34:28Z",
       "imageSource": "rss",
       "imageCheckedAt": null
     },
     {
-      "title": "El vaticinio de Luis Enrique que retrata la Champions y podría afectar a Barcelona y Madrid",
-      "url": "https://www.marca.com/futbol/champions-league/2026/12/09/vaticinio-luis-enrique-retrata-champions-podria-afectar-barcelona-madrid.html",
-      "publishedAt": "2026-12-09T05:28:06Z",
+      "title": "Mourinho y su decisión de no hacer cambios: \"Estratégicamente el partido era difícil\"",
+      "url": "https://www.marca.com/futbol/champions-league/2026/12/09/mourinho-decision-cambios-estrategicamente-partido-dificil.html",
+      "publishedAt": "2026-12-09T22:34:09Z",
       "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/09/17967940776289.jpg",
-      "titleEn": "Luis Enrique's prediction about the Champions League that could affect Barcelona and Madrid",
-      "translationAttemptedAt": "2026-12-09T14:56:01Z",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/09/17968556360703.jpg",
+      "titleEn": "Mourinho and his decision not to make any substitutions: \"Strategically, the match was difficult\"",
+      "translationAttemptedAt": "2026-12-10T05:34:28Z",
       "imageSource": "rss",
       "imageCheckedAt": null
     },
     {
-      "title": "El Madrid busca sellar una Youth 'top'",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/08/madrid-busca-sellar-youth-top.html",
-      "publishedAt": "2026-12-08T20:15:17Z",
+      "title": "Cero minutos para Vinicius en el Emirates",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/09/cero-minutos-vinicius-emirates.html",
+      "publishedAt": "2026-12-09T22:06:18Z",
       "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/08/17967609045788.jpg",
-      "titleEn": "Real Madrid is looking to secure a top youth team",
-      "translationAttemptedAt": "2026-12-09T02:11:04Z",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/09/17968539659673.jpg",
+      "titleEn": "Zero minutes for Vinicius at the Emirates",
+      "translationAttemptedAt": "2026-12-10T05:34:28Z",
       "imageSource": "rss",
       "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-09T14:56:00Z",
-  "newsUpdatedAt": "2026-12-09T14:56:00Z",
-  "updatedAt": "2026-12-09T14:56:00Z"
+  "matchUpdatedAt": "2026-12-10T05:34:26Z",
+  "newsUpdatedAt": "2026-12-10T05:34:26Z",
+  "updatedAt": "2026-12-10T05:34:26Z"
 }
