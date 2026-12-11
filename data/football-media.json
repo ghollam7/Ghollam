@@ -92,6 +92,83 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "José María Giménez: \"Polémica y confusión conmigo, no\"",
+      "url": "https://www.marca.com/futbol/deportivo/2026/12/11/jose-maria-gimenez-polemica-confusion.html",
+      "publishedAt": "2026-12-11T09:47:58Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/11/17969824773143.jpg",
+      "titleEn": "José María Giménez: \"Controversy and confusion about me? No.\"",
+      "translationAttemptedAt": "2026-12-11T11:02:28Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Muere Punch, el mono viral de un año que emocionó al mundo e hizo llorar a un ex del Real Madrid",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/11/muere-punch-mono-viral-ano-emociono-mundo-e-hizo-llorar-ex-real-madrid.html",
+      "publishedAt": "2026-12-11T09:28:22Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/11/17969812963059.jpg",
+      "titleEn": "Punch, the one-year-old viral monkey who captivated the world and made a former Real Madrid player cry, has died",
+      "translationAttemptedAt": "2026-12-11T11:02:28Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Raúl Varela reivindica a Manuel Pellegrini: \"Ha triunfado a pesar del Real Madrid\"",
+      "url": "https://www.marca.com/radio/2026/12/11/raul-varela-reivindica-manuel-pellegrini-triunfado-pesar-real-madrid.html",
+      "publishedAt": "2026-12-11T08:39:12Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/11/17969783473757.jpg",
+      "titleEn": "Raúl Varela praises Manuel Pellegrini: \"He has succeeded despite Real Madrid\"",
+      "translationAttemptedAt": "2026-12-11T11:02:28Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Roberto Gómez: \"¿Debería dimitir por haber renovado seis años a Vinicius?\"",
+      "url": "https://www.marca.com/radio/2026/12/11/roberto-gomez-deberia-dimitir-haber-renovado-seis-anos-vinicius.html",
+      "publishedAt": "2026-12-11T08:10:42Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/11/17969766389844.jpg",
+      "titleEn": "Roberto Gómez: \"Should I resign for having extended Vinicius' contract by six years?\"",
+      "translationAttemptedAt": "2026-12-11T11:02:28Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Joselu desmiente su implicación en un atropello con fuga en Alcorcón: \"No estuve en el lugar de los hechos\"",
+      "url": "https://www.marca.com/futbol/2026/12/11/joselu-desmiente-implicacion-atropello-fuga-alcorcon-estuve-lugar-hechos.html",
+      "publishedAt": "2026-12-11T07:49:36Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/11/17969753614229.jpg",
+      "titleEn": "Joselu denies his involvement in a hit-and-run in Alcorcón: \"I wasn't at the scene\"",
+      "translationAttemptedAt": "2026-12-11T11:02:28Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "David Sánchez desea una final de Champions entre Barcelona y Real Madrid: \"Anulas las 15 del Madrid\"",
+      "url": "https://www.marca.com/radio/2026/12/11/david-sanchez-desea-final-champions-barcelona-real-madrid-anulas-15-madrid.html",
+      "publishedAt": "2026-12-11T06:41:51Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/03/17936839779297.jpg",
+      "titleEn": "David Sánchez wants a Champions League final between Barcelona and Real Madrid: \"You cancel out Madrid's 15 titles\"",
+      "translationAttemptedAt": "2026-12-11T11:02:28Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Carragher hace sangre en el Arsenal por el golazo de Mbappé y señala a un culpable: \"No le respetaron\"",
+      "url": "https://www.marca.com/futbol/champions-league/2026/12/11/carragher-sangre-arsenal-golazo-mbappe-senala-culpable-le-respetaron.html",
+      "publishedAt": "2026-12-11T05:20:03Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/11/17969663947991.jpg",
+      "titleEn": "Carragher criticizes Arsenal for Mbappé's great goal and points the finger at a culprit: \"They didn't respect him\"",
+      "translationAttemptedAt": "2026-12-11T11:02:28Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "\"Al Atleti le falta en ataque lo que le sobra a Mou contra los árbitros: colmillo\"",
       "url": "https://www.marca.com/radio/2026/12/10/atleti-le-falta-ataque-le-sobra-mou-arbitros-colmillo.html",
       "publishedAt": "2026-12-10T15:58:31Z",
@@ -112,87 +189,10 @@
       "translationAttemptedAt": "2026-12-10T21:24:08Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Bellingham, el primero en ofrecerse a Mou y el último en dejar de correr: \"Es mi trabajo, amigo\"",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/10/bellingham-primero-ofrecerse-mou-ultimo-dejar-correr-mi-trabajo-amigo.html",
-      "publishedAt": "2026-12-10T12:00:06Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/10/17969039951353.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-10T21:24:08Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "El Real Madrid recupera su condición de favorito en Europa: \"Me parece un partido que te legitima\"",
-      "url": "https://www.marca.com/radio/2026/12/10/real-madrid-recupera-condicion-favorito-europa-me-parece-partido-te-legitima.html",
-      "publishedAt": "2026-12-10T10:11:42Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/10/17968945764988.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-10T21:24:08Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "El Emirates retrata la nueva realidad de Vinicius",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/10/emirates-retrata-nueva-realidad-vinicius.html",
-      "publishedAt": "2026-12-10T10:08:36Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/10/17968973019748.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-10T21:24:08Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "El Madrid supera el test del ruido durante la actuación de la NFL y se acerca el regreso de los conciertos",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/10/madrid-supera-test-ruido-durante-actuacion-nfl-acerca-regreso-conciertos.html",
-      "publishedAt": "2026-12-10T09:30:22Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/10/17968950198552.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-10T21:24:08Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Nada convence al Superordenador",
-      "url": "https://www.marca.com/futbol/champions-league/2026/12/10/convence-superordenador.html",
-      "publishedAt": "2026-12-10T09:23:06Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/10/17968945764988.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-10T21:24:08Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "El 'plan Emirates' de Mou: una misión en cuatro fases",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/10/plan-emirates-mou-mision-cuatro-fases.html",
-      "publishedAt": "2026-12-10T09:14:27Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/09/17968556360703.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-10T21:24:08Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Los jugadores del Real Madrid de baloncesto reciben sus nuevos BMW: ¡vaya 'regalo' de Navidad!",
-      "url": "https://www.marca.com/coches-y-motos/coches/2026/12/10/jugadores-real-madrid-baloncesto-reciben-nuevos-bmw-vaya-regalo-navidad.html",
-      "publishedAt": "2026-12-10T09:00:24Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/10/17968932159673.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-10T21:24:08Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-10T21:24:07Z",
-  "newsUpdatedAt": "2026-12-10T21:24:07Z",
-  "updatedAt": "2026-12-10T21:24:07Z"
+  "matchUpdatedAt": "2026-12-11T11:02:26Z",
+  "newsUpdatedAt": "2026-12-11T11:02:26Z",
+  "updatedAt": "2026-12-11T11:02:26Z"
 }
