@@ -92,6 +92,94 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Alineaciones probables de Real Madrid y Osasuna en la jornada 16 de la Liga EA Sports",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/12/alineaciones-probables-real-madrid-osasuna-jornada-16-liga-ea-sports.html",
+      "publishedAt": "2026-12-12T18:39:32Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/12/17971007611823.jpg",
+      "titleEn": "Predicted lineups for Real Madrid and Osasuna in Matchday 16 of LaLiga EA Sports",
+      "translationAttemptedAt": "2026-12-12T19:44:33Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Entre Cristiano (y) Ronaldo",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/12/cristiano-ronaldo.html",
+      "publishedAt": "2026-12-12T11:56:03Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/12/17970765581596.jpg",
+      "titleEn": "Between Cristiano (and) Ronaldo",
+      "translationAttemptedAt": "2026-12-12T19:44:33Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Mou pone las bases",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/12/mou-pone-bases.html",
+      "publishedAt": "2026-12-12T10:25:18Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/09/17967945877945.jpg",
+      "titleEn": "Mou lays the groundwork",
+      "translationAttemptedAt": "2026-12-12T19:44:33Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Vinicius, a examen en el Bernabéu",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/12/vinicius-examen-bernabeu.html",
+      "publishedAt": "2026-12-12T10:11:08Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/12/17970702672176.jpg",
+      "titleEn": "Vinicius, under the microscope at the Bernabéu",
+      "translationAttemptedAt": "2026-12-12T19:44:33Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Asencio, única ausencia en el entrenamiento",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/12/asencio-unica-ausencia-entrenamiento.html",
+      "publishedAt": "2026-12-12T10:10:46Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/12/17970702374609.jpg",
+      "titleEn": "Asencio, the only absentee from training",
+      "translationAttemptedAt": "2026-12-12T19:44:33Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Mourinho: \"No quiero árbitros extranjeros en la Liga, pero hay datos que son increíbles\"",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/12/mourinho-quiero-arbitros-extranjeros-liga-hay-datos-son-increibles.html",
+      "publishedAt": "2026-12-12T09:49:23Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/12/17970689534925.jpg",
+      "titleEn": "Mourinho: \"I don't want foreign referees in LaLiga, but there are some incredible statistics\"",
+      "translationAttemptedAt": "2026-12-12T19:44:33Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "El Fede más inesperado",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/12/fede-inesperado.html",
+      "publishedAt": "2026-12-12T06:54:35Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/12/17970584675373.jpg",
+      "titleEn": "The most unexpected Fede",
+      "translationAttemptedAt": "2026-12-12T19:44:33Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Militao, un regreso muy diferente",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/12/militao-regreso-diferente.html",
+      "publishedAt": "2026-12-12T06:54:25Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/12/17970584554751.jpg",
+      "titleEn": "Militao, a very different return",
+      "translationAttemptedAt": "2026-12-12T19:44:33Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Una periostitis tibial retrasa las cuentas de Asencio para su regreso",
       "url": "https://www.marca.com/futbol/real-madrid/2026/12/11/periostitis-tibial-retrasa-cuentas-asencio-regreso.html",
       "publishedAt": "2026-12-11T22:35:17Z",
@@ -101,98 +189,10 @@
       "translationAttemptedAt": "2026-12-12T04:12:44Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Camavinga da la cara por Mou",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/11/camavinga-da-cara-mou.html",
-      "publishedAt": "2026-12-11T18:46:12Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/11/17970147659192.jpg",
-      "titleEn": "Camavinga stands up for Mou",
-      "translationAttemptedAt": "2026-12-12T04:12:44Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "\"Mourinho no necesita a Vinícius para ganar títulos, pero Simeone a Julián sí\"",
-      "url": "https://www.marca.com/radio/2026/12/11/mourinho-necesita-vinicius-ganar-titulos-simeone-julian.html",
-      "publishedAt": "2026-12-11T15:35:14Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/10/17943218927289.png",
-      "titleEn": "\"Mourinho doesn't need Vinícius to win titles, but Simeone does need Julián\"",
-      "translationAttemptedAt": "2026-12-12T04:12:44Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Rodrygo, 'fichaje' para 2027",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/11/rodrygo-fichaje-2027.html",
-      "publishedAt": "2026-12-11T12:58:46Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/11/17969939151094.jpg",
-      "titleEn": "Rodrygo, 'signed' until 2027",
-      "translationAttemptedAt": "2026-12-12T04:12:44Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Kiko Casilla desvela que pudo fichar por el Barcelona y explica por qué lo rechazó: \"Por respeto al club donde estaba y por respeto a mí\"",
-      "url": "https://www.marca.com/radio/2026/12/11/kiko-casilla-desvela-pudo-fichar-barcelona-explica-rechazo-respeto-club-respeto-mi.html",
-      "publishedAt": "2026-12-11T12:58:30Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/11/17969939098825.jpg",
-      "titleEn": "Kiko Casilla reveals that he could have signed for Barcelona and explains why he turned it down: \"Out of respect for the club I was at and out of respect for myself.\"",
-      "translationAttemptedAt": "2026-12-12T04:12:44Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "El Madrid aclara el despiste de Huijsen: \"No lo dejamos en Londres\"",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/11/madrid-aclara-despiste-huijsen-dejamos-londres.html",
-      "publishedAt": "2026-12-11T12:08:11Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/11/17969908877536.jpg",
-      "titleEn": "Real Madrid clarifies Huijsen's mix-up: \"We didn't leave him in London\"",
-      "translationAttemptedAt": "2026-12-12T04:12:44Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "José María Giménez: \"Polémica y confusión conmigo, no\"",
-      "url": "https://www.marca.com/futbol/deportivo/2026/12/11/jose-maria-gimenez-polemica-confusion.html",
-      "publishedAt": "2026-12-11T09:47:58Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/11/17969824773143.jpg",
-      "titleEn": "José María Giménez: \"Controversy and confusion about me? No.\"",
-      "translationAttemptedAt": "2026-12-11T11:02:28Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Muere Punch, el mono viral de un año que emocionó al mundo e hizo llorar a un ex del Real Madrid",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/11/muere-punch-mono-viral-ano-emociono-mundo-e-hizo-llorar-ex-real-madrid.html",
-      "publishedAt": "2026-12-11T09:28:22Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/11/17969812963059.jpg",
-      "titleEn": "Punch, the one-year-old viral monkey who captivated the world and made a former Real Madrid player cry, has died",
-      "translationAttemptedAt": "2026-12-11T11:02:28Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Raúl Varela reivindica a Manuel Pellegrini: \"Ha triunfado a pesar del Real Madrid\"",
-      "url": "https://www.marca.com/radio/2026/12/11/raul-varela-reivindica-manuel-pellegrini-triunfado-pesar-real-madrid.html",
-      "publishedAt": "2026-12-11T08:39:12Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/11/17969783473757.jpg",
-      "titleEn": "Raúl Varela praises Manuel Pellegrini: \"He has succeeded despite Real Madrid\"",
-      "translationAttemptedAt": "2026-12-11T11:02:28Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-12T04:12:42Z",
-  "newsUpdatedAt": "2026-12-12T04:12:42Z",
-  "updatedAt": "2026-12-12T04:12:42Z"
+  "matchUpdatedAt": "2026-12-12T19:44:32Z",
+  "newsUpdatedAt": "2026-12-12T19:44:32Z",
+  "updatedAt": "2026-12-12T19:44:32Z"
 }
