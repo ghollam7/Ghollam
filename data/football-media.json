@@ -92,6 +92,39 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Un extremo de Osasuna que era una bala y admiró a Bernabéu, los requetés, la radio en Pamplona...",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/13/extremo-osasuna-bala-admiro-bernabeu-requetes-radio-pamplona.html",
+      "publishedAt": "2026-12-13T06:37:19Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/13/17971438291762.jpg",
+      "titleEn": "A winger for Osasuna who was a real hotshot and admired Bernabéu, the Requetés, the radio in Pamplona...",
+      "translationAttemptedAt": "2026-12-13T08:13:53Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Vinicius, hora de volar",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/12/vinicius-hora-volar.html",
+      "publishedAt": "2026-12-12T22:10:59Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/12/17971134587049.jpg",
+      "titleEn": "Vinicius, time to fly",
+      "translationAttemptedAt": "2026-12-13T08:13:53Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "El Zaragoza refuerza su liderato tras conquistar el Di Stéfano",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/12/zaragoza-refuerza-liderato-conquistar-di-stefano.html",
+      "publishedAt": "2026-12-12T22:09:43Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/12/17971133783460.jpg",
+      "titleEn": "Zaragoza strengthens its lead after winning at the Di Stéfano",
+      "translationAttemptedAt": "2026-12-13T08:13:53Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Alineaciones probables de Real Madrid y Osasuna en la jornada 16 de la Liga EA Sports",
       "url": "https://www.marca.com/futbol/real-madrid/2026/12/12/alineaciones-probables-real-madrid-osasuna-jornada-16-liga-ea-sports.html",
       "publishedAt": "2026-12-12T18:39:32Z",
@@ -156,43 +189,10 @@
       "translationAttemptedAt": "2026-12-12T19:44:33Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "El Fede más inesperado",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/12/fede-inesperado.html",
-      "publishedAt": "2026-12-12T06:54:35Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/12/17970584675373.jpg",
-      "titleEn": "The most unexpected Fede",
-      "translationAttemptedAt": "2026-12-12T19:44:33Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Militao, un regreso muy diferente",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/12/militao-regreso-diferente.html",
-      "publishedAt": "2026-12-12T06:54:25Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/12/17970584554751.jpg",
-      "titleEn": "Militao, a very different return",
-      "translationAttemptedAt": "2026-12-12T19:44:33Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Una periostitis tibial retrasa las cuentas de Asencio para su regreso",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/11/periostitis-tibial-retrasa-cuentas-asencio-regreso.html",
-      "publishedAt": "2026-12-11T22:35:17Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/09/29/17907010693343.jpg",
-      "titleEn": "Shin splints delay Asencio's return",
-      "translationAttemptedAt": "2026-12-12T04:12:44Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-12T19:44:32Z",
-  "newsUpdatedAt": "2026-12-12T19:44:32Z",
-  "updatedAt": "2026-12-12T19:44:32Z"
+  "matchUpdatedAt": "2026-12-13T08:13:51Z",
+  "newsUpdatedAt": "2026-12-13T08:13:51Z",
+  "updatedAt": "2026-12-13T08:13:51Z"
 }
