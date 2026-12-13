@@ -1,11 +1,31 @@
 {
   "match": {
     "next": {
-      "id": 564780,
-      "utcDate": "2026-12-13T20:00:00Z",
+      "id": 564796,
+      "utcDate": "2026-12-20T20:00:00Z",
       "status": "TIMED",
       "competition": "Primera Division",
       "venue": "",
+      "home": {
+        "id": 560,
+        "name": "RC Deportivo La Coruña",
+        "shortName": "Deportivo",
+        "crest": "https://crests.football-data.org/560.png"
+      },
+      "away": {
+        "id": 86,
+        "name": "Real Madrid CF",
+        "shortName": "Real Madrid",
+        "crest": "https://crests.football-data.org/86.png"
+      }
+    },
+    "message": ""
+  },
+  "results": [
+    {
+      "id": 564780,
+      "utcDate": "2026-12-13T20:00:00Z",
+      "competition": "Primera Division",
       "home": {
         "id": 86,
         "name": "Real Madrid CF",
@@ -17,11 +37,13 @@
         "name": "CA Osasuna",
         "shortName": "Osasuna",
         "crest": "https://crests.football-data.org/79.png"
-      }
+      },
+      "score": {
+        "home": 5,
+        "away": 0
+      },
+      "status": "FINISHED"
     },
-    "message": ""
-  },
-  "results": [
     {
       "id": 575280,
       "utcDate": "2026-12-09T20:00:00Z",
@@ -65,134 +87,112 @@
         "away": 1
       },
       "status": "FINISHED"
-    },
-    {
-      "id": 564855,
-      "utcDate": "2026-12-02T18:00:00Z",
-      "competition": "Primera Division",
-      "home": {
-        "id": 92,
-        "name": "Real Sociedad de Fútbol",
-        "shortName": "Real Sociedad",
-        "crest": "https://crests.football-data.org/92.png"
-      },
-      "away": {
-        "id": 86,
-        "name": "Real Madrid CF",
-        "shortName": "Real Madrid",
-        "crest": "https://crests.football-data.org/86.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 4
-      },
-      "status": "FINISHED"
     }
   ],
   "matchStatus": "ok",
   "news": [
     {
-      "title": "Un extremo de Osasuna que era una bala y admiró a Bernabéu, los requetés, la radio en Pamplona...",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/13/extremo-osasuna-bala-admiro-bernabeu-requetes-radio-pamplona.html",
-      "publishedAt": "2026-12-13T06:37:19Z",
+      "title": "Un partido redondo del Real Madrid",
+      "url": "https://www.marca.com/futbol/real-madrid/opinion/2026/12/14/partido-redondo-real-madrid.html",
+      "publishedAt": "2026-12-13T23:02:36Z",
       "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/13/17971438291762.jpg",
-      "titleEn": "A winger for Osasuna who was a real hotshot and admired Bernabéu, the Requetés, the radio in Pamplona...",
-      "translationAttemptedAt": "2026-12-13T08:13:53Z",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/14/17972029452310.jpg",
+      "titleEn": "",
+      "translationAttemptedAt": "2026-12-13T23:52:44Z",
       "imageSource": "rss",
       "imageCheckedAt": null
     },
     {
-      "title": "Vinicius, hora de volar",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/12/vinicius-hora-volar.html",
-      "publishedAt": "2026-12-12T22:10:59Z",
+      "title": "José Mourinho: \"¿Ganar la Liga? El Barça es un gran equipo, y eso no tiene nada que ver con el resto\"",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/13/jose-mourinho-ganar-liga-barca-gran-equipo-ver-resto.html",
+      "publishedAt": "2026-12-13T22:56:18Z",
       "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/12/17971134587049.jpg",
-      "titleEn": "Vinicius, time to fly",
-      "translationAttemptedAt": "2026-12-13T08:13:53Z",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/13/17972025725998.jpg",
+      "titleEn": "",
+      "translationAttemptedAt": "2026-12-13T23:52:44Z",
       "imageSource": "rss",
       "imageCheckedAt": null
     },
     {
-      "title": "El Zaragoza refuerza su liderato tras conquistar el Di Stéfano",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/12/zaragoza-refuerza-liderato-conquistar-di-stefano.html",
-      "publishedAt": "2026-12-12T22:09:43Z",
+      "title": "Mourinho le cierra la puerta a Thiago Pitarch: \"Si viene a hablar conmigo, le digo que no\"",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/13/mourinho-le-cierra-puerta-thiago-pitarch-viene-hablar-le-digo.html",
+      "publishedAt": "2026-12-13T22:51:54Z",
       "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/12/17971133783460.jpg",
-      "titleEn": "Zaragoza strengthens its lead after winning at the Di Stéfano",
-      "translationAttemptedAt": "2026-12-13T08:13:53Z",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/13/17972023076341.jpg",
+      "titleEn": "",
+      "translationAttemptedAt": "2026-12-13T23:52:44Z",
       "imageSource": "rss",
       "imageCheckedAt": null
     },
     {
-      "title": "Alineaciones probables de Real Madrid y Osasuna en la jornada 16 de la Liga EA Sports",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/12/alineaciones-probables-real-madrid-osasuna-jornada-16-liga-ea-sports.html",
-      "publishedAt": "2026-12-12T18:39:32Z",
+      "title": "Mou bate un récord de Guardiola de casi tres lustros",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/13/mou-bate-record-guardiola-tres-lustros.html",
+      "publishedAt": "2026-12-13T22:07:50Z",
       "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/12/17971007611823.jpg",
-      "titleEn": "Predicted lineups for Real Madrid and Osasuna in Matchday 16 of LaLiga EA Sports",
-      "translationAttemptedAt": "2026-12-12T19:44:33Z",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/09/17968556360703.jpg",
+      "titleEn": "",
+      "translationAttemptedAt": "2026-12-13T23:52:44Z",
       "imageSource": "rss",
       "imageCheckedAt": null
     },
     {
-      "title": "Entre Cristiano (y) Ronaldo",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/12/cristiano-ronaldo.html",
-      "publishedAt": "2026-12-12T11:56:03Z",
+      "title": "Los debates que se podría ahorrar el Madrid",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/13/debates-podria-ahorrar-madrid.html",
+      "publishedAt": "2026-12-13T22:05:05Z",
       "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/12/17970765581596.jpg",
-      "titleEn": "Between Cristiano (and) Ronaldo",
-      "translationAttemptedAt": "2026-12-12T19:44:33Z",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/13/17971994944458.jpg",
+      "titleEn": "",
+      "translationAttemptedAt": "2026-12-13T23:52:44Z",
       "imageSource": "rss",
       "imageCheckedAt": null
     },
     {
-      "title": "Mou pone las bases",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/12/mou-pone-bases.html",
-      "publishedAt": "2026-12-12T10:25:18Z",
+      "title": "Fernando Sanz carga duramente contra Moncayola: “No se puede ir siempre con ese victimismo”",
+      "url": "https://www.marca.com/radio/2026/12/13/fernando-sanz-carga-duramente-moncayola-siempre-ese-victimismo.html",
+      "publishedAt": "2026-12-13T22:03:08Z",
       "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/09/17967945877945.jpg",
-      "titleEn": "Mou lays the groundwork",
-      "translationAttemptedAt": "2026-12-12T19:44:33Z",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/13/17971993873670.jpg",
+      "titleEn": "",
+      "translationAttemptedAt": "2026-12-13T23:52:44Z",
       "imageSource": "rss",
       "imageCheckedAt": null
     },
     {
-      "title": "Vinicius, a examen en el Bernabéu",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/12/vinicius-examen-bernabeu.html",
-      "publishedAt": "2026-12-12T10:11:08Z",
+      "title": "Vinicius, un golazo con mensaje",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/13/vinicius-golazo-mensaje.html",
+      "publishedAt": "2026-12-13T21:52:38Z",
       "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/12/17970702672176.jpg",
-      "titleEn": "Vinicius, under the microscope at the Bernabéu",
-      "translationAttemptedAt": "2026-12-12T19:44:33Z",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/13/17971987579951.jpg",
+      "titleEn": "",
+      "translationAttemptedAt": "2026-12-13T23:52:44Z",
       "imageSource": "rss",
       "imageCheckedAt": null
     },
     {
-      "title": "Asencio, única ausencia en el entrenamiento",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/12/asencio-unica-ausencia-entrenamiento.html",
-      "publishedAt": "2026-12-12T10:10:46Z",
+      "title": "Una piña con Bernardo Silva",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/13/pina-bernardo-silva.html",
+      "publishedAt": "2026-12-13T21:35:53Z",
       "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/12/17970702374609.jpg",
-      "titleEn": "Asencio, the only absentee from training",
-      "translationAttemptedAt": "2026-12-12T19:44:33Z",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/13/17971977418689.jpg",
+      "titleEn": "",
+      "translationAttemptedAt": "2026-12-13T23:52:44Z",
       "imageSource": "rss",
       "imageCheckedAt": null
     },
     {
-      "title": "Mourinho: \"No quiero árbitros extranjeros en la Liga, pero hay datos que son increíbles\"",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/12/mourinho-quiero-arbitros-extranjeros-liga-hay-datos-son-increibles.html",
-      "publishedAt": "2026-12-12T09:49:23Z",
+      "title": "Moncayola: \"Ya sabemos dónde estamos y los penaltis que le pitan al Madrid\"",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/13/moncayola-sabemos-penaltis-le-pitan-madrid.html",
+      "publishedAt": "2026-12-13T20:59:11Z",
       "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/12/17970689534925.jpg",
-      "titleEn": "Mourinho: \"I don't want foreign referees in LaLiga, but there are some incredible statistics\"",
-      "translationAttemptedAt": "2026-12-12T19:44:33Z",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/13/17971955442440.jpg",
+      "titleEn": "",
+      "translationAttemptedAt": "2026-12-13T23:52:44Z",
       "imageSource": "rss",
       "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-13T08:13:51Z",
-  "newsUpdatedAt": "2026-12-13T08:13:51Z",
-  "updatedAt": "2026-12-13T08:13:51Z"
+  "matchUpdatedAt": "2026-12-13T23:52:43Z",
+  "newsUpdatedAt": "2026-12-13T23:52:43Z",
+  "updatedAt": "2026-12-13T23:52:43Z"
 }
