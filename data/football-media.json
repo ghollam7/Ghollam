@@ -92,6 +92,50 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "\"Mourinho está refundando el Real Madrid\"",
+      "url": "https://www.marca.com/radio/2026/12/14/mourinho-refundando-real-madrid.html",
+      "publishedAt": "2026-12-14T11:54:40Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/14/17972492794811.jpg",
+      "titleEn": "\"Mourinho is rebuilding Real Madrid\"",
+      "translationAttemptedAt": "2026-12-14T12:51:28Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "La apuesta del Madrid por Sergio Castellón empieza a explotar",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/14/apuesta-madrid-sergio-castellon-empieza-explotar.html",
+      "publishedAt": "2026-12-14T10:24:36Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/14/17972438675584.jpg",
+      "titleEn": "Madrid's bet on Sergio Castellón is starting to pay off",
+      "translationAttemptedAt": "2026-12-14T12:51:28Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Roberto Gómez, sobre el penalti al Real Madrid: \"Es un penalti político que el árbitro pita para callar bocas\"",
+      "url": "https://www.marca.com/radio/2026/12/14/roberto-gomez-sobre-penalti-real-madrid-penalti-politico-arbitro-pita-callar-bocas.html",
+      "publishedAt": "2026-12-14T08:44:12Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/13/17971941123714.jpg",
+      "titleEn": "Roberto Gómez, on the penalty awarded to Real Madrid: \"It's a political penalty that the referee gave to shut people up.\"",
+      "translationAttemptedAt": "2026-12-14T12:51:28Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "David Sánchez: \"Penalti para el Real Madrid no es un meme\"",
+      "url": "https://www.marca.com/radio/2026/12/14/david-sanchez-penalti-real-madrid-meme.html",
+      "publishedAt": "2026-12-14T07:15:01Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/14/17972324989578.jpg",
+      "titleEn": "David Sánchez: \"A penalty for Real Madrid is not a meme\"",
+      "translationAttemptedAt": "2026-12-14T12:51:28Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Un partido redondo del Real Madrid",
       "url": "https://www.marca.com/futbol/real-madrid/opinion/2026/12/14/partido-redondo-real-madrid.html",
       "publishedAt": "2026-12-13T23:02:36Z",
@@ -145,54 +189,10 @@
       "translationAttemptedAt": "2026-12-13T23:52:44Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Fernando Sanz carga duramente contra Moncayola: “No se puede ir siempre con ese victimismo”",
-      "url": "https://www.marca.com/radio/2026/12/13/fernando-sanz-carga-duramente-moncayola-siempre-ese-victimismo.html",
-      "publishedAt": "2026-12-13T22:03:08Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/13/17971993873670.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-13T23:52:44Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Vinicius, un golazo con mensaje",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/13/vinicius-golazo-mensaje.html",
-      "publishedAt": "2026-12-13T21:52:38Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/13/17971987579951.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-13T23:52:44Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Una piña con Bernardo Silva",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/13/pina-bernardo-silva.html",
-      "publishedAt": "2026-12-13T21:35:53Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/13/17971977418689.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-13T23:52:44Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Moncayola: \"Ya sabemos dónde estamos y los penaltis que le pitan al Madrid\"",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/13/moncayola-sabemos-penaltis-le-pitan-madrid.html",
-      "publishedAt": "2026-12-13T20:59:11Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/13/17971955442440.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-13T23:52:44Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-13T23:52:43Z",
-  "newsUpdatedAt": "2026-12-13T23:52:43Z",
-  "updatedAt": "2026-12-13T23:52:43Z"
+  "matchUpdatedAt": "2026-12-14T12:51:27Z",
+  "newsUpdatedAt": "2026-12-14T12:51:27Z",
+  "updatedAt": "2026-12-14T12:51:27Z"
 }
