@@ -92,6 +92,28 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Real Ávila - Real Madrid: Alineaciones probables",
+      "url": "https://www.marca.com/futbol/copa-rey/2026/12/16/real-avila-real-madrid-alineaciones-probables.html",
+      "publishedAt": "2026-12-16T19:14:00Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/16/17974484382159.jpg",
+      "titleEn": "Real Ávila - Real Madrid: Likely lineups",
+      "translationAttemptedAt": "2026-12-16T22:55:14Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Huijsen, lesionado en la rodilla",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/16/huijsen-lesionado-rodilla.html",
+      "publishedAt": "2026-12-16T16:48:16Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/16/17974396837016.jpg",
+      "titleEn": "Huijsen, injured knee",
+      "translationAttemptedAt": "2026-12-16T22:55:14Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Mourinho reparte descansos y dejará al menos a seis titulares sin viajar a Ávila",
       "url": "https://www.marca.com/futbol/real-madrid/2026/12/16/mourinho-reparte-descansos-dejara-seis-titulares-viajar-avila.html",
       "publishedAt": "2026-12-16T14:56:40Z",
@@ -167,32 +189,10 @@
       "translationAttemptedAt": "2026-12-16T15:50:43Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Camavinga explica todo lo bueno de Mou",
-      "url": "https://www.marca.com/futbol/real-madrid/opinion/2026/12/16/camavinga-explica-bueno-mou.html",
-      "publishedAt": "2026-12-16T05:35:15Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/16/17973993064143.jpg",
-      "titleEn": "Camavinga explains everything that's great about Mou",
-      "translationAttemptedAt": "2026-12-16T15:50:43Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "El ex del Barça que acusó al Madrid de 'piscinero' habla \"sin tapujos\" de la estrategia antiarbitral blanca",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/16/ex-barca-acuso-madrid-piscinero-habla-tapujos-estrategia-antiarbitral-blanca.html",
-      "publishedAt": "2026-12-16T05:12:56Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/16/17973979671427.jpg",
-      "titleEn": "The former Barça player who accused Real Madrid of \"diving\" speaks \"bluntly\" about the team's anti-referee strategy",
-      "translationAttemptedAt": "2026-12-16T15:50:43Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-16T15:50:42Z",
-  "newsUpdatedAt": "2026-12-16T15:50:42Z",
-  "updatedAt": "2026-12-16T15:50:42Z"
+  "matchUpdatedAt": "2026-12-16T22:55:13Z",
+  "newsUpdatedAt": "2026-12-16T22:55:13Z",
+  "updatedAt": "2026-12-16T22:55:13Z"
 }
