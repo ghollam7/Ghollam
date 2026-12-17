@@ -92,6 +92,83 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Carlos Espí marcó otro gol importante",
+      "url": "https://www.marca.com/futbol/real-madrid/opinion/2026/12/18/carlos-espi-marco-gol-importante.html",
+      "publishedAt": "2026-12-17T23:00:36Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/18/17975484281098.jpg",
+      "titleEn": "Carlos Espí scored another important goal",
+      "translationAttemptedAt": "2026-12-17T23:54:55Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "El ‘handicap’ del Real Madrid en la Copa del Rey: “Podrían llegar a semifinales sin jugar en casa”",
+      "url": "https://www.marca.com/radio/2026/12/17/handicap-real-madrid-copa-rey-podrian-llegar-semifinales-jugar-casa.html",
+      "publishedAt": "2026-12-17T22:37:54Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/17/17975470636361.jpg",
+      "titleEn": "Real Madrid's 'handicap' in the Copa del Rey: \"They could reach the semifinals without playing at home\"",
+      "translationAttemptedAt": "2026-12-17T23:54:55Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Endrick suelta la bomba: \"Quiero salir\"",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/17/endrick-suelta-bomba-quiero-salir.html",
+      "publishedAt": "2026-12-17T22:30:06Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/17/17975465947251.jpg",
+      "titleEn": "Endrick drops the bombshell: \"I want to leave\"",
+      "translationAttemptedAt": "2026-12-17T23:54:55Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Mourinho: \"El partido de Endrick es serio y de mucho trabajo, para mí tiene un significado importante\"",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/17/mourinho-partido-endrick-serio-trabajo-mi-significado-importante.html",
+      "publishedAt": "2026-12-17T22:28:05Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/17/17975464729952.jpg",
+      "titleEn": "Mourinho: \"Endrick's game is serious and involves a lot of hard work. For me, it has an important meaning.\"",
+      "translationAttemptedAt": "2026-12-17T23:54:55Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "La sonrisa se la dejó en el vestuario",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/17/sonrisa-dejo-vestuario.html",
+      "publishedAt": "2026-12-17T21:53:14Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/17/17975443873339.jpg",
+      "titleEn": "He left his smile in the locker room",
+      "translationAttemptedAt": "2026-12-17T23:54:55Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Espí ya ha marcado en todas las competiciones",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/17/espi-marcado-todas-competiciones.html",
+      "publishedAt": "2026-12-17T21:47:58Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/17/17975440716944.jpg",
+      "titleEn": "Espí has already scored in all competitions",
+      "translationAttemptedAt": "2026-12-17T23:54:55Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Dumfries se estrena",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/17/dumfries-estrena.html",
+      "publishedAt": "2026-12-17T20:56:37Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/17/17975409915082.jpg",
+      "titleEn": "Dumfries makes his debut",
+      "translationAttemptedAt": "2026-12-17T23:54:55Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Thiago Pitarch y Endrick, sentenciados: “Son dos jugadores a los que hay que dar salida en este mercado”",
       "url": "https://www.marca.com/radio/2026/12/17/thiago-pitarch-endrick-sentenciados-son-dos-jugadores-hay-dar-salida-mercado.html",
       "publishedAt": "2026-12-17T19:48:43Z",
@@ -112,87 +189,10 @@
       "translationAttemptedAt": "2026-12-17T20:41:54Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "La complicada 'ecuación Haaland' para Madrid y Barça",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/17/complicada-ecuacion-haaland-madrid-barca.html",
-      "publishedAt": "2026-12-17T16:09:29Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/17/17975237671652.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-17T16:19:14Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "\"Mou se tomó en serio en su primera etapa la Copa y no contempla que el Real Ávila le elimine\"",
-      "url": "https://www.marca.com/radio/2026/12/17/mou-tomo-serio-primera-etapa-copa-contempla-real-avila-le-elimine.html",
-      "publishedAt": "2026-12-17T15:29:35Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/09/17968556360703.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-17T16:19:14Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Asencio se vuelve a fracturar la tibia",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/17/asencio-vuelve-fracturar-tibia.html",
-      "publishedAt": "2026-12-17T13:36:30Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/15/17973361711805.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-17T16:19:14Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "¿Endrick está sentenciado? \"Mourinho no le va a dar ni bola\"",
-      "url": "https://www.marca.com/radio/2026/12/17/endrick-sentenciado-mourinho-le-dar-bola.html",
-      "publishedAt": "2026-12-17T10:59:48Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/17/17975051790963.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-17T16:19:14Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Mou da la alegría de su vida a Naasei, el niño que descargaba camiones",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/17/mou-da-alegria-vida-naasei-nino-descargaba-camiones.html",
-      "publishedAt": "2026-12-17T10:54:12Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/17/17975048442344.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-17T16:19:14Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Mourinho deja en casa a su guardia pretoriana: Mbappé, Courtois, Konaté, Cucurella, Valverde, Bellingham...",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/17/mourinho-deja-casa-guardia-pretoriana-mbappe-courtois-konate-cucurella-valverde-bellingham.html",
-      "publishedAt": "2026-12-17T10:53:20Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/17/17975047946941.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-17T16:19:14Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Matteo Moretto desvela las novedades sobre el futuro de Rodrygo y Endrick en el Real Madrid",
-      "url": "https://www.marca.com/radio/2026/12/17/matteo-moretto-desvela-novedades-sobre-futuro-rodrygo-endrick-real-madrid.html",
-      "publishedAt": "2026-12-17T10:26:26Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2025/07/31/17539796690299.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-17T16:19:14Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-17T20:41:54Z",
-  "newsUpdatedAt": "2026-12-17T20:41:54Z",
-  "updatedAt": "2026-12-17T20:41:54Z"
+  "matchUpdatedAt": "2026-12-17T23:54:53Z",
+  "newsUpdatedAt": "2026-12-17T23:54:53Z",
+  "updatedAt": "2026-12-17T23:54:53Z"
 }
