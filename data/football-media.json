@@ -92,6 +92,28 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Thiago Pitarch y Endrick, sentenciados: “Son dos jugadores a los que hay que dar salida en este mercado”",
+      "url": "https://www.marca.com/radio/2026/12/17/thiago-pitarch-endrick-sentenciados-son-dos-jugadores-hay-dar-salida-mercado.html",
+      "publishedAt": "2026-12-17T19:48:43Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/17/17975369133727.jpg",
+      "titleEn": "",
+      "translationAttemptedAt": "2026-12-17T20:41:54Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "El uno a uno del Real Madrid frente al Ávila: comentarios y valoraciones",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/17/real-madrid-frente-avila-comentarios-valoraciones.html",
+      "publishedAt": "2026-12-17T19:39:42Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/17/17975363732900.jpg",
+      "titleEn": "",
+      "translationAttemptedAt": "2026-12-17T20:41:54Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "La complicada 'ecuación Haaland' para Madrid y Barça",
       "url": "https://www.marca.com/futbol/real-madrid/2026/12/17/complicada-ecuacion-haaland-madrid-barca.html",
       "publishedAt": "2026-12-17T16:09:29Z",
@@ -167,32 +189,10 @@
       "translationAttemptedAt": "2026-12-17T16:19:14Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Ávila - Real Madrid: horario y dónde ver hoy en TV y online el partido de Copa del Rey",
-      "url": "https://www.marca.com/futbol/copa-rey/2026/12/17/avila-real-madrid-horario-ver-hoy-tv-online-partido-copa-rey.html",
-      "publishedAt": "2026-12-17T09:20:57Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/15/17973206959171.jpg",
-      "titleEn": "Ávila - Real Madrid: Kickoff time and where to watch today's Copa del Rey match on TV and online",
-      "translationAttemptedAt": "2026-12-17T09:51:30Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "El Madrid, las fiestas de la Santa, goles fantasma, un monumento...",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/17/madrid-fiestas-santa-goles-fantasma-monumento.html",
-      "publishedAt": "2026-12-17T09:19:01Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/17/17974991333721.jpg",
-      "titleEn": "Real Madrid, the patron saint's festivities, phantom goals, a monument...",
-      "translationAttemptedAt": "2026-12-17T09:51:30Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-17T16:19:13Z",
-  "newsUpdatedAt": "2026-12-17T16:19:13Z",
-  "updatedAt": "2026-12-17T16:19:13Z"
+  "matchUpdatedAt": "2026-12-17T20:41:54Z",
+  "newsUpdatedAt": "2026-12-17T20:41:54Z",
+  "updatedAt": "2026-12-17T20:41:54Z"
 }
