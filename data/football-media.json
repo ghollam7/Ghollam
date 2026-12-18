@@ -92,6 +92,28 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Cañizares señala a los representantes por el caso Endrick: \"Se están metiendo muchas veces en jardines por defender al jugador\"",
+      "url": "https://www.marca.com/radio/2026/12/18/canizares-senala-representantes-caso-endrick-estan-metiendo-muchas-veces-jardines-defender-jugador.html",
+      "publishedAt": "2026-12-18T17:55:09Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2025/12/16/17658970494033.jpg",
+      "titleEn": "Cañizares points the finger at the agents over the Endrick case: \"They often get themselves into trouble by defending the player\"",
+      "translationAttemptedAt": "2026-12-18T20:49:38Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Juanma Rodríguez lanza un aviso a Endrick: \"No puedes echarle un pulso a nadie, pero al Madrid menos que a nadie\"",
+      "url": "https://www.marca.com/radio/2026/12/18/juanma-rodriguez-lanza-aviso-endrick-puedes-echarle-pulso-nadie-madrid-nadie.html",
+      "publishedAt": "2026-12-18T17:33:45Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/18/17976087567768.jpg",
+      "titleEn": "Juanma Rodríguez issues a warning to Endrick: \"You can't challenge anyone, but Real Madrid least of all\"",
+      "translationAttemptedAt": "2026-12-18T20:49:38Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "\"Entiendo que Endrick quiera salir del Madrid viendo lo que juega Espí\"",
       "url": "https://www.marca.com/radio/2026/12/18/entiendo-endrick-quiera-salir-madrid-viendo-juega-espi.html",
       "publishedAt": "2026-12-18T16:27:31Z",
@@ -167,32 +189,10 @@
       "translationAttemptedAt": "2026-12-18T16:30:33Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Los 'otros Endrick' que pidieron públicamente salir del Madrid: \"Me iré donde me quieran de verdad\"",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/18/otros-endrick-pidieron-publicamente-salir-madrid-me-ire-me-quieran-verdad.html",
-      "publishedAt": "2026-12-18T09:50:02Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/18/17975873995746.jpg",
-      "titleEn": "The 'other Endricks' who publicly asked to leave Madrid: \"I'll go where they really want me\"",
-      "translationAttemptedAt": "2026-12-18T10:44:04Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Endrick y su agente van a la guerra",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/18/endrick-agente-guerra.html",
-      "publishedAt": "2026-12-18T08:07:55Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/18/17975812666597.jpg",
-      "titleEn": "Endrick and his agent go to war",
-      "translationAttemptedAt": "2026-12-18T10:44:04Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-18T16:30:32Z",
-  "newsUpdatedAt": "2026-12-18T16:30:32Z",
-  "updatedAt": "2026-12-18T16:30:32Z"
+  "matchUpdatedAt": "2026-12-18T20:49:37Z",
+  "newsUpdatedAt": "2026-12-18T20:49:37Z",
+  "updatedAt": "2026-12-18T20:49:37Z"
 }
