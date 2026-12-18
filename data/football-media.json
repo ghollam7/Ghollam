@@ -92,6 +92,28 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Los 'otros Endrick' que pidieron públicamente salir del Madrid: \"Me iré donde me quieran de verdad\"",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/18/otros-endrick-pidieron-publicamente-salir-madrid-me-ire-me-quieran-verdad.html",
+      "publishedAt": "2026-12-18T09:50:02Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/18/17975873995746.jpg",
+      "titleEn": "The 'other Endricks' who publicly asked to leave Madrid: \"I'll go where they really want me\"",
+      "translationAttemptedAt": "2026-12-18T10:44:04Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Endrick y su agente van a la guerra",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/18/endrick-agente-guerra.html",
+      "publishedAt": "2026-12-18T08:07:55Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/18/17975812666597.jpg",
+      "titleEn": "Endrick and his agent go to war",
+      "translationAttemptedAt": "2026-12-18T10:44:04Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Carlos Espí marcó otro gol importante",
       "url": "https://www.marca.com/futbol/real-madrid/opinion/2026/12/18/carlos-espi-marco-gol-importante.html",
       "publishedAt": "2026-12-17T23:00:36Z",
@@ -167,32 +189,10 @@
       "translationAttemptedAt": "2026-12-17T23:54:55Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Thiago Pitarch y Endrick, sentenciados: “Son dos jugadores a los que hay que dar salida en este mercado”",
-      "url": "https://www.marca.com/radio/2026/12/17/thiago-pitarch-endrick-sentenciados-son-dos-jugadores-hay-dar-salida-mercado.html",
-      "publishedAt": "2026-12-17T19:48:43Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/17/17975369133727.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-17T20:41:54Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "El uno a uno del Real Madrid frente al Ávila: comentarios y valoraciones",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/17/real-madrid-frente-avila-comentarios-valoraciones.html",
-      "publishedAt": "2026-12-17T19:39:42Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/17/17975363732900.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-17T20:41:54Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-18T04:17:16Z",
-  "newsUpdatedAt": "2026-12-18T04:17:16Z",
-  "updatedAt": "2026-12-18T04:17:16Z"
+  "matchUpdatedAt": "2026-12-18T10:44:03Z",
+  "newsUpdatedAt": "2026-12-18T10:44:03Z",
+  "updatedAt": "2026-12-18T10:44:03Z"
 }
