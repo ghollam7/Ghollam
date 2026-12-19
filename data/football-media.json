@@ -92,6 +92,61 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Mourinho acusa al Milan y niega que haya 'caso Endrick'",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/19/mourinho-acusa-milan-niega-haya-caso-endrick.html",
+      "publishedAt": "2026-12-19T09:55:31Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/19/17976741234173.jpg",
+      "titleEn": "Mourinho accuses Milan and denies there is an 'Endrick case'",
+      "translationAttemptedAt": "2026-12-19T10:51:16Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Mourinho, la intrahistoria de la fotografía con Endrick y el verdadero significado de su “RM Nation”",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/19/mourinho-intrahistoria-fotografia-endrick-verdadero-significado-rm-nation.html",
+      "publishedAt": "2026-12-19T09:21:52Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/19/17976721026520.jpg",
+      "titleEn": "Mourinho, the backstory of the photo with Endrick and the true meaning of his \"RM Nation\"",
+      "translationAttemptedAt": "2026-12-19T10:51:16Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Lo peor de Mourinho en 2026: “He pedido si podemos saltarnos alguna”",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/19/peor-mourinho-2026-he-pedido-saltarnos.html",
+      "publishedAt": "2026-12-19T09:15:05Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/17/17975464729952.jpg",
+      "titleEn": "The worst of Mourinho in 2026: \"I asked if we could skip some\"",
+      "translationAttemptedAt": "2026-12-19T10:51:16Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Diego Ribas desvela por qué rechazó al Real Madrid: “Sonaba como si me estuvieran haciendo un favor”",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/19/diego-ribas-desvela-rechazo-real-madrid-sonaba-me-estuvieran-haciendo-favor.html",
+      "publishedAt": "2026-12-19T07:38:12Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/04/08/17756424857869.jpg",
+      "titleEn": "Diego Ribas reveals why he turned down Real Madrid: “It sounded like they were doing me a favor.”",
+      "translationAttemptedAt": "2026-12-19T10:51:16Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Lucas Vázquez: “La realidad ha superado a los sueños”",
+      "url": "https://www.marca.com/futbol/2026/12/19/lucas-vazquez-realidad-superado-suenos.html",
+      "publishedAt": "2026-12-19T06:05:26Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/19/17976603193239.jpg",
+      "titleEn": "Lucas Vázquez: “Reality has surpassed dreams”",
+      "translationAttemptedAt": "2026-12-19T10:51:16Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Mbappé se alía con la matemática",
       "url": "https://www.marca.com/futbol/real-madrid/2026/12/19/mbappe-alia-matematica.html",
       "publishedAt": "2026-12-18T23:22:33Z",
@@ -134,65 +189,10 @@
       "translationAttemptedAt": "2026-12-18T16:30:33Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Endrick, mejor que el dinero",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/18/endrick-mejor-dinero.html",
-      "publishedAt": "2026-12-18T15:46:07Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/18/17976087567768.jpg",
-      "titleEn": "Endrick, better than money",
-      "translationAttemptedAt": "2026-12-18T16:30:33Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Dumfries se asoma al muro de Valverde",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/18/dumfries-asoma-muro-valverde.html",
-      "publishedAt": "2026-12-18T14:40:27Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/18/17976048277205.jpg",
-      "titleEn": "Dumfries looks over the Valverde wall",
-      "translationAttemptedAt": "2026-12-18T16:30:33Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "El día que Mourinho se hizo socio del Europa... contra el que perdió dos finales",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/18/dia-mourinho-hizo-socio-europa-perdio-dos-finales.html",
-      "publishedAt": "2026-12-18T13:21:41Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/18/17976000924394.jpg",
-      "titleEn": "The day Mourinho became a member of Europa... against whom he lost two finals",
-      "translationAttemptedAt": "2026-12-18T16:30:33Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "El Madrid, descontento con el sorteo de Copa",
-      "url": "https://www.marca.com/futbol/copa-rey/2026/12/18/madrid-descontento-sorteo-copa.html",
-      "publishedAt": "2026-12-18T13:13:32Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/18/17975968649865.jpg",
-      "titleEn": "Real Madrid, unhappy with the Copa draw",
-      "translationAttemptedAt": "2026-12-18T16:30:33Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Así quedan los emparejamientos del sorteo de Copa del Rey: todos los cruces de octavos de final",
-      "url": "https://www.marca.com/futbol/copa-rey/2026/12/18/asi-quedan-emparejamientos-sorteo-copa-rey-todos-cruces-octavos-final.html",
-      "publishedAt": "2026-12-18T12:35:16Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/18/17975973067800.jpg",
-      "titleEn": "Here are the Copa del Rey draw matchups: all the round of 16 ties",
-      "translationAttemptedAt": "2026-12-18T16:30:33Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-19T05:14:03Z",
-  "newsUpdatedAt": "2026-12-19T05:14:03Z",
-  "updatedAt": "2026-12-19T05:14:03Z"
+  "matchUpdatedAt": "2026-12-19T10:51:15Z",
+  "newsUpdatedAt": "2026-12-19T10:51:15Z",
+  "updatedAt": "2026-12-19T10:51:15Z"
 }
