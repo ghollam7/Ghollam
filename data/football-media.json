@@ -92,6 +92,17 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Mbappé se alía con la matemática",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/19/mbappe-alia-matematica.html",
+      "publishedAt": "2026-12-18T23:22:33Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/19/17976361416944.jpg",
+      "titleEn": "Mbappé teams up with mathematics",
+      "translationAttemptedAt": "2026-12-19T00:08:16Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Cañizares señala a los representantes por el caso Endrick: \"Se están metiendo muchas veces en jardines por defender al jugador\"",
       "url": "https://www.marca.com/radio/2026/12/18/canizares-senala-representantes-caso-endrick-estan-metiendo-muchas-veces-jardines-defender-jugador.html",
       "publishedAt": "2026-12-18T17:55:09Z",
@@ -178,21 +189,10 @@
       "translationAttemptedAt": "2026-12-18T16:30:33Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "El Europa, rival del Real Madrid en octavos de Copa del Rey",
-      "url": "https://www.marca.com/futbol/copa-rey/2026/12/18/europa-rival-real-madrid-octavos-copa-rey.html",
-      "publishedAt": "2026-12-18T12:27:47Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/18/17975968649865.jpg",
-      "titleEn": "Europa, Real Madrid's rival in the Copa del Rey round of 16",
-      "translationAttemptedAt": "2026-12-18T16:30:33Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-18T20:49:37Z",
-  "newsUpdatedAt": "2026-12-18T20:49:37Z",
-  "updatedAt": "2026-12-18T20:49:37Z"
+  "matchUpdatedAt": "2026-12-19T00:08:15Z",
+  "newsUpdatedAt": "2026-12-19T00:08:15Z",
+  "updatedAt": "2026-12-19T00:08:15Z"
 }
