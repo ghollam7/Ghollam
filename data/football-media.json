@@ -92,6 +92,28 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Mourinho convoca a Endrick para medirse al Deportivo",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/19/mourinho-convoca-endrick-medirse-deportivo.html",
+      "publishedAt": "2026-12-19T12:40:35Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/19/17976840272454.jpg",
+      "titleEn": "Mourinho calls up Endrick to face Deportivo",
+      "translationAttemptedAt": "2026-12-19T15:42:31Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Alineaciones probables del Deportivo-Real Madrid de la jornada 17 de la Liga EA Sports",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/19/alineaciones-probables-deportivo-real-madrid-jornada-17-liga-ea-sports.html",
+      "publishedAt": "2026-12-19T12:22:57Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/19/17976829611047.jpg",
+      "titleEn": "Predicted lineups for Deportivo–Real Madrid in Matchday 17 of LaLiga EA Sports",
+      "translationAttemptedAt": "2026-12-19T15:42:31Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Mourinho acusa al Milan y niega que haya 'caso Endrick'",
       "url": "https://www.marca.com/futbol/real-madrid/2026/12/19/mourinho-acusa-milan-niega-haya-caso-endrick.html",
       "publishedAt": "2026-12-19T09:55:31Z",
@@ -167,32 +189,10 @@
       "translationAttemptedAt": "2026-12-18T20:49:38Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Juanma Rodríguez lanza un aviso a Endrick: \"No puedes echarle un pulso a nadie, pero al Madrid menos que a nadie\"",
-      "url": "https://www.marca.com/radio/2026/12/18/juanma-rodriguez-lanza-aviso-endrick-puedes-echarle-pulso-nadie-madrid-nadie.html",
-      "publishedAt": "2026-12-18T17:33:45Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/18/17976087567768.jpg",
-      "titleEn": "Juanma Rodríguez issues a warning to Endrick: \"You can't challenge anyone, but Real Madrid least of all\"",
-      "translationAttemptedAt": "2026-12-18T20:49:38Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "\"Entiendo que Endrick quiera salir del Madrid viendo lo que juega Espí\"",
-      "url": "https://www.marca.com/radio/2026/12/18/entiendo-endrick-quiera-salir-madrid-viendo-juega-espi.html",
-      "publishedAt": "2026-12-18T16:27:31Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/01/17935098330616.jpg",
-      "titleEn": "\"I understand why Endrick wants to leave Madrid, seeing how Espí plays.\"",
-      "translationAttemptedAt": "2026-12-18T16:30:33Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-19T10:51:15Z",
-  "newsUpdatedAt": "2026-12-19T10:51:15Z",
-  "updatedAt": "2026-12-19T10:51:15Z"
+  "matchUpdatedAt": "2026-12-19T15:42:30Z",
+  "newsUpdatedAt": "2026-12-19T15:42:30Z",
+  "updatedAt": "2026-12-19T15:42:30Z"
 }
