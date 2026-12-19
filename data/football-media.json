@@ -92,6 +92,39 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "El Madrid podría jugar el partido de Copa con el Europa en el campo del Sant Andreu",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/19/madrid-podria-jugar-partido-copa-europa-campo-sant-andreu.html",
+      "publishedAt": "2026-12-19T17:02:42Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/19/17976997523226.jpg",
+      "titleEn": "Real Madrid could play the Copa del Rey match against Europa at Sant Andreu's stadium",
+      "translationAttemptedAt": "2026-12-19T19:20:31Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Olise sigue sin llegar a un acuerdo con el Bayern y comienza la guerra fría entre el Madrid y el PSG: “Busca una mejora o un nuevo club”",
+      "url": "https://www.marca.com/radio/2026/12/19/olise-sigue-llegar-acuerdo-bayern-comienza-guerra-fria-madrid-psg-busca-mejora-nuevo-club.html",
+      "publishedAt": "2026-12-19T16:28:21Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/19/17976976915202.jpg",
+      "titleEn": "Olise still hasn't reached an agreement with Bayern, and the cold war between Real Madrid and PSG is beginning: \"He's looking for a better deal or a new club.\"",
+      "translationAttemptedAt": "2026-12-19T19:20:31Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Endrick da su palabra al Milan: “Tienen un acuerdo verbal y están dispuestos a pagar 80 millones”",
+      "url": "https://www.marca.com/radio/2026/12/19/endrick-da-palabra-milan-acuerdo-verbal-estan-dispuestos-pagar-80-millones.html",
+      "publishedAt": "2026-12-19T15:55:06Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/19/17976956994706.jpg",
+      "titleEn": "Endrick gives his word to Milan: \"They have a verbal agreement and are willing to pay 80 million.\"",
+      "translationAttemptedAt": "2026-12-19T19:20:31Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Mourinho convoca a Endrick para medirse al Deportivo",
       "url": "https://www.marca.com/futbol/real-madrid/2026/12/19/mourinho-convoca-endrick-medirse-deportivo.html",
       "publishedAt": "2026-12-19T12:40:35Z",
@@ -156,43 +189,10 @@
       "translationAttemptedAt": "2026-12-19T10:51:16Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Lucas Vázquez: “La realidad ha superado a los sueños”",
-      "url": "https://www.marca.com/futbol/2026/12/19/lucas-vazquez-realidad-superado-suenos.html",
-      "publishedAt": "2026-12-19T06:05:26Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/19/17976603193239.jpg",
-      "titleEn": "Lucas Vázquez: “Reality has surpassed dreams”",
-      "translationAttemptedAt": "2026-12-19T10:51:16Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Mbappé se alía con la matemática",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/19/mbappe-alia-matematica.html",
-      "publishedAt": "2026-12-18T23:22:33Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/19/17976361416944.jpg",
-      "titleEn": "Mbappé teams up with mathematics",
-      "translationAttemptedAt": "2026-12-19T00:08:16Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Cañizares señala a los representantes por el caso Endrick: \"Se están metiendo muchas veces en jardines por defender al jugador\"",
-      "url": "https://www.marca.com/radio/2026/12/18/canizares-senala-representantes-caso-endrick-estan-metiendo-muchas-veces-jardines-defender-jugador.html",
-      "publishedAt": "2026-12-18T17:55:09Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2025/12/16/17658970494033.jpg",
-      "titleEn": "Cañizares points the finger at the agents over the Endrick case: \"They often get themselves into trouble by defending the player\"",
-      "translationAttemptedAt": "2026-12-18T20:49:38Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-19T15:42:30Z",
-  "newsUpdatedAt": "2026-12-19T15:42:30Z",
-  "updatedAt": "2026-12-19T15:42:30Z"
+  "matchUpdatedAt": "2026-12-19T19:20:29Z",
+  "newsUpdatedAt": "2026-12-19T19:20:29Z",
+  "updatedAt": "2026-12-19T19:20:29Z"
 }
