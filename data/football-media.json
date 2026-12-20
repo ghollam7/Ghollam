@@ -92,6 +92,50 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Casademont Zaragoza - Real Madrid: horario y dónde ver hoy en TV el partido de la Liga Endesa",
+      "url": "https://www.marca.com/baloncesto/acb/2026/12/20/casademont-zaragoza-real-madrid-horario-ver-hoy-tv-partido-liga-endesa.html",
+      "publishedAt": "2026-12-20T10:41:38Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/13/17971174474609.jpg",
+      "titleEn": "Casademont Zaragoza - Real Madrid: Kickoff time and where to watch today's Liga Endesa match on TV",
+      "translationAttemptedAt": "2026-12-20T13:04:42Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Deportivo de A Coruña - Real Madrid: horario, dónde ver hoy en TV y canal del partido de LaLiga EA Sports",
+      "url": "https://www.marca.com/futbol/primera-division/2026/12/20/deportivo-coruna-real-madrid-horario-donde-ver-hoy-tv-canal-partido-laliga-ea-sports.html",
+      "publishedAt": "2026-12-20T09:57:03Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/20/17977606180128.png",
+      "titleEn": "Deportivo de A Coruña - Real Madrid: kick-off time, where to watch today on TV and which channel is showing the LaLiga EA Sports match",
+      "translationAttemptedAt": "2026-12-20T13:04:42Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Acuña las paró y Chacho la metió",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/20/acuna-paro-chacho-metio.html",
+      "publishedAt": "2026-12-20T09:36:51Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/20/17977594082735.jpg",
+      "titleEn": "Acuña saved it, and Chacho scored.",
+      "translationAttemptedAt": "2026-12-20T13:04:42Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Deportivo - Real Madrid: La incómoda nueva realidad de Vinicius",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/20/deportivo-real-madrid-incomoda-nueva-realidad-vinicius.html",
+      "publishedAt": "2026-12-20T09:33:57Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/20/17977592225018.jpg",
+      "titleEn": "Sports - Real Madrid: Vinicius' uncomfortable new reality",
+      "translationAttemptedAt": "2026-12-20T13:04:42Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "El Madrid podría jugar el partido de Copa con el Europa en el campo del Sant Andreu",
       "url": "https://www.marca.com/futbol/real-madrid/2026/12/19/madrid-podria-jugar-partido-copa-europa-campo-sant-andreu.html",
       "publishedAt": "2026-12-19T17:02:42Z",
@@ -145,54 +189,10 @@
       "translationAttemptedAt": "2026-12-19T15:42:31Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Mourinho acusa al Milan y niega que haya 'caso Endrick'",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/19/mourinho-acusa-milan-niega-haya-caso-endrick.html",
-      "publishedAt": "2026-12-19T09:55:31Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/19/17976741234173.jpg",
-      "titleEn": "Mourinho accuses Milan and denies there is an 'Endrick case'",
-      "translationAttemptedAt": "2026-12-19T10:51:16Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Mourinho, la intrahistoria de la fotografía con Endrick y el verdadero significado de su “RM Nation”",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/19/mourinho-intrahistoria-fotografia-endrick-verdadero-significado-rm-nation.html",
-      "publishedAt": "2026-12-19T09:21:52Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/19/17976721026520.jpg",
-      "titleEn": "Mourinho, the backstory of the photo with Endrick and the true meaning of his \"RM Nation\"",
-      "translationAttemptedAt": "2026-12-19T10:51:16Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Lo peor de Mourinho en 2026: “He pedido si podemos saltarnos alguna”",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/19/peor-mourinho-2026-he-pedido-saltarnos.html",
-      "publishedAt": "2026-12-19T09:15:05Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/17/17975464729952.jpg",
-      "titleEn": "The worst of Mourinho in 2026: \"I asked if we could skip some\"",
-      "translationAttemptedAt": "2026-12-19T10:51:16Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Diego Ribas desvela por qué rechazó al Real Madrid: “Sonaba como si me estuvieran haciendo un favor”",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/19/diego-ribas-desvela-rechazo-real-madrid-sonaba-me-estuvieran-haciendo-favor.html",
-      "publishedAt": "2026-12-19T07:38:12Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/04/08/17756424857869.jpg",
-      "titleEn": "Diego Ribas reveals why he turned down Real Madrid: “It sounded like they were doing me a favor.”",
-      "translationAttemptedAt": "2026-12-19T10:51:16Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-20T06:54:55Z",
-  "newsUpdatedAt": "2026-12-20T06:54:55Z",
-  "updatedAt": "2026-12-20T06:54:55Z"
+  "matchUpdatedAt": "2026-12-20T13:04:41Z",
+  "newsUpdatedAt": "2026-12-20T13:04:41Z",
+  "updatedAt": "2026-12-20T13:04:41Z"
 }
