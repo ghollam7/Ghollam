@@ -3,7 +3,7 @@
     "next": {
       "id": 564796,
       "utcDate": "2026-12-20T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Primera Division",
       "venue": "",
       "home": {
@@ -92,6 +92,28 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Uno a uno del Real Madrid contra el Deportivo: valoración y comentarios",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/20/real-madrid-deportivo-valoracion-comentarios.html",
+      "publishedAt": "2026-12-20T19:01:28Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/20/17977932767622.jpg",
+      "titleEn": "Real Madrid vs. Deportivo: Player ratings and comments",
+      "translationAttemptedAt": "2026-12-20T21:11:10Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "A qué hora es el Deportivo - Real Madrid: horario, dónde ver hoy en TV y canal del partido de LaLiga EA Sports",
+      "url": "https://www.marca.com/futbol/primera-division/2026/12/20/que-hora-deportivo-real-madrid-horario-donde-ver-hoy-tv-canal-partido-laliga-ea-sports.html",
+      "publishedAt": "2026-12-20T18:19:00Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/20/17977606180128.png",
+      "titleEn": "What time is Deportivo - Real Madrid: kick-off time, where to watch today on TV and which channel is showing the LaLiga EA Sports match",
+      "translationAttemptedAt": "2026-12-20T21:11:10Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "El Castilla aumenta las pesadillas antes de Navidad del Huesca",
       "url": "https://www.marca.com/futbol/real-madrid/2026/12/20/castilla-aumenta-pesadillas-navidad-huesca.html",
       "publishedAt": "2026-12-20T17:14:31Z",
@@ -167,32 +189,10 @@
       "translationAttemptedAt": "2026-12-19T19:20:31Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Olise sigue sin llegar a un acuerdo con el Bayern y comienza la guerra fría entre el Madrid y el PSG: “Busca una mejora o un nuevo club”",
-      "url": "https://www.marca.com/radio/2026/12/19/olise-sigue-llegar-acuerdo-bayern-comienza-guerra-fria-madrid-psg-busca-mejora-nuevo-club.html",
-      "publishedAt": "2026-12-19T16:28:21Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/19/17976976915202.jpg",
-      "titleEn": "Olise still hasn't reached an agreement with Bayern, and the cold war between Real Madrid and PSG is beginning: \"He's looking for a better deal or a new club.\"",
-      "translationAttemptedAt": "2026-12-19T19:20:31Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Endrick da su palabra al Milan: “Tienen un acuerdo verbal y están dispuestos a pagar 80 millones”",
-      "url": "https://www.marca.com/radio/2026/12/19/endrick-da-palabra-milan-acuerdo-verbal-estan-dispuestos-pagar-80-millones.html",
-      "publishedAt": "2026-12-19T15:55:06Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/19/17976956994706.jpg",
-      "titleEn": "Endrick gives his word to Milan: \"They have a verbal agreement and are willing to pay 80 million.\"",
-      "translationAttemptedAt": "2026-12-19T19:20:31Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-20T17:46:17Z",
-  "newsUpdatedAt": "2026-12-20T17:46:17Z",
-  "updatedAt": "2026-12-20T17:46:17Z"
+  "matchUpdatedAt": "2026-12-20T21:11:09Z",
+  "newsUpdatedAt": "2026-12-20T21:11:09Z",
+  "updatedAt": "2026-12-20T21:11:09Z"
 }
