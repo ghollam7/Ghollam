@@ -92,6 +92,28 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "El Castilla aumenta las pesadillas antes de Navidad del Huesca",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/20/castilla-aumenta-pesadillas-navidad-huesca.html",
+      "publishedAt": "2026-12-20T17:14:31Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/20/17977868676979.jpg",
+      "titleEn": "Castilla makes Huesca's pre-Christmas nightmares worse",
+      "translationAttemptedAt": "2026-12-20T17:46:18Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "La felicitación más especial para Mbappé en su 28º cumpleaños",
+      "url": "https://www.marca.com/tiramillas/sociedad/2026/12/20/felicitacion-especial-mbappe-28-cumpleanos.html",
+      "publishedAt": "2026-12-20T15:31:47Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/19/17976361416944.jpg",
+      "titleEn": "The most special birthday wishes for Mbappé on his 28th birthday",
+      "translationAttemptedAt": "2026-12-20T17:46:18Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Casademont Zaragoza - Real Madrid: horario y dónde ver hoy en TV el partido de la Liga Endesa",
       "url": "https://www.marca.com/baloncesto/acb/2026/12/20/casademont-zaragoza-real-madrid-horario-ver-hoy-tv-partido-liga-endesa.html",
       "publishedAt": "2026-12-20T10:41:38Z",
@@ -167,32 +189,10 @@
       "translationAttemptedAt": "2026-12-19T19:20:31Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Mourinho convoca a Endrick para medirse al Deportivo",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/19/mourinho-convoca-endrick-medirse-deportivo.html",
-      "publishedAt": "2026-12-19T12:40:35Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/19/17976840272454.jpg",
-      "titleEn": "Mourinho calls up Endrick to face Deportivo",
-      "translationAttemptedAt": "2026-12-19T15:42:31Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Alineaciones probables del Deportivo-Real Madrid de la jornada 17 de la Liga EA Sports",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/19/alineaciones-probables-deportivo-real-madrid-jornada-17-liga-ea-sports.html",
-      "publishedAt": "2026-12-19T12:22:57Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/19/17976829611047.jpg",
-      "titleEn": "Predicted lineups for Deportivo–Real Madrid in Matchday 17 of LaLiga EA Sports",
-      "translationAttemptedAt": "2026-12-19T15:42:31Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-20T13:04:41Z",
-  "newsUpdatedAt": "2026-12-20T13:04:41Z",
-  "updatedAt": "2026-12-20T13:04:41Z"
+  "matchUpdatedAt": "2026-12-20T17:46:17Z",
+  "newsUpdatedAt": "2026-12-20T17:46:17Z",
+  "updatedAt": "2026-12-20T17:46:17Z"
 }
