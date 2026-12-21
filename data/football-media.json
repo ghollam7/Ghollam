@@ -1,11 +1,31 @@
 {
   "match": {
     "next": {
-      "id": 564796,
-      "utcDate": "2026-12-20T20:00:00Z",
-      "status": "IN_PLAY",
+      "id": 564798,
+      "utcDate": "2027-01-03T15:15:00Z",
+      "status": "TIMED",
       "competition": "Primera Division",
       "venue": "",
+      "home": {
+        "id": 86,
+        "name": "Real Madrid CF",
+        "shortName": "Real Madrid",
+        "crest": "https://crests.football-data.org/86.png"
+      },
+      "away": {
+        "id": 82,
+        "name": "Getafe CF",
+        "shortName": "Getafe",
+        "crest": "https://crests.football-data.org/82.png"
+      }
+    },
+    "message": ""
+  },
+  "results": [
+    {
+      "id": 564796,
+      "utcDate": "2026-12-20T20:00:00Z",
+      "competition": "Primera Division",
       "home": {
         "id": 560,
         "name": "RC Deportivo La Coruña",
@@ -17,11 +37,13 @@
         "name": "Real Madrid CF",
         "shortName": "Real Madrid",
         "crest": "https://crests.football-data.org/86.png"
-      }
+      },
+      "score": {
+        "home": 0,
+        "away": 3
+      },
+      "status": "FINISHED"
     },
-    "message": ""
-  },
-  "results": [
     {
       "id": 564780,
       "utcDate": "2026-12-13T20:00:00Z",
@@ -65,32 +87,54 @@
         "away": 4
       },
       "status": "FINISHED"
-    },
-    {
-      "id": 564775,
-      "utcDate": "2026-12-06T15:15:00Z",
-      "competition": "Primera Division",
-      "home": {
-        "id": 77,
-        "name": "Athletic Club",
-        "shortName": "Athletic",
-        "crest": "https://crests.football-data.org/77.png"
-      },
-      "away": {
-        "id": 86,
-        "name": "Real Madrid CF",
-        "shortName": "Real Madrid",
-        "crest": "https://crests.football-data.org/86.png"
-      },
-      "score": {
-        "home": 1,
-        "away": 1
-      },
-      "status": "FINISHED"
     }
   ],
   "matchStatus": "ok",
   "news": [
+    {
+      "title": "El Madrid hizo lo que tenía que hacer",
+      "url": "https://www.marca.com/futbol/real-madrid/opinion/2026/12/20/madrid-hizo-tenia.html",
+      "publishedAt": "2026-12-20T22:30:21Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/20/17978058195223.jpg",
+      "titleEn": "Madrid did what it had to do",
+      "translationAttemptedAt": "2026-12-21T00:24:48Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Mou: \"Hubo mano negra en las derrotas ante Betis y Atleti\"",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/20/mou-hubo-mano-negra-derrotas-betis-atleti.html",
+      "publishedAt": "2026-12-20T22:30:07Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/20/17978057922811.jpg",
+      "titleEn": "Mourinho: \"There was foul play in the defeats against Betis and Atlético\"",
+      "translationAttemptedAt": "2026-12-21T00:24:48Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "La involución del doble pivote",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/20/involucion-doble-pivote.html",
+      "publishedAt": "2026-12-20T21:59:17Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/20/17978039482299.jpg",
+      "titleEn": "The involution of the double pivot",
+      "translationAttemptedAt": "2026-12-21T00:24:48Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "El desplante de Vinicius a Chendo",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/20/desplante-vinicius-chendo.html",
+      "publishedAt": "2026-12-20T21:41:50Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/20/17978029081283.jpg",
+      "titleEn": "Vinícius' snub to Chendo",
+      "translationAttemptedAt": "2026-12-21T00:24:48Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
     {
       "title": "Uno a uno del Real Madrid contra el Deportivo: valoración y comentarios",
       "url": "https://www.marca.com/futbol/real-madrid/2026/12/20/real-madrid-deportivo-valoracion-comentarios.html",
@@ -145,54 +189,10 @@
       "translationAttemptedAt": "2026-12-20T13:04:42Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Deportivo de A Coruña - Real Madrid: horario, dónde ver hoy en TV y canal del partido de LaLiga EA Sports",
-      "url": "https://www.marca.com/futbol/primera-division/2026/12/20/deportivo-coruna-real-madrid-horario-donde-ver-hoy-tv-canal-partido-laliga-ea-sports.html",
-      "publishedAt": "2026-12-20T09:57:03Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/20/17977606180128.png",
-      "titleEn": "Deportivo de A Coruña - Real Madrid: kick-off time, where to watch today on TV and which channel is showing the LaLiga EA Sports match",
-      "translationAttemptedAt": "2026-12-20T13:04:42Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Acuña las paró y Chacho la metió",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/20/acuna-paro-chacho-metio.html",
-      "publishedAt": "2026-12-20T09:36:51Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/20/17977594082735.jpg",
-      "titleEn": "Acuña saved it, and Chacho scored.",
-      "translationAttemptedAt": "2026-12-20T13:04:42Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Deportivo - Real Madrid: La incómoda nueva realidad de Vinicius",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/20/deportivo-real-madrid-incomoda-nueva-realidad-vinicius.html",
-      "publishedAt": "2026-12-20T09:33:57Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/20/17977592225018.jpg",
-      "titleEn": "Sports - Real Madrid: Vinicius' uncomfortable new reality",
-      "translationAttemptedAt": "2026-12-20T13:04:42Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "El Madrid podría jugar el partido de Copa con el Europa en el campo del Sant Andreu",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/19/madrid-podria-jugar-partido-copa-europa-campo-sant-andreu.html",
-      "publishedAt": "2026-12-19T17:02:42Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/19/17976997523226.jpg",
-      "titleEn": "Real Madrid could play the Copa del Rey match against Europa at Sant Andreu's stadium",
-      "translationAttemptedAt": "2026-12-19T19:20:31Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-20T21:11:09Z",
-  "newsUpdatedAt": "2026-12-20T21:11:09Z",
-  "updatedAt": "2026-12-20T21:11:09Z"
+  "matchUpdatedAt": "2026-12-21T00:24:47Z",
+  "newsUpdatedAt": "2026-12-21T00:24:47Z",
+  "updatedAt": "2026-12-21T00:24:47Z"
 }
