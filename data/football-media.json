@@ -92,6 +92,28 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Valdano revisa el nuevo \"estatus\" de Vinicus en el Madrid y la dificultad de Mourinho para legislarlo",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/21/valdano-revisa-nuevo-estatus-vinicus-madrid-dificultad-mourinho-legislarlo.html",
+      "publishedAt": "2026-12-21T05:10:13Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/21/17978298059434.jpg",
+      "titleEn": "Valdano reviews Vinícius' new \"status\" at Madrid and Mourinho's difficulty in managing him",
+      "translationAttemptedAt": "2026-12-21T06:03:14Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Más resultado que partido",
+      "url": "https://www.marca.com/futbol/real-madrid/opinion/2026/12/21/resultado-partido.html",
+      "publishedAt": "2026-12-21T05:08:06Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/21/17978296766798.jpg",
+      "titleEn": "More about the result than the game",
+      "translationAttemptedAt": "2026-12-21T06:03:14Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "El Madrid hizo lo que tenía que hacer",
       "url": "https://www.marca.com/futbol/real-madrid/opinion/2026/12/20/madrid-hizo-tenia.html",
       "publishedAt": "2026-12-20T22:30:21Z",
@@ -167,32 +189,10 @@
       "translationAttemptedAt": "2026-12-20T17:46:18Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "La felicitación más especial para Mbappé en su 28º cumpleaños",
-      "url": "https://www.marca.com/tiramillas/sociedad/2026/12/20/felicitacion-especial-mbappe-28-cumpleanos.html",
-      "publishedAt": "2026-12-20T15:31:47Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/19/17976361416944.jpg",
-      "titleEn": "The most special birthday wishes for Mbappé on his 28th birthday",
-      "translationAttemptedAt": "2026-12-20T17:46:18Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Casademont Zaragoza - Real Madrid: horario y dónde ver hoy en TV el partido de la Liga Endesa",
-      "url": "https://www.marca.com/baloncesto/acb/2026/12/20/casademont-zaragoza-real-madrid-horario-ver-hoy-tv-partido-liga-endesa.html",
-      "publishedAt": "2026-12-20T10:41:38Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/13/17971174474609.jpg",
-      "titleEn": "Casademont Zaragoza - Real Madrid: Kickoff time and where to watch today's Liga Endesa match on TV",
-      "translationAttemptedAt": "2026-12-20T13:04:42Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-21T00:24:47Z",
-  "newsUpdatedAt": "2026-12-21T00:24:47Z",
-  "updatedAt": "2026-12-21T00:24:47Z"
+  "matchUpdatedAt": "2026-12-21T06:03:13Z",
+  "newsUpdatedAt": "2026-12-21T06:03:13Z",
+  "updatedAt": "2026-12-21T06:03:13Z"
 }
