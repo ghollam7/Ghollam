@@ -92,6 +92,94 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Un Madrid de muro y martillo",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/21/madrid-muro-martillo.html",
+      "publishedAt": "2026-12-21T14:36:36Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/21/17978637862506.jpg",
+      "titleEn": "A Madrid of walls and hammers",
+      "translationAttemptedAt": "2026-12-21T15:23:24Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "\"Diomande es más jugador ahora mismo que Vini, y él tiene que asumirlo y revertirlo\"",
+      "url": "https://www.marca.com/radio/2026/12/21/diomande-jugador-vini-asumirlo-revertirlo.html",
+      "publishedAt": "2026-12-21T14:22:57Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/27/17957560366867.jpg",
+      "titleEn": "\"Diomande is a better player than Vini right now, and he has to accept that and turn it around.\"",
+      "translationAttemptedAt": "2026-12-21T15:23:24Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "La explicación del metodo Mourinho: \"Cuando funciona, no lo toca\"",
+      "url": "https://www.marca.com/radio/2026/12/21/explicacion-metodo-mourinho-funciona-toca.html",
+      "publishedAt": "2026-12-21T10:00:00Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/21/17978471987873.jpg",
+      "titleEn": "The explanation of the Mourinho method: \"When it works, don't touch it\"",
+      "translationAttemptedAt": "2026-12-21T15:23:24Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Vini se marcha a Brasil huyendo de la polémica: \"Una semana en paz\"",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/21/vini-marcha-brasil-huyendo-polemica-semana-paz.html",
+      "publishedAt": "2026-12-21T09:36:28Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/21/17978457816843.jpg",
+      "titleEn": "Vini leaves for Brazil to escape the controversy: \"A week of peace\"",
+      "translationAttemptedAt": "2026-12-21T15:23:24Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "El año redondo de Mbappé",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/21/ano-redondo-mbappe.html",
+      "publishedAt": "2026-12-21T09:24:49Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/21/17978392215907.jpg",
+      "titleEn": "Mbappé's outstanding year",
+      "translationAttemptedAt": "2026-12-21T15:23:24Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "David Sánchez, a Mourinho: \"No eres líder porque hay un equipo y un entrenador que lo están haciendo infinitamente mejor que tú\"",
+      "url": "https://www.marca.com/radio/2026/12/21/david-sanchez-mourinho-lider-hay-equipo-entrenador-estan-haciendo-infinitamente-mejor.html",
+      "publishedAt": "2026-12-21T08:51:38Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/21/17978430953631.jpg",
+      "titleEn": "David Sánchez to Mourinho: \"You're not a leader because there's a team and a coach who are doing infinitely better than you.\"",
+      "translationAttemptedAt": "2026-12-21T15:23:24Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Pablo Villa se rinde a Mbappé: \"Hemos llegado a un punto en el que esperamos el gol antes de que se produzca\"",
+      "url": "https://www.marca.com/radio/2026/12/21/pablo-villa-rinde-mbappe-hemos-llegado-punto-esperamos-gol-produzca.html",
+      "publishedAt": "2026-12-21T07:47:12Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/21/17978392215907.jpg",
+      "titleEn": "Pablo Villa bows to Mbappé: \"We've reached a point where we expect the goal before it happens\"",
+      "translationAttemptedAt": "2026-12-21T15:23:24Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Las teorías de la conspiración mundial de un ex del Madrid: cinco ideas y el \"mito de Cristiano\"",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/21/teorias-conspiracion-mundial-ex-madrid-cinco-ideas-mito-cristiano.html",
+      "publishedAt": "2026-12-21T07:42:54Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/21/17978389629807.jpg",
+      "titleEn": "The global conspiracy theories of a former Real Madrid player: Five ideas and the \"Cristiano myth\"",
+      "translationAttemptedAt": "2026-12-21T15:23:24Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Valdano revisa el nuevo \"estatus\" de Vinicus en el Madrid y la dificultad de Mourinho para legislarlo",
       "url": "https://www.marca.com/futbol/real-madrid/2026/12/21/valdano-revisa-nuevo-estatus-vinicus-madrid-dificultad-mourinho-legislarlo.html",
       "publishedAt": "2026-12-21T05:10:13Z",
@@ -101,98 +189,10 @@
       "translationAttemptedAt": "2026-12-21T06:03:14Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Más resultado que partido",
-      "url": "https://www.marca.com/futbol/real-madrid/opinion/2026/12/21/resultado-partido.html",
-      "publishedAt": "2026-12-21T05:08:06Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/21/17978296766798.jpg",
-      "titleEn": "More about the result than the game",
-      "translationAttemptedAt": "2026-12-21T06:03:14Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "El Madrid hizo lo que tenía que hacer",
-      "url": "https://www.marca.com/futbol/real-madrid/opinion/2026/12/20/madrid-hizo-tenia.html",
-      "publishedAt": "2026-12-20T22:30:21Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/20/17978058195223.jpg",
-      "titleEn": "Madrid did what it had to do",
-      "translationAttemptedAt": "2026-12-21T00:24:48Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Mou: \"Hubo mano negra en las derrotas ante Betis y Atleti\"",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/20/mou-hubo-mano-negra-derrotas-betis-atleti.html",
-      "publishedAt": "2026-12-20T22:30:07Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/20/17978057922811.jpg",
-      "titleEn": "Mourinho: \"There was foul play in the defeats against Betis and Atlético\"",
-      "translationAttemptedAt": "2026-12-21T00:24:48Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "La involución del doble pivote",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/20/involucion-doble-pivote.html",
-      "publishedAt": "2026-12-20T21:59:17Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/20/17978039482299.jpg",
-      "titleEn": "The involution of the double pivot",
-      "translationAttemptedAt": "2026-12-21T00:24:48Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "El desplante de Vinicius a Chendo",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/20/desplante-vinicius-chendo.html",
-      "publishedAt": "2026-12-20T21:41:50Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/20/17978029081283.jpg",
-      "titleEn": "Vinícius' snub to Chendo",
-      "translationAttemptedAt": "2026-12-21T00:24:48Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Uno a uno del Real Madrid contra el Deportivo: valoración y comentarios",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/20/real-madrid-deportivo-valoracion-comentarios.html",
-      "publishedAt": "2026-12-20T19:01:28Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/20/17977932767622.jpg",
-      "titleEn": "Real Madrid vs. Deportivo: Player ratings and comments",
-      "translationAttemptedAt": "2026-12-20T21:11:10Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "A qué hora es el Deportivo - Real Madrid: horario, dónde ver hoy en TV y canal del partido de LaLiga EA Sports",
-      "url": "https://www.marca.com/futbol/primera-division/2026/12/20/que-hora-deportivo-real-madrid-horario-donde-ver-hoy-tv-canal-partido-laliga-ea-sports.html",
-      "publishedAt": "2026-12-20T18:19:00Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/20/17977606180128.png",
-      "titleEn": "What time is Deportivo - Real Madrid: kick-off time, where to watch today on TV and which channel is showing the LaLiga EA Sports match",
-      "translationAttemptedAt": "2026-12-20T21:11:10Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "El Castilla aumenta las pesadillas antes de Navidad del Huesca",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/20/castilla-aumenta-pesadillas-navidad-huesca.html",
-      "publishedAt": "2026-12-20T17:14:31Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/20/17977868676979.jpg",
-      "titleEn": "Castilla makes Huesca's pre-Christmas nightmares worse",
-      "translationAttemptedAt": "2026-12-20T17:46:18Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-21T06:03:13Z",
-  "newsUpdatedAt": "2026-12-21T06:03:13Z",
-  "updatedAt": "2026-12-21T06:03:13Z"
+  "matchUpdatedAt": "2026-12-21T15:23:23Z",
+  "newsUpdatedAt": "2026-12-21T15:23:23Z",
+  "updatedAt": "2026-12-21T15:23:23Z"
 }
