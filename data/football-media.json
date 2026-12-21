@@ -92,6 +92,28 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Cucurella sorprende a Trent con el nombre del famoso con el que le gustaría cenar esta Navidad: \"Voy a hablar con él de negocios\"",
+      "url": "https://www.marca.com/tiramillas/sociedad/2026/12/21/cucurella-sorprende-trent-nombre-famoso-le-gustaria-cenar-navidad-hablar-negocios.html",
+      "publishedAt": "2026-12-21T19:56:51Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/21/17978830012492.jpg",
+      "titleEn": "Cucurella surprises Trent with the name of the famous person he would like to have dinner with this Christmas: \"I'm going to talk to him about business.\"",
+      "translationAttemptedAt": "2026-12-21T22:42:06Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Negocios con Kardashian y devoción por Doncic: el divertido reto navideño del Madrid",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/21/negocios-kardashian-devocion-doncic-divertido-reto-navideno-madrid.html",
+      "publishedAt": "2026-12-21T16:04:10Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/21/17978690412434.jpg",
+      "titleEn": "Business with Kardashian and devotion to Doncic: Real Madrid's fun Christmas challenge",
+      "translationAttemptedAt": "2026-12-21T22:42:06Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Un Madrid de muro y martillo",
       "url": "https://www.marca.com/futbol/real-madrid/2026/12/21/madrid-muro-martillo.html",
       "publishedAt": "2026-12-21T14:36:36Z",
@@ -167,32 +189,10 @@
       "translationAttemptedAt": "2026-12-21T15:23:24Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Las teorías de la conspiración mundial de un ex del Madrid: cinco ideas y el \"mito de Cristiano\"",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/21/teorias-conspiracion-mundial-ex-madrid-cinco-ideas-mito-cristiano.html",
-      "publishedAt": "2026-12-21T07:42:54Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/21/17978389629807.jpg",
-      "titleEn": "The global conspiracy theories of a former Real Madrid player: Five ideas and the \"Cristiano myth\"",
-      "translationAttemptedAt": "2026-12-21T15:23:24Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Valdano revisa el nuevo \"estatus\" de Vinicus en el Madrid y la dificultad de Mourinho para legislarlo",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/21/valdano-revisa-nuevo-estatus-vinicus-madrid-dificultad-mourinho-legislarlo.html",
-      "publishedAt": "2026-12-21T05:10:13Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/21/17978298059434.jpg",
-      "titleEn": "Valdano reviews Vinícius' new \"status\" at Madrid and Mourinho's difficulty in managing him",
-      "translationAttemptedAt": "2026-12-21T06:03:14Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-21T15:23:23Z",
-  "newsUpdatedAt": "2026-12-21T15:23:23Z",
-  "updatedAt": "2026-12-21T15:23:23Z"
+  "matchUpdatedAt": "2026-12-21T22:42:05Z",
+  "newsUpdatedAt": "2026-12-21T22:42:05Z",
+  "updatedAt": "2026-12-21T22:42:05Z"
 }
