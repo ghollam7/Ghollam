@@ -92,6 +92,17 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "El peaje de la juventud que Endrick no quiere pagar",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/22/peaje-juventud-endrick-quiere-pagar.html",
+      "publishedAt": "2026-12-21T23:23:28Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/22/17978954093746.jpg",
+      "titleEn": "The price of youth that Endrick doesn't want to pay",
+      "translationAttemptedAt": "2026-12-22T03:33:01Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Cucurella sorprende a Trent con el nombre del famoso con el que le gustaría cenar esta Navidad: \"Voy a hablar con él de negocios\"",
       "url": "https://www.marca.com/tiramillas/sociedad/2026/12/21/cucurella-sorprende-trent-nombre-famoso-le-gustaria-cenar-navidad-hablar-negocios.html",
       "publishedAt": "2026-12-21T19:56:51Z",
@@ -178,21 +189,10 @@
       "translationAttemptedAt": "2026-12-21T15:23:24Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Pablo Villa se rinde a Mbappé: \"Hemos llegado a un punto en el que esperamos el gol antes de que se produzca\"",
-      "url": "https://www.marca.com/radio/2026/12/21/pablo-villa-rinde-mbappe-hemos-llegado-punto-esperamos-gol-produzca.html",
-      "publishedAt": "2026-12-21T07:47:12Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/21/17978392215907.jpg",
-      "titleEn": "Pablo Villa bows to Mbappé: \"We've reached a point where we expect the goal before it happens\"",
-      "translationAttemptedAt": "2026-12-21T15:23:24Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-21T22:42:05Z",
-  "newsUpdatedAt": "2026-12-21T22:42:05Z",
-  "updatedAt": "2026-12-21T22:42:05Z"
+  "matchUpdatedAt": "2026-12-22T03:33:00Z",
+  "newsUpdatedAt": "2026-12-22T03:33:00Z",
+  "updatedAt": "2026-12-22T03:33:00Z"
 }
