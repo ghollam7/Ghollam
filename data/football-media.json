@@ -92,6 +92,39 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Consejos para Vinicius",
+      "url": "https://www.marca.com/futbol/real-madrid/opinion/2026/12/22/consejos-vinicius.html",
+      "publishedAt": "2026-12-22T05:44:08Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/22/17979182348699.jpg",
+      "titleEn": "Tips for Vinicius",
+      "translationAttemptedAt": "2026-12-22T10:49:20Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Endrick, Mourinho y la ventana de enero",
+      "url": "https://www.marca.com/futbol/real-madrid/opinion/2026/12/22/endrick-mourinho-ventana-enero.html",
+      "publishedAt": "2026-12-22T05:42:50Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/22/17979181616036.jpg",
+      "titleEn": "Endrick, Mourinho, and the January transfer window",
+      "translationAttemptedAt": "2026-12-22T10:49:20Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "La advertencia de Mario Suárez que Yan Diomande no debería pasar por alta",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/22/advertencia-mario-suarez-yan-diomande-deberia-pasar-alta.html",
+      "publishedAt": "2026-12-22T05:29:41Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/22/17979173771968.jpg",
+      "titleEn": "Mario Suárez's warning that Yan Diomande shouldn't ignore",
+      "translationAttemptedAt": "2026-12-22T10:49:20Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "El peaje de la juventud que Endrick no quiere pagar",
       "url": "https://www.marca.com/futbol/real-madrid/2026/12/22/peaje-juventud-endrick-quiere-pagar.html",
       "publishedAt": "2026-12-21T23:23:28Z",
@@ -156,43 +189,10 @@
       "translationAttemptedAt": "2026-12-21T15:23:24Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Vini se marcha a Brasil huyendo de la polémica: \"Una semana en paz\"",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/21/vini-marcha-brasil-huyendo-polemica-semana-paz.html",
-      "publishedAt": "2026-12-21T09:36:28Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/21/17978457816843.jpg",
-      "titleEn": "Vini leaves for Brazil to escape the controversy: \"A week of peace\"",
-      "translationAttemptedAt": "2026-12-21T15:23:24Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "El año redondo de Mbappé",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/21/ano-redondo-mbappe.html",
-      "publishedAt": "2026-12-21T09:24:49Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/21/17978392215907.jpg",
-      "titleEn": "Mbappé's outstanding year",
-      "translationAttemptedAt": "2026-12-21T15:23:24Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "David Sánchez, a Mourinho: \"No eres líder porque hay un equipo y un entrenador que lo están haciendo infinitamente mejor que tú\"",
-      "url": "https://www.marca.com/radio/2026/12/21/david-sanchez-mourinho-lider-hay-equipo-entrenador-estan-haciendo-infinitamente-mejor.html",
-      "publishedAt": "2026-12-21T08:51:38Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/21/17978430953631.jpg",
-      "titleEn": "David Sánchez to Mourinho: \"You're not a leader because there's a team and a coach who are doing infinitely better than you.\"",
-      "translationAttemptedAt": "2026-12-21T15:23:24Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-22T03:33:00Z",
-  "newsUpdatedAt": "2026-12-22T03:33:00Z",
-  "updatedAt": "2026-12-22T03:33:00Z"
+  "matchUpdatedAt": "2026-12-22T10:49:19Z",
+  "newsUpdatedAt": "2026-12-22T10:49:19Z",
+  "updatedAt": "2026-12-22T10:49:19Z"
 }
