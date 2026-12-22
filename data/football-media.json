@@ -92,6 +92,17 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Vinicius: \"Paso por un momento difícil\"",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/22/vinicius-paso-momento-dificil.html",
+      "publishedAt": "2026-12-22T18:57:58Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/22/17979658715016.jpg",
+      "titleEn": "Vinicius: \"I'm going through a difficult time\"",
+      "translationAttemptedAt": "2026-12-22T22:48:06Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Junts per Barcelona pide una pantalla gigante en Gràcia para ver el Europa-Real Madrid: \"Es histórico y excepcional\"",
       "url": "https://www.marca.com/futbol/copa-rey/2026/12/22/junts-per-barcelona-pide-pantalla-gigante-gracia-ver-europa-real-madrid-historico-excepcional.html",
       "publishedAt": "2026-12-22T17:09:10Z",
@@ -178,21 +189,10 @@
       "translationAttemptedAt": "2026-12-22T17:51:35Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Alegría tinerfeña con el segundo premio de la Lotería de Navidad: \"Me iré a ver el Bernabéu, soy del Madrid desde que la tele era en blanco y negro\"",
-      "url": "https://www.marca.com/loteria/loteria-navidad/2026/12/22/alegria-tinerfena-segundo-premio-loteria-navidad-me-ire-ver-bernabeu-madrid-tele-blanco-negro.html",
-      "publishedAt": "2026-12-22T12:01:55Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/22/17979409041324.jpg",
-      "titleEn": "Tenerife joy with the second prize in the Christmas Lottery: \"I'm going to go and see the Bernabéu. I've been a Madrid fan since the days of black-and-white TV.\"",
-      "translationAttemptedAt": "2026-12-22T17:51:35Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-22T17:51:34Z",
-  "newsUpdatedAt": "2026-12-22T17:51:34Z",
-  "updatedAt": "2026-12-22T17:51:34Z"
+  "matchUpdatedAt": "2026-12-22T22:48:06Z",
+  "newsUpdatedAt": "2026-12-22T22:48:06Z",
+  "updatedAt": "2026-12-22T22:48:06Z"
 }
