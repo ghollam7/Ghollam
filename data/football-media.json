@@ -92,6 +92,17 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Los guardaespaldas de Mourinho",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/24/guardaespaldas-mourinho.html",
+      "publishedAt": "2026-12-24T18:49:35Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/24/17981381638259.jpg",
+      "titleEn": "The bodyguards",
+      "translationAttemptedAt": "2026-12-24T21:38:06Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Así ve 2027 el superordenador: un histórico rozando el descenso y... ¿un Clásico en la final de la Champions?",
       "url": "https://www.marca.com/futbol/2026/12/24/asi-ve-2027-superordenador-historico-rozando-descenso-clasico-final-champions.html",
       "publishedAt": "2026-12-24T15:37:46Z",
@@ -178,21 +189,10 @@
       "translationAttemptedAt": "2026-12-23T17:17:37Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "El Real Madrid blinda a sus 'gemelos de oro' de Valdebebas",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/23/real-madrid-blinda-gemelos-oro-valdebebas.html",
-      "publishedAt": "2026-12-23T14:26:07Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/23/17980359596076.jpg",
-      "titleEn": "Real Madrid shields its 'golden twins' at Valdebebas",
-      "translationAttemptedAt": "2026-12-23T17:17:37Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-24T16:43:34Z",
-  "newsUpdatedAt": "2026-12-24T16:43:34Z",
-  "updatedAt": "2026-12-24T16:43:34Z"
+  "matchUpdatedAt": "2026-12-24T21:38:05Z",
+  "newsUpdatedAt": "2026-12-24T21:38:05Z",
+  "updatedAt": "2026-12-24T21:38:05Z"
 }
