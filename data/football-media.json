@@ -92,6 +92,28 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "En Alemania ponen fecha al fichaje de Olise por el Real Madrid",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/24/alemania-ponen-fecha-fichaje-olise-real-madrid.html",
+      "publishedAt": "2026-12-24T07:38:22Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/24/17980978990973.jpg",
+      "titleEn": "",
+      "translationAttemptedAt": "2026-12-24T09:24:56Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "LaLiga es el problema; la Champions, la solución",
+      "url": "https://www.marca.com/futbol/real-madrid/opinion/2026/12/24/laliga-problema-champions-solucion.html",
+      "publishedAt": "2026-12-24T06:01:05Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/24/17980920534061.jpg",
+      "titleEn": "",
+      "translationAttemptedAt": "2026-12-24T09:24:56Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Y Yan Diomande no falló a Mourinho",
       "url": "https://www.marca.com/futbol/real-madrid/2026/12/23/yan-diomande-fallo-mourinho.html",
       "publishedAt": "2026-12-23T21:57:35Z",
@@ -167,32 +189,10 @@
       "translationAttemptedAt": "2026-12-23T17:17:37Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "El aviso sobre el papel de Vinicius en el Real Madrid: \"No puede ser considerado por Mourinho un futbolista de rotación\"",
-      "url": "https://www.marca.com/radio/2026/12/23/aviso-sobre-papel-vinicius-real-madrid-considerado-mourinho-futbolista-rotacion.html",
-      "publishedAt": "2026-12-23T09:27:44Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/01/09/17679485054890.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-23T10:00:22Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Roberto Gómez señala al Bernabéu por lo que está viviendo Vinicius: \"Es una cosa que parece impresentable\"",
-      "url": "https://www.marca.com/radio/2026/12/23/roberto-gomez-senala-bernabeu-viviendo-vinicius-cosa-parece-impresentable.html",
-      "publishedAt": "2026-12-23T08:57:27Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/10/17968823148168.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-23T10:00:22Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-24T02:39:09Z",
-  "newsUpdatedAt": "2026-12-24T02:39:09Z",
-  "updatedAt": "2026-12-24T02:39:09Z"
+  "matchUpdatedAt": "2026-12-24T09:24:55Z",
+  "newsUpdatedAt": "2026-12-24T09:24:55Z",
+  "updatedAt": "2026-12-24T09:24:55Z"
 }
