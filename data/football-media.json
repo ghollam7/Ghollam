@@ -92,6 +92,28 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Así ve 2027 el superordenador: un histórico rozando el descenso y... ¿un Clásico en la final de la Champions?",
+      "url": "https://www.marca.com/futbol/2026/12/24/asi-ve-2027-superordenador-historico-rozando-descenso-clasico-final-champions.html",
+      "publishedAt": "2026-12-24T15:37:46Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/24/17981266510027.jpg",
+      "titleEn": "This is how the supercomputer sees 2027: a historic team on the verge of relegation and... an El Clásico in the Champions League final?",
+      "translationAttemptedAt": "2026-12-24T16:43:35Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Matteo Moretto: \"La Fiorentina contactará con el Real Madrid para aclarar la situación de Mastantuono\"",
+      "url": "https://www.marca.com/radio/2026/12/24/matteo-moretto-fiorentina-contactara-real-madrid-aclarar-situacion-mastantuono.html",
+      "publishedAt": "2026-12-24T09:51:19Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/24/17981058778687.jpg",
+      "titleEn": "Matteo Moretto: \"Fiorentina will contact Real Madrid to clarify Mastantuono's situation\"",
+      "translationAttemptedAt": "2026-12-24T16:43:35Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "En Alemania ponen fecha al fichaje de Olise por el Real Madrid",
       "url": "https://www.marca.com/futbol/real-madrid/2026/12/24/alemania-ponen-fecha-fichaje-olise-real-madrid.html",
       "publishedAt": "2026-12-24T07:38:22Z",
@@ -167,32 +189,10 @@
       "translationAttemptedAt": "2026-12-23T17:17:37Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Luis Enrique: \"Tengo una conexión especial con Mourinho, me gusta quienes no tienen miedo a decir las cosas\"",
-      "url": "https://www.marca.com/futbol/barcelona/2026/12/23/luis-enrique-conexion-especial-mourinho-me-gusta-quienes-miedo-decir-cosas.html",
-      "publishedAt": "2026-12-23T13:24:30Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/23/17980322649122.jpg",
-      "titleEn": "Luis Enrique: \"I have a special connection with Mourinho. I like people who aren't afraid to speak their mind.\"",
-      "translationAttemptedAt": "2026-12-23T17:17:37Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Mandas, el 'ángel' de la Lazio al que monitorizan Madrid y Atlético: \"Es el mejor portero de la Serie A\"",
-      "url": "https://www.marca.com/futbol/liga-italiana/2026/12/23/mandas-angel-lazio-monitorizan-madrid-atletico-mejor-portero-serie.html",
-      "publishedAt": "2026-12-23T11:45:26Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/23/17980263191560.jpg",
-      "titleEn": "Mandas, Lazio's 'angel' being watched by Real Madrid and Atlético Madrid: \"He's the best goalkeeper in Serie A\"",
-      "translationAttemptedAt": "2026-12-23T17:17:37Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-24T09:24:55Z",
-  "newsUpdatedAt": "2026-12-24T09:24:55Z",
-  "updatedAt": "2026-12-24T09:24:55Z"
+  "matchUpdatedAt": "2026-12-24T16:43:34Z",
+  "newsUpdatedAt": "2026-12-24T16:43:34Z",
+  "updatedAt": "2026-12-24T16:43:34Z"
 }
