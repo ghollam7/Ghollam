@@ -92,6 +92,17 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Hazard: “En mi mejor momento no tenía nada que envidiar a Cristiano Ronaldo”",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/25/hazard-mi-mejor-momento-tenia-envidiar-cristiano-ronaldo.html",
+      "publishedAt": "2026-12-25T12:51:47Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/02/06/17703657936542.jpg",
+      "titleEn": "Hazard: \"At my peak, I had nothing to envy Cristiano Ronaldo for\"",
+      "translationAttemptedAt": "2026-12-25T15:59:29Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Los guardaespaldas de Mourinho",
       "url": "https://www.marca.com/futbol/real-madrid/2026/12/24/guardaespaldas-mourinho.html",
       "publishedAt": "2026-12-24T18:49:35Z",
@@ -130,8 +141,8 @@
       "publishedAt": "2026-12-24T07:38:22Z",
       "source": "MARCA",
       "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/24/17980978990973.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-24T09:24:56Z",
+      "titleEn": "In Germany, they have set a date for Olise's signing with Real Madrid",
+      "translationAttemptedAt": "2026-12-25T15:59:29Z",
       "imageSource": "rss",
       "imageCheckedAt": null
     },
@@ -141,8 +152,8 @@
       "publishedAt": "2026-12-24T06:01:05Z",
       "source": "MARCA",
       "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/24/17980920534061.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-24T09:24:56Z",
+      "titleEn": "LaLiga is the problem; the Champions League is the solution",
+      "translationAttemptedAt": "2026-12-25T15:59:29Z",
       "imageSource": "rss",
       "imageCheckedAt": null
     },
@@ -178,21 +189,10 @@
       "translationAttemptedAt": "2026-12-23T22:03:08Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "El profe San Martín: “Vini va a volver porque es un portento; no así Julián, que sólo es un buen jugador”",
-      "url": "https://www.marca.com/radio/2026/12/23/profe-san-martin-vini-volver-portento-asi-julian-buen-jugador.html",
-      "publishedAt": "2026-12-23T14:55:02Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/10/17943218927289.png",
-      "titleEn": "Coach San Martín: \"Vini will come back because he's a prodigy; not so Julián, who's just a good player.\"",
-      "translationAttemptedAt": "2026-12-23T17:17:37Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-25T08:40:08Z",
-  "newsUpdatedAt": "2026-12-25T08:40:08Z",
-  "updatedAt": "2026-12-25T08:40:08Z"
+  "matchUpdatedAt": "2026-12-25T15:59:27Z",
+  "newsUpdatedAt": "2026-12-25T15:59:27Z",
+  "updatedAt": "2026-12-25T15:59:27Z"
 }
