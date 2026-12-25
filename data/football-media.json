@@ -92,6 +92,17 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "El otro Bernardo Silva: no es un problema de batería",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/25/bernardo-silva-problema-bateria.html",
+      "publishedAt": "2026-12-25T17:05:13Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/25/17982183094813.jpg",
+      "titleEn": "The other Bernardo Silva: It's not a battery problem",
+      "translationAttemptedAt": "2026-12-25T21:15:27Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Hazard: “En mi mejor momento no tenía nada que envidiar a Cristiano Ronaldo”",
       "url": "https://www.marca.com/futbol/real-madrid/2026/12/25/hazard-mi-mejor-momento-tenia-envidiar-cristiano-ronaldo.html",
       "publishedAt": "2026-12-25T12:51:47Z",
@@ -178,21 +189,10 @@
       "translationAttemptedAt": "2026-12-23T22:03:08Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Del Bosque saca pecho por la 2ª estrella: \"Es muy bueno para España\"",
-      "url": "https://www.marca.com/radio/2026/12/23/bosque-saca-pecho-2-estrella-bueno-espana.html",
-      "publishedAt": "2026-12-23T17:19:10Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/23/17980463467619.jpg",
-      "titleEn": "Del Bosque proudly talks about the 2nd star: \"It's very good for Spain\"",
-      "translationAttemptedAt": "2026-12-23T22:03:08Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-25T15:59:27Z",
-  "newsUpdatedAt": "2026-12-25T15:59:27Z",
-  "updatedAt": "2026-12-25T15:59:27Z"
+  "matchUpdatedAt": "2026-12-25T21:15:26Z",
+  "newsUpdatedAt": "2026-12-25T21:15:26Z",
+  "updatedAt": "2026-12-25T21:15:26Z"
 }
