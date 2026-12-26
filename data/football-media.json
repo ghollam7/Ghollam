@@ -92,6 +92,28 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Lula: \"Veremos si Vinicius es un crack de verdad\"",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/26/lula-veremos-vinicius-crack-verdad.html",
+      "publishedAt": "2026-12-26T17:57:37Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/26/17983078467068.jpg",
+      "titleEn": "",
+      "translationAttemptedAt": "2026-12-26T19:03:08Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Raúl Asencio se suma a la inauguración del Palco Sensorial del Estadio de Gran Canaria",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/26/raul-asencio-suma-inauguracion-palco-sensorial-estadio-gran-canaria.html",
+      "publishedAt": "2026-12-26T16:47:21Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/26/17983036319905.jpg",
+      "titleEn": "",
+      "translationAttemptedAt": "2026-12-26T19:03:08Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Dumfries: \"Juego menos de lo que me gustaría\"",
       "url": "https://www.marca.com/futbol/real-madrid/2026/12/26/dumfries-juego-me-gustaria.html",
       "publishedAt": "2026-12-26T13:30:57Z",
@@ -167,32 +189,10 @@
       "translationAttemptedAt": "2026-12-24T16:43:35Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "En Alemania ponen fecha al fichaje de Olise por el Real Madrid",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/24/alemania-ponen-fecha-fichaje-olise-real-madrid.html",
-      "publishedAt": "2026-12-24T07:38:22Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/24/17980978990973.jpg",
-      "titleEn": "In Germany, they have set a date for Olise's signing with Real Madrid",
-      "translationAttemptedAt": "2026-12-25T15:59:29Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "LaLiga es el problema; la Champions, la solución",
-      "url": "https://www.marca.com/futbol/real-madrid/opinion/2026/12/24/laliga-problema-champions-solucion.html",
-      "publishedAt": "2026-12-24T06:01:05Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/24/17980920534061.jpg",
-      "titleEn": "LaLiga is the problem; the Champions League is the solution",
-      "translationAttemptedAt": "2026-12-25T15:59:29Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-26T14:28:28Z",
-  "newsUpdatedAt": "2026-12-26T14:28:28Z",
-  "updatedAt": "2026-12-26T14:28:28Z"
+  "matchUpdatedAt": "2026-12-26T19:03:06Z",
+  "newsUpdatedAt": "2026-12-26T19:03:06Z",
+  "updatedAt": "2026-12-26T19:03:06Z"
 }
