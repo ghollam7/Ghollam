@@ -92,6 +92,17 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "El Real Madrid no apostó por él y el Pucela encuentra por fin a su 'killer'",
+      "url": "https://www.marca.com/futbol/valladolid/2026/12/26/real-madrid-aposto-pucela-encuentra-killer.html",
+      "publishedAt": "2026-12-26T05:58:42Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/26/17982647170969.jpg",
+      "titleEn": "Real Madrid didn't back him, and Real Valladolid has finally found its 'killer'",
+      "translationAttemptedAt": "2026-12-26T07:45:01Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "El otro Bernardo Silva: no es un problema de batería",
       "url": "https://www.marca.com/futbol/real-madrid/2026/12/25/bernardo-silva-problema-bateria.html",
       "publishedAt": "2026-12-25T17:05:13Z",
@@ -178,21 +189,10 @@
       "translationAttemptedAt": "2026-12-23T22:03:08Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "La 'crisis de los cruzados' golpea a LaLiga",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/23/crisis-cruzados-golpea-laliga.html",
-      "publishedAt": "2026-12-23T19:51:29Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/23/17980554840556.jpg",
-      "titleEn": "The 'Crusaders Crisis' hits LaLiga",
-      "translationAttemptedAt": "2026-12-23T22:03:08Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-26T01:29:01Z",
-  "newsUpdatedAt": "2026-12-26T01:29:01Z",
-  "updatedAt": "2026-12-26T01:29:01Z"
+  "matchUpdatedAt": "2026-12-26T07:45:00Z",
+  "newsUpdatedAt": "2026-12-26T07:45:00Z",
+  "updatedAt": "2026-12-26T07:45:00Z"
 }
