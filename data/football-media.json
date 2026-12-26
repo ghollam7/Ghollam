@@ -92,6 +92,17 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Dumfries: \"Juego menos de lo que me gustaría\"",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/26/dumfries-juego-me-gustaria.html",
+      "publishedAt": "2026-12-26T13:30:57Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/26/17982918412960.jpg",
+      "titleEn": "Dumfries: \"I play less than I would like to\"",
+      "translationAttemptedAt": "2026-12-26T14:28:28Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "El Real Madrid no apostó por él y el Pucela encuentra por fin a su 'killer'",
       "url": "https://www.marca.com/futbol/valladolid/2026/12/26/real-madrid-aposto-pucela-encuentra-killer.html",
       "publishedAt": "2026-12-26T05:58:42Z",
@@ -178,21 +189,10 @@
       "translationAttemptedAt": "2026-12-25T15:59:29Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Y Yan Diomande no falló a Mourinho",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/23/yan-diomande-fallo-mourinho.html",
-      "publishedAt": "2026-12-23T21:57:35Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/23/17980630425899.jpg",
-      "titleEn": "And Yan Diomande didn't let Mourinho down",
-      "translationAttemptedAt": "2026-12-23T22:03:08Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-26T07:45:00Z",
-  "newsUpdatedAt": "2026-12-26T07:45:00Z",
-  "updatedAt": "2026-12-26T07:45:00Z"
+  "matchUpdatedAt": "2026-12-26T14:28:28Z",
+  "newsUpdatedAt": "2026-12-26T14:28:28Z",
+  "updatedAt": "2026-12-26T14:28:28Z"
 }
