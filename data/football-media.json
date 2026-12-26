@@ -92,6 +92,28 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Cucurella acaba con el baile",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/26/cucurella-acaba-baile.html",
+      "publishedAt": "2026-12-26T22:30:51Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/26/17983242466928.jpg",
+      "titleEn": "Cucurella ends the dance",
+      "translationAttemptedAt": "2026-12-26T22:47:42Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Asencio, con muletas, protagonista de la ceremonia de inauguración de LaLiga FC Futures",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/26/asencio-muletas-protagonista-ceremonia-inauguracion-laliga-fc-futures.html",
+      "publishedAt": "2026-12-26T20:18:30Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/26/17983163019884.jpg",
+      "titleEn": "Asencio, on crutches, star of the LaLiga FC Futures opening ceremony",
+      "translationAttemptedAt": "2026-12-26T22:47:42Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Lula: \"Veremos si Vinicius es un crack de verdad\"",
       "url": "https://www.marca.com/futbol/real-madrid/2026/12/26/lula-veremos-vinicius-crack-verdad.html",
       "publishedAt": "2026-12-26T17:57:37Z",
@@ -167,32 +189,10 @@
       "translationAttemptedAt": "2026-12-24T21:38:06Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Así ve 2027 el superordenador: un histórico rozando el descenso y... ¿un Clásico en la final de la Champions?",
-      "url": "https://www.marca.com/futbol/2026/12/24/asi-ve-2027-superordenador-historico-rozando-descenso-clasico-final-champions.html",
-      "publishedAt": "2026-12-24T15:37:46Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/24/17981266510027.jpg",
-      "titleEn": "This is how the supercomputer sees 2027: a historic team on the verge of relegation and... an El Clásico in the Champions League final?",
-      "translationAttemptedAt": "2026-12-24T16:43:35Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Matteo Moretto: \"La Fiorentina contactará con el Real Madrid para aclarar la situación de Mastantuono\"",
-      "url": "https://www.marca.com/radio/2026/12/24/matteo-moretto-fiorentina-contactara-real-madrid-aclarar-situacion-mastantuono.html",
-      "publishedAt": "2026-12-24T09:51:19Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/24/17981058778687.jpg",
-      "titleEn": "Matteo Moretto: \"Fiorentina will contact Real Madrid to clarify Mastantuono's situation\"",
-      "translationAttemptedAt": "2026-12-24T16:43:35Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-26T19:03:06Z",
-  "newsUpdatedAt": "2026-12-26T19:03:06Z",
-  "updatedAt": "2026-12-26T19:03:06Z"
+  "matchUpdatedAt": "2026-12-26T22:47:41Z",
+  "newsUpdatedAt": "2026-12-26T22:47:41Z",
+  "updatedAt": "2026-12-26T22:47:41Z"
 }
