@@ -92,6 +92,17 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Barcelona, Real Madrid, Atlético, Espanyol y PSG, clasificados; del derbi sevillano sólo puede pasar uno",
+      "url": "https://www.marca.com/futbol/2026/12/27/barcelona-real-madrid-atletico-espanyol-psg-clasificados-derbi-sevillano-pasar.html",
+      "publishedAt": "2026-12-27T20:30:36Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/27/17984034211700.jpg",
+      "titleEn": "Barcelona, Real Madrid, Atlético, Espanyol and PSG have qualified; only one team can advance from the Seville derby",
+      "translationAttemptedAt": "2026-12-27T20:52:37Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "El Madrid y Vinicius, renovación con consecuencias",
       "url": "https://www.marca.com/futbol/real-madrid/2026/12/27/madrid-vinicius-renovacion-consecuencias.html",
       "publishedAt": "2026-12-27T15:17:46Z",
@@ -178,21 +189,10 @@
       "translationAttemptedAt": "2026-12-26T22:47:42Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Lula: \"Veremos si Vinicius es un crack de verdad\"",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/26/lula-veremos-vinicius-crack-verdad.html",
-      "publishedAt": "2026-12-26T17:57:37Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/26/17983078467068.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-26T19:03:08Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-27T16:20:55Z",
-  "newsUpdatedAt": "2026-12-27T16:20:55Z",
-  "updatedAt": "2026-12-27T16:20:55Z"
+  "matchUpdatedAt": "2026-12-27T20:52:36Z",
+  "newsUpdatedAt": "2026-12-27T20:52:36Z",
+  "updatedAt": "2026-12-27T20:52:36Z"
 }
