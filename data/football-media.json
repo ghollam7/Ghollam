@@ -92,6 +92,50 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "El Madrid y Vinicius, renovación con consecuencias",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/27/madrid-vinicius-renovacion-consecuencias.html",
+      "publishedAt": "2026-12-27T15:17:46Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/27/17983846585191.jpg",
+      "titleEn": "",
+      "translationAttemptedAt": "2026-12-27T16:20:56Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "El Real Madrid apabulla en la primera jornada de LaLiga FC Futures",
+      "url": "https://www.marca.com/futbol/2026/12/27/real-madrid-apabulla-primera-jornada-laliga-fc-futures.html",
+      "publishedAt": "2026-12-27T14:03:29Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/27/17983802098978.jpg",
+      "titleEn": "",
+      "translationAttemptedAt": "2026-12-27T16:20:56Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "80 futbolistas de Primera serán libres el 1 de enero",
+      "url": "https://www.marca.com/futbol/primera-division/2026/12/27/80-futbolistas-primera-seran-libres-1-enero.html",
+      "publishedAt": "2026-12-27T12:00:17Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/27/17983728020456.jpg",
+      "titleEn": "",
+      "translationAttemptedAt": "2026-12-27T16:20:56Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Mou: más lejos del Barça, pero con un vestuario en paz",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/27/mou-lejos-barca-vestuario-paz.html",
+      "publishedAt": "2026-12-27T10:26:52Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/27/17983672040132.jpg",
+      "titleEn": "",
+      "translationAttemptedAt": "2026-12-27T16:20:56Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "El angustioso momento de Diomande en Costa de Marfil: agarrones, una camiseta rota y un intento de robo",
       "url": "https://www.marca.com/futbol/real-madrid/2026/12/27/angustioso-momento-diomande-costa-marfil-agarrones-camiseta-rota-intento-robo.html",
       "publishedAt": "2026-12-27T08:38:15Z",
@@ -145,54 +189,10 @@
       "translationAttemptedAt": "2026-12-26T19:03:08Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Raúl Asencio se suma a la inauguración del Palco Sensorial del Estadio de Gran Canaria",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/26/raul-asencio-suma-inauguracion-palco-sensorial-estadio-gran-canaria.html",
-      "publishedAt": "2026-12-26T16:47:21Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/26/17983036319905.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-26T19:03:08Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Dumfries: \"Juego menos de lo que me gustaría\"",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/26/dumfries-juego-me-gustaria.html",
-      "publishedAt": "2026-12-26T13:30:57Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/26/17982918412960.jpg",
-      "titleEn": "Dumfries: \"I play less than I would like to\"",
-      "translationAttemptedAt": "2026-12-26T14:28:28Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "El Real Madrid no apostó por él y el Pucela encuentra por fin a su 'killer'",
-      "url": "https://www.marca.com/futbol/valladolid/2026/12/26/real-madrid-aposto-pucela-encuentra-killer.html",
-      "publishedAt": "2026-12-26T05:58:42Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/26/17982647170969.jpg",
-      "titleEn": "Real Madrid didn't back him, and Real Valladolid has finally found its 'killer'",
-      "translationAttemptedAt": "2026-12-26T07:45:01Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "El otro Bernardo Silva: no es un problema de batería",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/25/bernardo-silva-problema-bateria.html",
-      "publishedAt": "2026-12-25T17:05:13Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/25/17982183094813.jpg",
-      "titleEn": "The other Bernardo Silva: It's not a battery problem",
-      "translationAttemptedAt": "2026-12-25T21:15:27Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-27T09:14:41Z",
-  "newsUpdatedAt": "2026-12-27T09:14:41Z",
-  "updatedAt": "2026-12-27T09:14:41Z"
+  "matchUpdatedAt": "2026-12-27T16:20:55Z",
+  "newsUpdatedAt": "2026-12-27T16:20:55Z",
+  "updatedAt": "2026-12-27T16:20:55Z"
 }
