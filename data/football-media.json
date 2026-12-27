@@ -92,6 +92,28 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "El angustioso momento de Diomande en Costa de Marfil: agarrones, una camiseta rota y un intento de robo",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/27/angustioso-momento-diomande-costa-marfil-agarrones-camiseta-rota-intento-robo.html",
+      "publishedAt": "2026-12-27T08:38:15Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/27/17983606865738.jpg",
+      "titleEn": "Diomande's distressing moment in Côte d'Ivoire: grabbing, a torn shirt, and an attempted robbery",
+      "translationAttemptedAt": "2026-12-27T09:14:42Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "'La gran mentira': la película de Florentino, Laghrari, Laporta y Negreira",
+      "url": "https://www.marca.com/futbol/real-madrid/opinion/2026/12/27/gran-mentira-pelicula-florentino-laghrari-laporta-negreira.html",
+      "publishedAt": "2026-12-27T06:00:27Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/27/17983512167760.jpg",
+      "titleEn": "'The Big Lie': The film about Florentino, Laghrari, Laporta and Negreira",
+      "translationAttemptedAt": "2026-12-27T09:14:42Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Cucurella acaba con el baile",
       "url": "https://www.marca.com/futbol/real-madrid/2026/12/26/cucurella-acaba-baile.html",
       "publishedAt": "2026-12-26T22:30:51Z",
@@ -167,32 +189,10 @@
       "translationAttemptedAt": "2026-12-25T21:15:27Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Hazard: “En mi mejor momento no tenía nada que envidiar a Cristiano Ronaldo”",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/25/hazard-mi-mejor-momento-tenia-envidiar-cristiano-ronaldo.html",
-      "publishedAt": "2026-12-25T12:51:47Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/02/06/17703657936542.jpg",
-      "titleEn": "Hazard: \"At my peak, I had nothing to envy Cristiano Ronaldo for\"",
-      "translationAttemptedAt": "2026-12-25T15:59:29Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Los guardaespaldas de Mourinho",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/24/guardaespaldas-mourinho.html",
-      "publishedAt": "2026-12-24T18:49:35Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/24/17981381638259.jpg",
-      "titleEn": "The bodyguards",
-      "translationAttemptedAt": "2026-12-24T21:38:06Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-27T02:18:19Z",
-  "newsUpdatedAt": "2026-12-27T02:18:19Z",
-  "updatedAt": "2026-12-27T02:18:19Z"
+  "matchUpdatedAt": "2026-12-27T09:14:41Z",
+  "newsUpdatedAt": "2026-12-27T09:14:41Z",
+  "updatedAt": "2026-12-27T09:14:41Z"
 }
