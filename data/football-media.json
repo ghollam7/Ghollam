@@ -92,6 +92,17 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "¡Vaya par de gemelos!",
+      "url": "https://www.marca.com/futbol/2026/12/28/vaya-par-gemelos.html",
+      "publishedAt": "2026-12-27T23:02:43Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/28/17984125574449.jpg",
+      "titleEn": "What a pair of twins!",
+      "translationAttemptedAt": "2026-12-28T00:40:51Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Barcelona, Real Madrid, Atlético, Espanyol y PSG, clasificados; del derbi sevillano sólo puede pasar uno",
       "url": "https://www.marca.com/futbol/2026/12/27/barcelona-real-madrid-atletico-espanyol-psg-clasificados-derbi-sevillano-pasar.html",
       "publishedAt": "2026-12-27T20:30:36Z",
@@ -178,21 +189,10 @@
       "translationAttemptedAt": "2026-12-26T22:47:42Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Asencio, con muletas, protagonista de la ceremonia de inauguración de LaLiga FC Futures",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/26/asencio-muletas-protagonista-ceremonia-inauguracion-laliga-fc-futures.html",
-      "publishedAt": "2026-12-26T20:18:30Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/26/17983163019884.jpg",
-      "titleEn": "Asencio, on crutches, star of the LaLiga FC Futures opening ceremony",
-      "translationAttemptedAt": "2026-12-26T22:47:42Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-27T20:52:36Z",
-  "newsUpdatedAt": "2026-12-27T20:52:36Z",
-  "updatedAt": "2026-12-27T20:52:36Z"
+  "matchUpdatedAt": "2026-12-28T00:40:50Z",
+  "newsUpdatedAt": "2026-12-28T00:40:50Z",
+  "updatedAt": "2026-12-28T00:40:50Z"
 }
