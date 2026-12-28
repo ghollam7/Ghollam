@@ -92,6 +92,28 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Rodrygo, otro 'problema' para Vinicius",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/28/rodrygo-problema-vinicius.html",
+      "publishedAt": "2026-12-28T04:59:18Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/28/17984339558297.jpg",
+      "titleEn": "Rodrygo, another 'problem' for Vinicius",
+      "translationAttemptedAt": "2026-12-28T07:27:27Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "El 'renascimento' de Óscar Aranda: \"Da rabia marcar un 'hat-trick' al Oporto y no ganar\"",
+      "url": "https://www.marca.com/futbol/liga-portuguesa/2026/12/28/renascimento-oscar-aranda-da-rabia-marcar-hat-trick-oporto-ganar.html",
+      "publishedAt": "2026-12-28T04:58:21Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/28/17984338967604.jpg",
+      "titleEn": "The 'renaissance' of Óscar Aranda: \"It's frustrating to score a hat-trick against Porto and not win\"",
+      "translationAttemptedAt": "2026-12-28T07:27:27Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "¡Vaya par de gemelos!",
       "url": "https://www.marca.com/futbol/2026/12/28/vaya-par-gemelos.html",
       "publishedAt": "2026-12-27T23:02:43Z",
@@ -167,32 +189,10 @@
       "translationAttemptedAt": "2026-12-27T09:14:42Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "'La gran mentira': la película de Florentino, Laghrari, Laporta y Negreira",
-      "url": "https://www.marca.com/futbol/real-madrid/opinion/2026/12/27/gran-mentira-pelicula-florentino-laghrari-laporta-negreira.html",
-      "publishedAt": "2026-12-27T06:00:27Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/27/17983512167760.jpg",
-      "titleEn": "'The Big Lie': The film about Florentino, Laghrari, Laporta and Negreira",
-      "translationAttemptedAt": "2026-12-27T09:14:42Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Cucurella acaba con el baile",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/26/cucurella-acaba-baile.html",
-      "publishedAt": "2026-12-26T22:30:51Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/26/17983242466928.jpg",
-      "titleEn": "Cucurella ends the dance",
-      "translationAttemptedAt": "2026-12-26T22:47:42Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-28T00:40:50Z",
-  "newsUpdatedAt": "2026-12-28T00:40:50Z",
-  "updatedAt": "2026-12-28T00:40:50Z"
+  "matchUpdatedAt": "2026-12-28T07:27:26Z",
+  "newsUpdatedAt": "2026-12-28T07:27:26Z",
+  "updatedAt": "2026-12-28T07:27:26Z"
 }
