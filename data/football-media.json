@@ -92,6 +92,39 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Recital de los gemelos Mateo para conducir al Madrid a semis y el PSG elimina al Barça",
+      "url": "https://www.marca.com/futbol/2026/12/28/recital-gemelos-mateo-conducir-madrid-semis-psg-elimina-barca.html",
+      "publishedAt": "2026-12-28T20:01:28Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/28/17984880881614.jpg",
+      "titleEn": "The Mateo twins put on a show to lead Madrid to the semis, and PSG knock Barça out",
+      "translationAttemptedAt": "2026-12-29T01:54:55Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Gonzalo se queda seco",
+      "url": "https://www.marca.com/futbol/premier-league/2026/12/28/gonzalo-queda-seco.html",
+      "publishedAt": "2026-12-28T19:15:56Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/28/17984853428986.jpg",
+      "titleEn": "Gonzalo stays dry",
+      "translationAttemptedAt": "2026-12-29T01:54:55Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Cristiano: \"Mi mujer me dice que me retire tras el gol 1.000, pero no lo sé, aún estoy en forma\"",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/28/cristiano-mi-mujer-me-dice-me-retire-gol-1-000-aun-forma.html",
+      "publishedAt": "2026-12-28T18:04:35Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/28/17984810653652.jpg",
+      "titleEn": "Cristiano: \"My wife tells me to retire after goal number 1,000, but I don't know. I'm still in shape.\"",
+      "translationAttemptedAt": "2026-12-29T01:54:55Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "El fútbol español (y el PSG) acaparan los Globe Soccer Awards de Dubái: De la Fuente, Lamine, Luis Enrique, Mbappé, Alexia...",
       "url": "https://www.marca.com/futbol/2026/12/28/futbol-espanol-psg-acaparan-globe-soccer-awards-dubai-fuente-lamine-luis-enrique-mbappe-alexia.html",
       "publishedAt": "2026-12-28T17:51:38Z",
@@ -156,43 +189,10 @@
       "translationAttemptedAt": "2026-12-28T18:05:11Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Nico Paz, Gila, Jacobo Ramón y Miguel Gutiérrez, en los 'Onces Ideales' de Serie A y Bundesliga",
-      "url": "https://www.marca.com/futbol/2026/12/28/nico-paz-gila-jacobo-ramon-miguel-gutierrez-onces-ideales-serie-bundesliga.html",
-      "publishedAt": "2026-12-28T11:01:05Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/28/17984556561337.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-28T18:05:11Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Mourinho cambia de idea con Thiago",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/28/mourinho-cambia-idea-thiago.html",
-      "publishedAt": "2026-12-28T10:55:06Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/28/17984552976377.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-28T18:05:11Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Thibaut Courtois: \"Espero seguir en el fútbol 4 ó 5 años más\"",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/28/thibaut-courtois-espero-seguir-futbol-4-5-anos.html",
-      "publishedAt": "2026-12-28T10:52:17Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/28/17984551229150.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-28T18:05:11Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-28T18:05:09Z",
-  "newsUpdatedAt": "2026-12-28T18:05:09Z",
-  "updatedAt": "2026-12-28T18:05:09Z"
+  "matchUpdatedAt": "2026-12-29T01:54:53Z",
+  "newsUpdatedAt": "2026-12-29T01:54:53Z",
+  "updatedAt": "2026-12-29T01:54:53Z"
 }
