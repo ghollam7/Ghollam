@@ -92,6 +92,28 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "El cuarto intento de Militao",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/29/cuarto-intento-militao.html",
+      "publishedAt": "2026-12-29T08:58:54Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/29/17985347224758.jpg",
+      "titleEn": "Militão's fourth attempt",
+      "translationAttemptedAt": "2026-12-29T09:11:33Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "El Valencia 'pesca' en la red de fichajes del Real Madrid",
+      "url": "https://www.marca.com/futbol/valencia/2026/12/29/valencia-pesca-red-fichajes-real-madrid.html",
+      "publishedAt": "2026-12-29T07:59:43Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/29/17985311788900.jpg",
+      "titleEn": "Valencia 'fishing' in Real Madrid's transfer net",
+      "translationAttemptedAt": "2026-12-29T09:11:33Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Recital de los gemelos Mateo para conducir al Madrid a semis y el PSG elimina al Barça",
       "url": "https://www.marca.com/futbol/2026/12/28/recital-gemelos-mateo-conducir-madrid-semis-psg-elimina-barca.html",
       "publishedAt": "2026-12-28T20:01:28Z",
@@ -167,32 +189,10 @@
       "translationAttemptedAt": "2026-12-28T18:05:11Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "El Betis elimina al Sevilla, el Espanyol golea al Barça y el Madrid termina líder de grupo",
-      "url": "https://www.marca.com/futbol/2026/12/28/betis-elimina-sevilla-espanyol-golea-barca-madrid-termina-lider-grupo.html",
-      "publishedAt": "2026-12-28T13:42:47Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/28/17984653676194.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-28T18:05:11Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Rüdiger y Güler se reencuentran con Khabib Nurmagomedov",
-      "url": "https://www.marca.com/combates-ufc/2026/12/28/ruediger-gueler-reencuentran-khabib-nurmagomedov.html",
-      "publishedAt": "2026-12-28T11:54:41Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/28/17984588717782.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-28T18:05:11Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-29T01:54:53Z",
-  "newsUpdatedAt": "2026-12-29T01:54:53Z",
-  "updatedAt": "2026-12-29T01:54:53Z"
+  "matchUpdatedAt": "2026-12-29T09:11:32Z",
+  "newsUpdatedAt": "2026-12-29T09:11:32Z",
+  "updatedAt": "2026-12-29T09:11:32Z"
 }
