@@ -92,6 +92,72 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "El plan navideño de Mou: diez días de paz para dos meses de vértigo",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/29/plan-navideno-mou-diez-dias-paz-dos-meses-vertigo.html",
+      "publishedAt": "2026-12-29T16:25:50Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/29/17985615416153.jpg",
+      "titleEn": "Mou's Christmas plan: ten days of peace for two months of chaos",
+      "translationAttemptedAt": "2026-12-29T17:18:22Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "La charla motivadora de Asencio a los infantiles de la Futures: \"A reventar al que se ponga por delante\"",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/29/charla-motivadora-asencio-infantiles-futures-reventar-ponga-delante.html",
+      "publishedAt": "2026-12-29T13:03:24Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/29/17985493998642.jpg",
+      "titleEn": "Asencio's motivational talk to the Futures kids: \"Go all out against whoever's in front of you\"",
+      "translationAttemptedAt": "2026-12-29T17:18:22Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "La carrera por el 'cupo extra' para la Champions 2026-27: en manos de Atlético, Villarreal, Real Sociedad y Celta",
+      "url": "https://www.marca.com/futbol/primera-division/2026/12/29/carrera-cupo-extra-champions-2026-27-manos-atletico-villarreal-real-sociedad-celta.html",
+      "publishedAt": "2026-12-29T12:50:54Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/29/17985486485665.jpg",
+      "titleEn": "The race for the 'extra spot' in the 2026–27 Champions League: in the hands of Atlético, Villarreal, Real Sociedad, and Celta",
+      "translationAttemptedAt": "2026-12-29T17:18:22Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Real Madrid-Betis, la final de LaLiga FC Futures: la décima o triplete",
+      "url": "https://www.marca.com/futbol/2026/12/29/real-madrid-betis-final-laliga-fc-futures-decima-triplete.html",
+      "publishedAt": "2026-12-29T12:22:44Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/29/17985469567382.jpg",
+      "titleEn": "Real Madrid–Betis, the LaLiga FC Futures final: the tenth or the treble",
+      "translationAttemptedAt": "2026-12-29T17:18:22Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "El madridista Pavlin marca el gol del torneo: calcó el gol de Zidane en Glasgow",
+      "url": "https://www.marca.com/futbol/2026/12/29/madridista-pavlin-marca-gol-torneo-calco-gol-zidane-glasgow.html",
+      "publishedAt": "2026-12-29T11:52:13Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/29/17985451288300.jpg",
+      "titleEn": "Real Madrid fan Pavlin scores the goal of the tournament: he recreated Zidane's goal in Glasgow",
+      "translationAttemptedAt": "2026-12-29T17:18:22Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "El Milan aprieta por Endrick, pero Mourinho cierra la puerta a su salida",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/29/milan-aprieta-endrick-mourinho-cierra-puerta-salida.html",
+      "publishedAt": "2026-12-29T10:29:53Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/29/17985401864778.jpg",
+      "titleEn": "Milan is pushing for Endrick, but Mourinho is shutting the door on his departure",
+      "translationAttemptedAt": "2026-12-29T17:18:22Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "El cuarto intento de Militao",
       "url": "https://www.marca.com/futbol/real-madrid/2026/12/29/cuarto-intento-militao.html",
       "publishedAt": "2026-12-29T08:58:54Z",
@@ -123,76 +189,10 @@
       "translationAttemptedAt": "2026-12-29T01:54:55Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Gonzalo se queda seco",
-      "url": "https://www.marca.com/futbol/premier-league/2026/12/28/gonzalo-queda-seco.html",
-      "publishedAt": "2026-12-28T19:15:56Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/28/17984853428986.jpg",
-      "titleEn": "Gonzalo stays dry",
-      "translationAttemptedAt": "2026-12-29T01:54:55Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Cristiano: \"Mi mujer me dice que me retire tras el gol 1.000, pero no lo sé, aún estoy en forma\"",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/28/cristiano-mi-mujer-me-dice-me-retire-gol-1-000-aun-forma.html",
-      "publishedAt": "2026-12-28T18:04:35Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/28/17984810653652.jpg",
-      "titleEn": "Cristiano: \"My wife tells me to retire after goal number 1,000, but I don't know. I'm still in shape.\"",
-      "translationAttemptedAt": "2026-12-29T01:54:55Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "El fútbol español (y el PSG) acaparan los Globe Soccer Awards de Dubái: De la Fuente, Lamine, Luis Enrique, Mbappé, Alexia...",
-      "url": "https://www.marca.com/futbol/2026/12/28/futbol-espanol-psg-acaparan-globe-soccer-awards-dubai-fuente-lamine-luis-enrique-mbappe-alexia.html",
-      "publishedAt": "2026-12-28T17:51:38Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/28/17984802868210.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-28T18:05:11Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "El encuentro de Cristiano y Mbappé: \"Kylian ganará el Balón de Oro fácilmente\"",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/28/encuentro-cristiano-mbappe-kylian-ganara-balon-oro-facilmente.html",
-      "publishedAt": "2026-12-28T16:16:55Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/28/17984746064948.png",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-28T18:05:11Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "LaLiga distingue en Dubái a Lamine y Flick... pero no se olvida del Real Madrid",
-      "url": "https://www.marca.com/futbol/2026/12/28/laliga-distingue-dubai-lamine-flick-olvida-real-madrid.html",
-      "publishedAt": "2026-12-28T15:56:37Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/28/17984733852295.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-28T18:05:11Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "El Nápoles, pendiente de Mastantuono",
-      "url": "https://www.marca.com/futbol/liga-italiana/2026/12/28/napoles-pendiente-mastantuono.html",
-      "publishedAt": "2026-12-28T14:27:15Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/28/17984680283604.jpg",
-      "titleEn": "",
-      "translationAttemptedAt": "2026-12-28T18:05:11Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-29T09:11:32Z",
-  "newsUpdatedAt": "2026-12-29T09:11:32Z",
-  "updatedAt": "2026-12-29T09:11:32Z"
+  "matchUpdatedAt": "2026-12-29T17:18:21Z",
+  "newsUpdatedAt": "2026-12-29T17:18:21Z",
+  "updatedAt": "2026-12-29T17:18:21Z"
 }
