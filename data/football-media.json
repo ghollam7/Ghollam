@@ -92,6 +92,17 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Konaté, un fichaje redondo",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/30/konate-fichaje-redondo.html",
+      "publishedAt": "2026-12-30T19:04:51Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/30/17986574839317.jpg",
+      "titleEn": "Konaté, a perfect signing",
+      "translationAttemptedAt": "2026-12-30T23:55:11Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Thiago Pitarch: \"Mi salida era lo mejor para las dos partes\"",
       "url": "https://www.marca.com/futbol/racing-santander/2026/12/30/thiago-pitarch-mi-salida-mejor-dos-partes.html",
       "publishedAt": "2026-12-30T13:25:52Z",
@@ -178,21 +189,10 @@
       "translationAttemptedAt": "2026-12-29T17:18:22Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Real Madrid-Betis, la final de LaLiga FC Futures: la décima o triplete",
-      "url": "https://www.marca.com/futbol/2026/12/29/real-madrid-betis-final-laliga-fc-futures-decima-triplete.html",
-      "publishedAt": "2026-12-29T12:22:44Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/29/17985469567382.jpg",
-      "titleEn": "Real Madrid–Betis, the LaLiga FC Futures final: the tenth or the treble",
-      "translationAttemptedAt": "2026-12-29T17:18:22Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-30T18:27:19Z",
-  "newsUpdatedAt": "2026-12-30T18:27:19Z",
-  "updatedAt": "2026-12-30T18:27:19Z"
+  "matchUpdatedAt": "2026-12-30T23:55:10Z",
+  "newsUpdatedAt": "2026-12-30T23:55:10Z",
+  "updatedAt": "2026-12-30T23:55:10Z"
 }
