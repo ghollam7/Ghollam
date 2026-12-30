@@ -92,6 +92,28 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Mercado de fichajes: ¿Qué busca cada equipo de LaLiga en enero?",
+      "url": "https://www.marca.com/futbol/primera-division/2026/12/30/mercado-fichajes-busca-equipo-laliga-enero.html",
+      "publishedAt": "2026-12-30T05:26:22Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/30/17986083729145.jpg",
+      "titleEn": "Transfer market: What is each LaLiga team looking for in January?",
+      "translationAttemptedAt": "2026-12-30T11:06:16Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Cucurella, madridista del año 2026",
+      "url": "https://www.marca.com/futbol/real-madrid/opinion/2026/12/30/cucurella-madridista-ano-2026.html",
+      "publishedAt": "2026-12-30T05:07:22Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/30/17986072391311.jpg",
+      "titleEn": "Cucurella, Real Madrid player of the year 2026",
+      "translationAttemptedAt": "2026-12-30T11:06:16Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Raphinha obliga a Mbappé a una remontada de época",
       "url": "https://www.marca.com/futbol/real-madrid/2026/12/29/raphinha-obliga-mbappe-remontada-epoca.html",
       "publishedAt": "2026-12-29T22:14:09Z",
@@ -167,32 +189,10 @@
       "translationAttemptedAt": "2026-12-29T17:18:22Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "El Milan aprieta por Endrick, pero Mourinho cierra la puerta a su salida",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/29/milan-aprieta-endrick-mourinho-cierra-puerta-salida.html",
-      "publishedAt": "2026-12-29T10:29:53Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/29/17985401864778.jpg",
-      "titleEn": "Milan is pushing for Endrick, but Mourinho is shutting the door on his departure",
-      "translationAttemptedAt": "2026-12-29T17:18:22Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "El cuarto intento de Militao",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/29/cuarto-intento-militao.html",
-      "publishedAt": "2026-12-29T08:58:54Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/29/17985347224758.jpg",
-      "titleEn": "Militão's fourth attempt",
-      "translationAttemptedAt": "2026-12-29T09:11:33Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-30T03:16:33Z",
-  "newsUpdatedAt": "2026-12-30T03:16:33Z",
-  "updatedAt": "2026-12-30T03:16:33Z"
+  "matchUpdatedAt": "2026-12-30T11:06:15Z",
+  "newsUpdatedAt": "2026-12-30T11:06:15Z",
+  "updatedAt": "2026-12-30T11:06:15Z"
 }
