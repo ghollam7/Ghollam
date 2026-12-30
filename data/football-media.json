@@ -92,6 +92,17 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Thiago Pitarch: \"Mi salida era lo mejor para las dos partes\"",
+      "url": "https://www.marca.com/futbol/racing-santander/2026/12/30/thiago-pitarch-mi-salida-mejor-dos-partes.html",
+      "publishedAt": "2026-12-30T13:25:52Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/30/17986371482142.jpg",
+      "titleEn": "Thiago Pitarch: \"My departure was the best thing for both parties\"",
+      "translationAttemptedAt": "2026-12-30T18:27:20Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Mercado de fichajes: ¿Qué busca cada equipo de LaLiga en enero?",
       "url": "https://www.marca.com/futbol/primera-division/2026/12/30/mercado-fichajes-busca-equipo-laliga-enero.html",
       "publishedAt": "2026-12-30T05:26:22Z",
@@ -178,21 +189,10 @@
       "translationAttemptedAt": "2026-12-29T17:18:22Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "El madridista Pavlin marca el gol del torneo: calcó el gol de Zidane en Glasgow",
-      "url": "https://www.marca.com/futbol/2026/12/29/madridista-pavlin-marca-gol-torneo-calco-gol-zidane-glasgow.html",
-      "publishedAt": "2026-12-29T11:52:13Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/29/17985451288300.jpg",
-      "titleEn": "Real Madrid fan Pavlin scores the goal of the tournament: he recreated Zidane's goal in Glasgow",
-      "translationAttemptedAt": "2026-12-29T17:18:22Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-30T11:06:15Z",
-  "newsUpdatedAt": "2026-12-30T11:06:15Z",
-  "updatedAt": "2026-12-30T11:06:15Z"
+  "matchUpdatedAt": "2026-12-30T18:27:19Z",
+  "newsUpdatedAt": "2026-12-30T18:27:19Z",
+  "updatedAt": "2026-12-30T18:27:19Z"
 }
