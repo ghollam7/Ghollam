@@ -7,6 +7,12 @@
   },
   "videos": [
     {
+      "id": "u8RdUJOIw_Y",
+      "title": "Real Madrid Training | Real Madrid #Shorts",
+      "publishedAt": "2026-12-30T23:37:27Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/u8RdUJOIw_Y/maxresdefault.jpg"
+    },
+    {
       "id": "p9AFSYnApKs",
       "title": "#GLOBESOCCER #LALIGAAWARDS #PREMIOSLALIGA #LALIGAU23OFTHESEASON",
       "publishedAt": "2026-12-28T16:48:53Z",
@@ -71,16 +77,10 @@
       "title": "#RealMadrid #Training #HalaMadrid #RealMadridNews #Football #LaLiga #RealTalkMadrid",
       "publishedAt": "2026-12-16T15:44:41Z",
       "thumbnailUrl": "https://i.ytimg.com/vi/gAqb33UAESE/maxresdefault.jpg"
-    },
-    {
-      "id": "mhzlxY9TBpY",
-      "title": "#RealMadrid #Training #HalaMadrid #RealMadridNews #Football #LaLiga #RealTalkMadrid",
-      "publishedAt": "2026-12-16T15:44:25Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/mhzlxY9TBpY/maxresdefault.jpg"
     }
   ],
   "shorts": [],
-  "updatedAt": "2026-12-30T19:40:48Z",
+  "updatedAt": "2026-12-31T06:43:22Z",
   "shortsUpdatedAt": null,
   "shortsStatus": "unconfigured"
 }
