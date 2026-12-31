@@ -92,6 +92,50 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Mazazo para Endrick",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/31/mazazo-endrick.html",
+      "publishedAt": "2026-12-31T17:29:10Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/22/17978954093746.jpg",
+      "titleEn": "A blow for Endrick",
+      "translationAttemptedAt": "2026-12-31T20:38:40Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "El Real Madrid cierra el fichaje de JJ Gabriel",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/31/real-madrid-cierra-fichaje-jj-gabriel.html",
+      "publishedAt": "2026-12-31T15:43:24Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/24/17955143364144.jpg",
+      "titleEn": "Real Madrid completes the signing of JJ Gabriel",
+      "translationAttemptedAt": "2026-12-31T20:38:40Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Rodrygo: \"Me veo motivado para volver a ser el jugador que conoció el madridismo\"",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/31/rodrygo-me-veo-motivado-volver-jugador-conocio-madridismo.html",
+      "publishedAt": "2026-12-31T14:40:31Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/31/17987280257387.jpg",
+      "titleEn": "Rodrygo: \"I feel motivated to once again be the player that Real Madrid fans knew\"",
+      "translationAttemptedAt": "2026-12-31T20:38:40Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Mercado de fichajes de invierno de 2027 en la Liga EA Sports",
+      "url": "https://www.marca.com/futbol/primera-division/2026/12/31/mercado-fichajes-invierno-2027-liga-ea-sports.html",
+      "publishedAt": "2026-12-31T14:28:10Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/31/17987272843076.jpg",
+      "titleEn": "2027 Winter Transfer Window in EA Sports FC",
+      "translationAttemptedAt": "2026-12-31T20:38:40Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "La nueva vida de Carlos Espí",
       "url": "https://www.marca.com/futbol/real-madrid/2026/12/31/nueva-vida-carlos-espi.html",
       "publishedAt": "2026-12-31T12:41:07Z",
@@ -145,54 +189,10 @@
       "translationAttemptedAt": "2026-12-31T13:22:56Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Endrick y Trent, únicas ausencias en la fiesta del Di Stéfano",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/31/endrick-trent-unicas-ausencias-fiesta-di-stefano.html",
-      "publishedAt": "2026-12-31T10:06:42Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/31/17987115960643.jpg",
-      "titleEn": "Endrick and Trent, the only absentees at the Di Stéfano party",
-      "translationAttemptedAt": "2026-12-31T13:22:56Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "¡Courtois se lesiona en el entrenamiento a puerta abierta!",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/31/courtois-lesiona-entrenamiento-puerta-abierta.html",
-      "publishedAt": "2026-12-31T09:49:48Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/31/17987105751678.jpg",
-      "titleEn": "Courtois gets injured in an open training session!",
-      "translationAttemptedAt": "2026-12-31T13:22:56Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Socios expulsados del Real Madrid llevan al club a los tribunales",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/31/socios-expulsados-real-madrid-llevan-club-tribunales.html",
-      "publishedAt": "2026-12-31T08:44:24Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/03/06/17727947778068.jpg",
-      "titleEn": "Members expelled from Real Madrid take the club to court",
-      "translationAttemptedAt": "2026-12-31T13:22:56Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "2026, el año de la resurrección de Bellingham",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/31/2026-ano-resurreccion-bellingham.html",
-      "publishedAt": "2026-12-31T07:29:36Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/20/17978058195223.jpg",
-      "titleEn": "2026, the year of Bellingham's resurrection",
-      "translationAttemptedAt": "2026-12-31T13:22:56Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2026-12-31T13:22:55Z",
-  "newsUpdatedAt": "2026-12-31T13:22:55Z",
-  "updatedAt": "2026-12-31T13:22:55Z"
+  "matchUpdatedAt": "2026-12-31T20:38:38Z",
+  "newsUpdatedAt": "2026-12-31T20:38:38Z",
+  "updatedAt": "2026-12-31T20:38:38Z"
 }
