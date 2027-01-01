@@ -92,6 +92,39 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "El Getafe no estará solo en el Bernabéu: la afición azulona agota las entradas para la zona visitante",
+      "url": "https://www.marca.com/futbol/getafe/2027/01/01/getafe-estara-bernabeu-aficion-azulona-agota-entradas-zona-visitante.html",
+      "publishedAt": "2027-01-01T12:13:24Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2027/01/01/17988055943875.jpg",
+      "titleEn": "Getafe won't be alone at the Bernabéu: The Azulones' fans have sold out the tickets for the away section",
+      "translationAttemptedAt": "2027-01-01T17:10:00Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "La maldición de la Nochevieja en el Real Madrid: Mbappé, el 'doblete' de Endrick, la rotura de Llorente...",
+      "url": "https://www.marca.com/futbol/real-madrid/2027/01/01/maldicion-nochevieja-real-madrid-mbappe-doblete-endrick-rotura-llorente.html",
+      "publishedAt": "2027-01-01T09:14:26Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2027/01/01/17987948539814.jpg",
+      "titleEn": "The New Year's Eve curse at Real Madrid: Mbappé, Endrick's 'double', Llorente's injury...",
+      "translationAttemptedAt": "2027-01-01T17:10:00Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "El primer partido del Madrid el 1 de enero y tres duelos ante el mismo rival en sólo 72 horas",
+      "url": "https://www.marca.com/futbol/real-madrid/2027/01/01/primer-partido-madrid-1-enero-tres-duelos-rival-72-horas.html",
+      "publishedAt": "2027-01-01T09:11:49Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2027/01/01/17987947015977.jpg",
+      "titleEn": "Madrid's first match on January 1 and three clashes against the same rival in just 72 hours",
+      "translationAttemptedAt": "2027-01-01T17:10:00Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Mazazo para Endrick",
       "url": "https://www.marca.com/futbol/real-madrid/2026/12/31/mazazo-endrick.html",
       "publishedAt": "2026-12-31T17:29:10Z",
@@ -156,43 +189,10 @@
       "translationAttemptedAt": "2026-12-31T13:22:56Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Cucurella: \"Se pueden pedir pocas cosas mejores de las que me han pasado: Mundial y fichar por el Madrid\"",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/31/cucurella-pedir-pocas-cosas-mejores-me-han-pasado-mundial-fichar-madrid.html",
-      "publishedAt": "2026-12-31T11:24:34Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/31/17987162618954.jpg",
-      "titleEn": "Cucurella: \"There are few better things you can ask for than what has happened to me: the World Cup and signing for Madrid\"",
-      "translationAttemptedAt": "2026-12-31T13:22:56Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Vinicius: \"A 2027 le pido títulos para el Madrid, que es lo más importante\"",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/31/vinicius-2027-le-pido-titulos-madrid-importante.html",
-      "publishedAt": "2026-12-31T11:12:40Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/31/17987155536409.jpg",
-      "titleEn": "Vinícius: \"For 2027, I'm asking for titles for Madrid, which is the most important thing.\"",
-      "translationAttemptedAt": "2026-12-31T13:22:56Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Un susto, muchos golazos, un taconazo y una promesa: \"Hay que volver a ganar\"",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/31/susto-golazos-taconazo-promesa-hay-volver-ganar.html",
-      "publishedAt": "2026-12-31T11:01:30Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/31/17987148852796.jpg",
-      "titleEn": "A scare, lots of great goals, a backheel, and a promise: \"We have to start winning again\"",
-      "translationAttemptedAt": "2026-12-31T13:22:56Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2027-01-01T08:55:21Z",
-  "newsUpdatedAt": "2027-01-01T08:55:21Z",
-  "updatedAt": "2027-01-01T08:55:21Z"
+  "matchUpdatedAt": "2027-01-01T17:09:59Z",
+  "newsUpdatedAt": "2027-01-01T17:09:59Z",
+  "updatedAt": "2027-01-01T17:09:59Z"
 }
