@@ -92,6 +92,39 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Rodrygo vuelve a un Madrid que ya no es el suyo",
+      "url": "https://www.marca.com/futbol/real-madrid/2027/01/01/rodrygo-vuelve-madrid-suyo.html",
+      "publishedAt": "2027-01-01T22:20:47Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2027/01/01/17988420353088.jpg",
+      "titleEn": "",
+      "translationAttemptedAt": "2027-01-01T22:45:36Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Lunin, enero y un dilema 'resuelto'",
+      "url": "https://www.marca.com/futbol/real-madrid/2027/01/01/lunin-enero-dilema-resuelto.html",
+      "publishedAt": "2027-01-01T18:20:48Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2027/01/01/17988276484042.jpg",
+      "titleEn": "",
+      "translationAttemptedAt": "2027-01-01T22:45:36Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Trent sigue sin entrenarse y a Mou se le disparan las bajas",
+      "url": "https://www.marca.com/futbol/real-madrid/2027/01/01/trent-sigue-entrenarse-mou-le-disparan-bajas.html",
+      "publishedAt": "2027-01-01T17:58:05Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2027/01/01/17988262751353.jpg",
+      "titleEn": "",
+      "translationAttemptedAt": "2027-01-01T22:45:36Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "El Getafe no estará solo en el Bernabéu: la afición azulona agota las entradas para la zona visitante",
       "url": "https://www.marca.com/futbol/getafe/2027/01/01/getafe-estara-bernabeu-aficion-azulona-agota-entradas-zona-visitante.html",
       "publishedAt": "2027-01-01T12:13:24Z",
@@ -156,43 +189,10 @@
       "translationAttemptedAt": "2026-12-31T20:38:40Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "Mercado de fichajes de invierno de 2027 en la Liga EA Sports",
-      "url": "https://www.marca.com/futbol/primera-division/2026/12/31/mercado-fichajes-invierno-2027-liga-ea-sports.html",
-      "publishedAt": "2026-12-31T14:28:10Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/31/17987272843076.jpg",
-      "titleEn": "2027 Winter Transfer Window in EA Sports FC",
-      "translationAttemptedAt": "2026-12-31T20:38:40Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "La nueva vida de Carlos Espí",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/31/nueva-vida-carlos-espi.html",
-      "publishedAt": "2026-12-31T12:41:07Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/31/17987208528505.jpg",
-      "titleEn": "The New Life of Carlos Espí",
-      "translationAttemptedAt": "2026-12-31T13:22:56Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Una hora con Bellingham: así se ejerce de líder y se gana a una afición",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/31/hora-bellingham-asi-ejerce-lider-gana-aficion.html",
-      "publishedAt": "2026-12-31T11:59:49Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/31/17987183846392.jpg",
-      "titleEn": "An hour with Bellingham: This is how you lead and win over fans",
-      "translationAttemptedAt": "2026-12-31T13:22:56Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2027-01-01T17:09:59Z",
-  "newsUpdatedAt": "2027-01-01T17:09:59Z",
-  "updatedAt": "2027-01-01T17:09:59Z"
+  "matchUpdatedAt": "2027-01-01T22:45:35Z",
+  "newsUpdatedAt": "2027-01-01T22:45:35Z",
+  "updatedAt": "2027-01-01T22:45:35Z"
 }
