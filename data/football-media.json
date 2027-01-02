@@ -92,6 +92,72 @@
   "matchStatus": "ok",
   "news": [
     {
+      "title": "Casillas elogia la cantera del Barça: \"Me da envidia\"",
+      "url": "https://www.marca.com/futbol/real-madrid/2027/01/02/casillas-elogia-cantera-barca-me-da-envidia.html",
+      "publishedAt": "2027-01-02T10:10:38Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2027/01/02/17988846382127.jpg",
+      "titleEn": "",
+      "translationAttemptedAt": "2027-01-02T10:24:18Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Mourinho: \"Lo de la 'mano negra' no me gustó\"",
+      "url": "https://www.marca.com/futbol/real-madrid/2027/01/02/mourinho-mano-negra-me-gusto.html",
+      "publishedAt": "2027-01-02T09:36:45Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2027/01/01/17988424534235.jpg",
+      "titleEn": "",
+      "translationAttemptedAt": "2027-01-02T10:24:18Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "El año arrancó con perfume de exclusiva",
+      "url": "https://www.marca.com/futbol/opinion/2027/01/02/ano-arranco-perfume-exclusiva.html",
+      "publishedAt": "2027-01-02T07:43:42Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2027/01/02/17988758124170.jpg",
+      "titleEn": "",
+      "translationAttemptedAt": "2027-01-02T10:24:18Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Mourinho despeja un problemón",
+      "url": "https://www.marca.com/futbol/real-madrid/2027/01/02/mourinho-despeja-problemon.html",
+      "publishedAt": "2027-01-02T06:55:26Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2027/01/02/17988729184058.jpg",
+      "titleEn": "",
+      "translationAttemptedAt": "2027-01-02T10:24:18Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "Una fractura silenciosa",
+      "url": "https://www.marca.com/futbol/real-madrid/2027/01/02/fractura-silenciosa.html",
+      "publishedAt": "2027-01-02T06:03:12Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2027/01/02/17988697837992.jpg",
+      "titleEn": "",
+      "translationAttemptedAt": "2027-01-02T10:24:18Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
+      "title": "¿Qué sería de LaLiga con sólo goles de jugadores españoles?",
+      "url": "https://www.marca.com/futbol/primera-division/2027/01/02/seria-laliga-goles-jugadores-espanoles.html",
+      "publishedAt": "2027-01-02T06:03:05Z",
+      "source": "MARCA",
+      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2027/01/02/17988697798042.jpg",
+      "titleEn": "",
+      "translationAttemptedAt": "2027-01-02T10:24:18Z",
+      "imageSource": "rss",
+      "imageCheckedAt": null
+    },
+    {
       "title": "Rodrygo vuelve a un Madrid que ya no es el suyo",
       "url": "https://www.marca.com/futbol/real-madrid/2027/01/01/rodrygo-vuelve-madrid-suyo.html",
       "publishedAt": "2027-01-01T22:20:47Z",
@@ -123,76 +189,10 @@
       "translationAttemptedAt": "2027-01-01T22:45:36Z",
       "imageSource": "rss",
       "imageCheckedAt": null
-    },
-    {
-      "title": "El Getafe no estará solo en el Bernabéu: la afición azulona agota las entradas para la zona visitante",
-      "url": "https://www.marca.com/futbol/getafe/2027/01/01/getafe-estara-bernabeu-aficion-azulona-agota-entradas-zona-visitante.html",
-      "publishedAt": "2027-01-01T12:13:24Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2027/01/01/17988055943875.jpg",
-      "titleEn": "Getafe won't be alone at the Bernabéu: The Azulones' fans have sold out the tickets for the away section",
-      "translationAttemptedAt": "2027-01-01T17:10:00Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "La maldición de la Nochevieja en el Real Madrid: Mbappé, el 'doblete' de Endrick, la rotura de Llorente...",
-      "url": "https://www.marca.com/futbol/real-madrid/2027/01/01/maldicion-nochevieja-real-madrid-mbappe-doblete-endrick-rotura-llorente.html",
-      "publishedAt": "2027-01-01T09:14:26Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2027/01/01/17987948539814.jpg",
-      "titleEn": "The New Year's Eve curse at Real Madrid: Mbappé, Endrick's 'double', Llorente's injury...",
-      "translationAttemptedAt": "2027-01-01T17:10:00Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "El primer partido del Madrid el 1 de enero y tres duelos ante el mismo rival en sólo 72 horas",
-      "url": "https://www.marca.com/futbol/real-madrid/2027/01/01/primer-partido-madrid-1-enero-tres-duelos-rival-72-horas.html",
-      "publishedAt": "2027-01-01T09:11:49Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2027/01/01/17987947015977.jpg",
-      "titleEn": "Madrid's first match on January 1 and three clashes against the same rival in just 72 hours",
-      "translationAttemptedAt": "2027-01-01T17:10:00Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Mazazo para Endrick",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/31/mazazo-endrick.html",
-      "publishedAt": "2026-12-31T17:29:10Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/22/17978954093746.jpg",
-      "titleEn": "A blow for Endrick",
-      "translationAttemptedAt": "2026-12-31T20:38:40Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "El Real Madrid cierra el fichaje de JJ Gabriel",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/31/real-madrid-cierra-fichaje-jj-gabriel.html",
-      "publishedAt": "2026-12-31T15:43:24Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/11/24/17955143364144.jpg",
-      "titleEn": "Real Madrid completes the signing of JJ Gabriel",
-      "translationAttemptedAt": "2026-12-31T20:38:40Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
-    },
-    {
-      "title": "Rodrygo: \"Me veo motivado para volver a ser el jugador que conoció el madridismo\"",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/31/rodrygo-me-veo-motivado-volver-jugador-conocio-madridismo.html",
-      "publishedAt": "2026-12-31T14:40:31Z",
-      "source": "MARCA",
-      "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/31/17987280257387.jpg",
-      "titleEn": "Rodrygo: \"I feel motivated to once again be the player that Real Madrid fans knew\"",
-      "translationAttemptedAt": "2026-12-31T20:38:40Z",
-      "imageSource": "rss",
-      "imageCheckedAt": null
     }
   ],
   "newsStatus": "ok",
-  "matchUpdatedAt": "2027-01-02T03:07:59Z",
-  "newsUpdatedAt": "2027-01-02T03:07:59Z",
-  "updatedAt": "2027-01-02T03:07:59Z"
+  "matchUpdatedAt": "2027-01-02T10:24:16Z",
+  "newsUpdatedAt": "2027-01-02T10:24:16Z",
+  "updatedAt": "2027-01-02T10:24:16Z"
 }
